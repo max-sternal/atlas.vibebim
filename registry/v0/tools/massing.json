@@ -1,0 +1,94 @@
+{
+ "id": "massing",
+ "aliases": [],
+ "name": "Massing",
+ "kind": "bim-authoring",
+ "core": true,
+ "core_group": 2,
+ "links": {
+  "web": "https://github.com/ibuilder/massing",
+  "repo": "https://github.com/ibuilder/massing"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2026-12-22"
+ },
+ "bench": null,
+ "summary": {
+  "en": "Self-hosted AEC platform around IFC: viewer and modelling in the browser, contractor portal, estimating, pro forma and operations; with an MCP server and Claude skills.",
+  "de": "Selbst gehostete AEC-Plattform rund um IFC: Viewer und Modellieren im Browser, Portal für Bauunternehmen, Kalkulation, Wirtschaftlichkeitsrechnung (Pro forma) und Betrieb; mit MCP-Server und Claude-Skills."
+ },
+ "licence": {
+  "en": "MIT (own code); third party: Bonsai GPL, IfcOpenShell LGPL, web-ifc MPL-2.0",
+  "de": "MIT (eigener Code); Drittkomponenten: Bonsai GPL, IfcOpenShell LGPL, web-ifc MPL-2.0"
+ },
+ "open_source": true,
+ "vendor": null,
+ "price": {
+  "en": "free",
+  "de": "kostenlos"
+ },
+ "version": {
+  "en": "0.3.1133",
+  "de": "0.3.1133"
+ },
+ "version_date": "2026-09-01",
+ "platforms": [
+  "browser",
+  "windows",
+  "macos",
+  "linux"
+ ],
+ "interfaces": [
+  "gui",
+  "mcp",
+  "cli"
+ ],
+ "reads": [
+  "IFC",
+  "DXF"
+ ],
+ "writes": [
+  "IFC4",
+  "SVG",
+  "PDF",
+  "DXF",
+  "BCF",
+  "COBie"
+ ],
+ "topics": [
+  "bim",
+  "cad",
+  "ai",
+  "visualization",
+  "collaboration"
+ ],
+ "agent": {
+  "level": "create",
+  "route": "vendor",
+  "evidence": "declared",
+  "note": null
+ },
+ "mcp": [
+  {
+   "name": "Massing MCP",
+   "url": "https://github.com/ibuilder/massing",
+   "by": "vendor",
+   "transport": [
+    "stdio"
+   ],
+   "registry_id": null,
+   "checked": true,
+   "note": {
+    "en": "18 tools.",
+    "de": "18 Werkzeuge."
+   }
+  }
+ ],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

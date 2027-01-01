@@ -1,0 +1,84 @@
+{
+ "id": "aibimtool-mcp",
+ "aliases": [
+  "aibimtool-mcp-server-aibimtool-mcp"
+ ],
+ "name": "AIBIMTool MCP Server (aibimtool-mcp)",
+ "kind": "ai-agent",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://aibimtool.com/mcp",
+  "repo": "https://github.com/MeltFlexDevs/aibimtool-skills"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2026-12-22"
+ },
+ "bench": null,
+ "summary": {
+  "en": "MCP server with 10 tools through which AI assistants create buildings in AIBIMTool and download them as IFC4.",
+  "de": "MCP-Server mit 10 Werkzeugen, über den KI-Assistenten Gebäude in AIBIMTool erzeugen und als IFC4 herunterladen."
+ },
+ "licence": {
+  "en": "proprietary (service); npm package and skills MIT",
+  "de": "proprietär (Dienst); npm-Paket und Skills MIT"
+ },
+ "open_source": null,
+ "vendor": "MeltFlex s.r.o.",
+ "price": {
+  "en": "Studio plan only; 1 credit = $0.02, max. 150 credits per 8-minute segment",
+  "de": "nur Studio-Plan; 1 Credit = 0,02 $, max. 150 Credits je 8-Minuten-Segment"
+ },
+ "version": {
+  "en": "0.1.2 (npm); skills repo 0.2.0",
+  "de": "0.1.2 (npm); Skills-Repo 0.2.0"
+ },
+ "version_date": "2026-10-28",
+ "platforms": [
+  "cloud"
+ ],
+ "interfaces": [
+  "mcp",
+  "cli",
+  "rest"
+ ],
+ "reads": [],
+ "writes": [
+  "IFC4",
+  "image"
+ ],
+ "topics": [
+  "bim",
+  "ai"
+ ],
+ "agent": {
+  "level": "create",
+  "route": "vendor",
+  "evidence": "declared",
+  "note": null
+ },
+ "mcp": [
+  {
+   "name": "AIBIMTool MCP",
+   "url": "https://aibimtool.com/mcp",
+   "by": "vendor",
+   "transport": [
+    "streamable-http",
+    "stdio"
+   ],
+   "registry_id": "io.github.MeltFlexDevs/aibimtool",
+   "checked": true,
+   "note": {
+    "en": "Hosted with OAuth or local via npx -y aibimtool-mcp.",
+    "de": "Gehostet mit OAuth oder lokal über npx -y aibimtool-mcp."
+   }
+  }
+ ],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

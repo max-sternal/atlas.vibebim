@@ -1,0 +1,63 @@
+{
+ "id": "dabblecad",
+ "aliases": [],
+ "name": "DabbleCAD",
+ "kind": "cad",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://github.com/DJMcNewgent/DabbleCAD",
+  "repo": "https://github.com/DJMcNewgent/DabbleCAD"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2027-01-01"
+ },
+ "bench": null,
+ "summary": {
+  "en": "Offline open-source app for 3D design, laser, CNC and 3D printing on desktop, Android and iPad. The built-in slicer is not yet tried on a real printer (stated by the vendor).",
+  "de": "Offline-Open-Source-App für 3D-Design, Laser, CNC und 3D-Druck auf Desktop, Android und iPad. Der eingebaute Slicer ist noch nicht auf einem echten Drucker erprobt (laut Anbieter)."
+ },
+ "licence": {
+  "en": "Apache-2.0",
+  "de": "Apache-2.0"
+ },
+ "open_source": true,
+ "vendor": null,
+ "price": {
+  "en": "free",
+  "de": "kostenlos"
+ },
+ "version": {
+  "en": "2.14.0",
+  "de": "2.14.0"
+ },
+ "version_date": "2026-12-30",
+ "platforms": [
+  "windows",
+  "macos",
+  "linux",
+  "android",
+  "ipad"
+ ],
+ "interfaces": [],
+ "reads": [],
+ "writes": [],
+ "topics": [
+  "cad",
+  "construction-management"
+ ],
+ "agent": {
+  "level": "unknown",
+  "route": null,
+  "evidence": null,
+  "note": null
+ },
+ "mcp": [],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

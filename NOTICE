@@ -1,0 +1,109 @@
+VibeBIMAtlas
+
+The catalogue names software, organisations and data sets of third parties. Names and
+trademarks belong to their owners. A listing is not an endorsement by them or of them.
+
+Licences given for a tool or data set describe that tool or data set, not this catalogue.
+Read the licence at the source before you use it.
+
+The descriptions were written for this catalogue. No descriptions were copied from other lists.
+
+Sources of the big list
+-----------------------
+registry/v0/all-tools.json and data/all-tools.csv were collected from the public lists below.
+Only name, link and category were taken over.
+Each list stays under its own licence:
+
+- Awesome-AECO, CC0-1.0, 353 entries
+  https://github.com/awesome-aeco/Awesome-AECO
+- AEC Open Source Directory, MIT, 44 entries
+  https://github.com/opensource-construction/osc-directory
+- awesome-engineering-mcp, CC-BY-4.0, 415 entries
+  https://github.com/northlarkhq/awesome-engineering-mcp
+- awesome-aec-mcp, MIT, 14 entries
+  https://github.com/Daviidro/awesome-aec-mcp
+- awesome-vibecading, CC0-1.0, 57 entries
+  https://github.com/vibecading/awesome-vibecading
+- Awesome-AEC-AI-Tools, CC0-1.0, 97 entries
+  https://github.com/barbosaihan/Awesome-AEC-AI-Tools
+- Awesome-AI-for-AEC-Delivery, MIT, 240 entries
+  https://github.com/natnew/Awesome-AI-for-AEC-Delivery
+- awesome-civil-engineering (QuantumNovice), CC0-1.0, 496 entries
+  https://github.com/QuantumNovice/awesome-civil-engineering
+- awesome-revit-plugins, CC0-1.0, 131 entries
+  https://github.com/QuantumNovice/awesome-revit-plugins
+- awesome-civil-engineering (riponcm), CC0-1.0, 47 entries
+  https://github.com/riponcm/awesome-civil-engineering
+- awesome-aec (pavsefcik), CC0-1.0, 124 entries
+  https://github.com/pavsefcik/awesome-aec
+- awesome-cad (mlightcad), MIT, 77 entries
+  https://github.com/mlightcad/awesome-cad
+- awesome-cadquery, CC0-1.0, 44 entries
+  https://github.com/CadQuery/awesome-cadquery
+- awesome-bim-tools (sharafutdinovdi), CC0-1.0, 95 entries
+  https://github.com/sharafutdinovdi/awesome-bim-tools
+- awesome-bim-latam, CC0-1.0, 20 entries
+  https://github.com/HorizunGroup/awesome-bim-latam
+- awesome-gis (sshuair), MIT, 856 entries
+  https://github.com/sshuair/awesome-gis
+- Awesome-Geospatial, CC0-1.0, 1505 entries
+  https://github.com/sacridini/Awesome-Geospatial
+- awesome-bim (mitevpi), MIT, 58 entries
+  https://github.com/mitevpi/awesome-bim
+- awesome-bim (SikongSphere), Apache-2.0, 26 entries
+  https://github.com/SikongSphere/awesome-bim
+
+The licence texts these lists ask to pass on:
+
+CC BY 4.0 (awesome-engineering-mcp): https://creativecommons.org/licenses/by/4.0/
+Changes: names shortened, entries merged with those of other lists, topics and types added.
+
+Apache License 2.0 (awesome-bim, SikongSphere): LICENSES/Apache-2.0.txt
+Changes: only name, link and category taken over, entries merged with those of other lists.
+
+MIT License for:
+- AEC Open Source Directory: Copyright (c) 2025 AEC Open Source Directory
+- awesome-aec-mcp: Copyright (c) 2025 David Romero
+- Awesome-AI-for-AEC-Delivery: Copyright (c) 2026 Natasha Newbold
+- awesome-cad (mlightcad): Copyright (c) 2025 mlightcad
+- awesome-gis (sshuair): Copyright (c) 2018 sshuair
+- awesome-bim (mitevpi): Copyright (c) 2018 Petr Mitev
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Font and libraries on the site
+------------------------------
+assets/inter-latin.woff2 and assets/inter-latin-ext.woff2: Inter, subsets, https://rsms.me/inter/,
+Copyright 2020 The Inter Project Authors, SIL Open Font License 1.1, see assets/inter-LICENSE.txt
+
+assets/vendor/d3.min.js: D3 7.9.0, https://d3js.org, ISC License
+
+Copyright 2010-2023 Mike Bostock
+
+Permission to use, copy, modify, and/or distribute this software for any purpose
+with or without fee is hereby granted, provided that the above copyright notice
+and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH
+REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND
+FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT,
+INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS
+OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER
+TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
+THIS SOFTWARE.

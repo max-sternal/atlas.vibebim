@@ -1,0 +1,64 @@
+{
+ "id": "aec-model-bridge",
+ "aliases": [],
+ "name": "AEC Model Bridge",
+ "kind": "ai-agent",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "repo": "https://github.com/Sam-AEC/aec-model-bridge"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2026-12-27"
+ },
+ "bench": null,
+ "summary": {
+  "en": "MCP server for Revit 2024–2027, Rhino/Grasshopper, IFC (read-only) and Speckle with 331 tools (stated by the vendor). By default it changes a model only after the plan is approved.",
+  "de": "MCP-Server für Revit 2024–2027, Rhino/Grasshopper, IFC (nur lesend) und Speckle mit 331 Werkzeugen (laut Anbieter). Ändert ein Modell standardmäßig erst nach Freigabe des Plans."
+ },
+ "licence": {
+  "en": "GPL-3.0-or-later with Revit Linking Exception, or commercial",
+  "de": "GPL-3.0-or-later mit Revit Linking Exception oder kommerziell"
+ },
+ "open_source": true,
+ "vendor": null,
+ "price": {
+  "en": "free (Revit licence required)",
+  "de": "kostenlos (Revit-Lizenz nötig)"
+ },
+ "version": {
+  "en": "1.6.5",
+  "de": "1.6.5"
+ },
+ "version_date": "2026-12-23",
+ "platforms": [
+  "windows"
+ ],
+ "interfaces": [
+  "mcp"
+ ],
+ "reads": [
+  "RVT"
+ ],
+ "writes": [
+  "RVT"
+ ],
+ "topics": [
+  "bim",
+  "ai"
+ ],
+ "agent": {
+  "level": "edit",
+  "route": null,
+  "evidence": "declared",
+  "note": null
+ },
+ "mcp": [],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

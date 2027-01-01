@@ -1,0 +1,101 @@
+{
+ "id": "ifc-lite",
+ "aliases": [
+  "ifclite-ifc-lite"
+ ],
+ "name": "IFClite (ifc-lite)",
+ "kind": "data-engine",
+ "core": true,
+ "core_group": 2,
+ "links": {
+  "web": "https://github.com/LTplus-AG/ifc-lite",
+  "repo": "https://github.com/LTplus-AG/ifc-lite"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2027-01-01"
+ },
+ "bench": "https://bench.vibebim.org/#tool-ifc-lite",
+ "summary": {
+  "en": "IFC toolkit with a Rust/WASM core and WebGPU viewer: view, query, edit, validate and export, and create IFC from scratch. Access by SDK, CLI and MCP.",
+  "de": "IFC-Toolkit mit Rust/WASM-Kern und WebGPU-Viewer: anzeigen, abfragen, editieren, validieren, exportieren und IFC neu erzeugen. Zugang über SDK, CLI und MCP."
+ },
+ "licence": {
+  "en": "MPL-2.0",
+  "de": "MPL-2.0"
+ },
+ "open_source": true,
+ "vendor": "LTplus AG",
+ "price": {
+  "en": "free",
+  "de": "kostenlos"
+ },
+ "version": {
+  "en": "@ifc-lite/mcp 0.46.0 / cli 0.60.0 / wasm 20.0.0",
+  "de": "@ifc-lite/mcp 0.46.0 / cli 0.60.0 / wasm 20.0.0"
+ },
+ "version_date": "2026-12-31",
+ "platforms": [
+  "browser",
+  "linux",
+  "windows",
+  "macos"
+ ],
+ "interfaces": [
+  "gui",
+  "script-api",
+  "cli",
+  "mcp"
+ ],
+ "reads": [
+  "IFC2X3",
+  "IFC4",
+  "IFC4X3",
+  "IFCX"
+ ],
+ "writes": [
+  "IFC2X3",
+  "IFC4",
+  "IFC4X3",
+  "IFC5",
+  "glTF",
+  "CSV",
+  "JSON-LD",
+  "Parquet",
+  "USDZ"
+ ],
+ "topics": [
+  "bim",
+  "ai",
+  "visualization"
+ ],
+ "agent": {
+  "level": "create",
+  "route": "vendor",
+  "evidence": "declared",
+  "note": null
+ },
+ "mcp": [
+  {
+   "name": "IFClite MCP",
+   "url": "https://www.npmjs.com/package/@ifc-lite/mcp",
+   "by": "vendor",
+   "transport": [
+    "stdio",
+    "streamable-http"
+   ],
+   "registry_id": null,
+   "checked": true,
+   "note": {
+    "en": "161 tools.",
+    "de": "161 Werkzeuge."
+   }
+  }
+ ],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

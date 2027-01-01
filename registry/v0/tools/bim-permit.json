@@ -1,0 +1,64 @@
+{
+ "id": "bim-permit",
+ "aliases": [],
+ "name": "BIM.permit (VSK Software)",
+ "kind": "analysis",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://vsk-software.com/en/bimpermit/",
+  "repo": "https://github.com/VSK-Software-GmbH/OpenBimRL-VSK-Software-"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2026-12-22"
+ },
+ "bench": null,
+ "summary": {
+  "en": "Web software that checks BIM models, also for building permit applications. Rules come from a no-code editor, IDS or the open format OpenBimRL (Ruhr University Bochum); results export as BCF.",
+  "de": "Web-Software zum Prüfen von BIM-Modellen, auch für Bauanträge. Regeln kommen aus einem No-Code-Editor, IDS oder dem offenen Format OpenBimRL (Ruhr-Universität Bochum); Ergebnisse gehen als BCF heraus."
+ },
+ "licence": {
+  "en": "proprietary (rule format OpenBimRL: MIT)",
+  "de": "proprietär (Regelformat OpenBimRL: MIT)"
+ },
+ "open_source": false,
+ "vendor": "VSK Software GmbH",
+ "price": {
+  "en": "Basic 899 EUR/year or 99 EUR/month; Professional 1,499 EUR/year or 149 EUR/month",
+  "de": "Basic 899 EUR/Jahr oder 99 EUR/Monat; Professional 1.499 EUR/Jahr oder 149 EUR/Monat"
+ },
+ "version": null,
+ "version_date": null,
+ "platforms": [
+  "browser"
+ ],
+ "interfaces": [
+  "gui"
+ ],
+ "reads": [
+  "IFC",
+  "IDS"
+ ],
+ "writes": [
+  "BCF"
+ ],
+ "topics": [
+  "bim",
+  "visualization",
+  "collaboration"
+ ],
+ "agent": {
+  "level": "none",
+  "route": null,
+  "evidence": null,
+  "note": null
+ },
+ "mcp": [],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

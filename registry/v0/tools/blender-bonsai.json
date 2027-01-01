@@ -1,0 +1,117 @@
+{
+ "id": "blender-bonsai",
+ "aliases": [],
+ "name": "Blender + Bonsai",
+ "kind": "bim-authoring",
+ "core": true,
+ "core_group": 1,
+ "links": {
+  "web": "https://bonsaibim.org",
+  "repo": "https://github.com/IfcOpenShell/IfcOpenShell"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2026-12-22"
+ },
+ "bench": "https://bench.vibebim.org/#tool-blender-bonsai",
+ "summary": {
+  "en": "Open-source BIM authoring tool Bonsai (formerly BlenderBIM), a Blender extension based on IfcOpenShell; edits IFC natively.",
+  "de": "Open-Source-BIM-Autorenwerkzeug Bonsai (früher BlenderBIM), eine Blender-Erweiterung auf Basis von IfcOpenShell; bearbeitet IFC nativ."
+ },
+ "licence": {
+  "en": "GPL-3.0 (Bonsai), Blender GPL",
+  "de": "GPL-3.0 (Bonsai), Blender GPL"
+ },
+ "open_source": true,
+ "vendor": "IfcOpenShell community / OSArch",
+ "price": {
+  "en": "free",
+  "de": "kostenlos"
+ },
+ "version": {
+  "en": "Bonsai 0.9.0post1 (0.9.1 as alpha builds)",
+  "de": "Bonsai 0.9.0post1 (0.9.1 als Alpha-Builds)"
+ },
+ "version_date": "2026-10-15",
+ "platforms": [
+  "windows",
+  "macos",
+  "linux"
+ ],
+ "interfaces": [
+  "gui",
+  "script-api",
+  "cli",
+  "plugin-sdk",
+  "mcp"
+ ],
+ "reads": [
+  "IFC2X3",
+  "IFC4",
+  "IFC4X3",
+  "BCF",
+  "DWG(via ODA)"
+ ],
+ "writes": [
+  "IFC2X3",
+  "IFC4",
+  "IFC4X3",
+  "SVG",
+  "PDF",
+  "glTF",
+  "BCF"
+ ],
+ "topics": [
+  "bim",
+  "cad",
+  "infrastructure",
+  "collaboration"
+ ],
+ "agent": {
+  "level": "create",
+  "route": "vendor",
+  "evidence": "declared",
+  "note": {
+   "en": "The vendor's MCP server works on IFC files. For a running Bonsai session there are community servers.",
+   "de": "Der MCP-Server des Herstellers arbeitet auf IFC-Dateien. Für die laufende Bonsai-Sitzung gibt es Server aus der Community."
+  }
+ },
+ "mcp": [
+  {
+   "name": "IfcMCP (IfcOpenShell)",
+   "url": "https://pypi.org/project/ifcopenshell-mcp/",
+   "by": "vendor",
+   "transport": [
+    "stdio",
+    "sse",
+    "streamable-http"
+   ],
+   "registry_id": null,
+   "checked": true,
+   "note": {
+    "en": "IfcOpenShell 0.9.0, LGPL-3.0-or-later.",
+    "de": "IfcOpenShell 0.9.0, LGPL-3.0-or-later."
+   }
+  },
+  {
+   "name": "ifc-bonsai-mcp",
+   "url": "https://github.com/Show2Instruct/ifc-bonsai-mcp",
+   "by": "community",
+   "transport": [
+    "stdio"
+   ],
+   "registry_id": null,
+   "checked": true,
+   "note": {
+    "en": "MIT. Maintained successor: Show2Instruct/bonsai-mcp (v1.2).",
+    "de": "MIT. Gepflegter Nachfolger: Show2Instruct/bonsai-mcp (v1.2)."
+   }
+  }
+ ],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

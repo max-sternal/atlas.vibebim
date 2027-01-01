@@ -1,0 +1,101 @@
+{
+ "id": "zoo-design-studio",
+ "aliases": [
+  "zoo-design-studio-kcl"
+ ],
+ "name": "Zoo Design Studio / KCL",
+ "kind": "code-cad",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://zoo.dev",
+  "repo": "https://github.com/KittyCAD/modeling-app",
+  "docs": "https://docs.zoo.dev"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2027-01-01"
+ },
+ "bench": null,
+ "summary": {
+  "en": "Code CAD with its own language KCL, a geometry engine on GPUs in the cloud and the agent 'Zookeeper' (text to CAD).",
+  "de": "Code-CAD mit der eigenen Sprache KCL, einer Geometrie-Engine auf GPUs in der Cloud und dem Agenten 'Zookeeper' (Text zu CAD)."
+ },
+ "licence": {
+  "en": "MIT (Design Studio/KCL), engine proprietary",
+  "de": "MIT (Design Studio/KCL), Engine proprietär"
+ },
+ "open_source": null,
+ "vendor": "Zoo",
+ "price": {
+  "en": "Free tier or subscription (API credits)",
+  "de": "Free/Abo (API-Credits)"
+ },
+ "version": {
+  "en": "kcl-lib 0.2.204",
+  "de": "kcl-lib 0.2.204"
+ },
+ "version_date": "2026-12-31",
+ "platforms": [
+  "windows",
+  "macos",
+  "linux",
+  "browser",
+  "cloud"
+ ],
+ "interfaces": [
+  "gui",
+  "script-api",
+  "cli",
+  "rest",
+  "mcp"
+ ],
+ "reads": [
+  "KCL",
+  "STEP",
+  "OBJ",
+  "STL",
+  "glTF",
+  "FBX"
+ ],
+ "writes": [
+  "STEP",
+  "STL",
+  "OBJ",
+  "glTF",
+  "PLY",
+  "FBX"
+ ],
+ "topics": [
+  "cad",
+  "ai"
+ ],
+ "agent": {
+  "level": "create",
+  "route": "vendor",
+  "evidence": "declared",
+  "note": null
+ },
+ "mcp": [
+  {
+   "name": "Zoo MCP (zoo-mcp)",
+   "url": "https://github.com/KittyCAD/mcp",
+   "by": "vendor",
+   "transport": [
+    "stdio"
+   ],
+   "registry_id": "io.github.KittyCAD/zoo-mcp",
+   "checked": true,
+   "note": {
+    "en": "PyPI zoo-mcp 0.42.0, MIT; uses the Zoo API.",
+    "de": "PyPI zoo-mcp 0.42.0, MIT; nutzt die Zoo-API."
+   }
+  }
+ ],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

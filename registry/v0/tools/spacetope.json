@@ -1,0 +1,66 @@
+{
+ "id": "spacetope",
+ "aliases": [],
+ "name": "spacetope",
+ "kind": "analysis",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://aflow.adventurous.systems",
+  "repo": "https://github.com/Adventurous-Systems/spacetope"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2026-12-22"
+ },
+ "bench": null,
+ "summary": {
+  "en": "Turns a room programme into several checked 3D room layouts as cell complexes with corridors, stairs, lifts and doors. Engine of AFlow.",
+  "de": "Macht aus einem Raumprogramm mehrere geprüfte 3D-Raumanordnungen als Zellkomplexe mit Fluren, Treppen, Aufzügen und Türen. Engine von AFlow."
+ },
+ "licence": {
+  "en": "AGPL-3.0-or-later or commercial",
+  "de": "AGPL-3.0-or-later oder kommerziell"
+ },
+ "open_source": true,
+ "vendor": "Adventurous Systems",
+ "price": {
+  "en": "free",
+  "de": "kostenlos"
+ },
+ "version": {
+  "en": "0.0.1",
+  "de": "0.0.1"
+ },
+ "version_date": null,
+ "platforms": [
+  "linux",
+  "windows",
+  "macos",
+  "browser"
+ ],
+ "interfaces": [
+  "cli",
+  "script-api",
+  "gui"
+ ],
+ "reads": [],
+ "writes": [],
+ "topics": [
+  "bim",
+  "cad"
+ ],
+ "agent": {
+  "level": "none",
+  "route": null,
+  "evidence": null,
+  "note": null
+ },
+ "mcp": [],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

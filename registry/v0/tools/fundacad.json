@@ -1,0 +1,80 @@
+{
+ "id": "fundacad",
+ "aliases": [],
+ "name": "FundaCAD",
+ "kind": "cad",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://fundacad.dev/",
+  "repo": "https://github.com/Paraxdev/FundaCAD"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2026-12-27"
+ },
+ "bench": null,
+ "summary": {
+  "en": "Free parametric CAD for 3D printing with sketches, constraints and feature history. Through the built-in MCP server (about 40 tools, stated by the vendor), AI assistants build and check parts.",
+  "de": "Freies parametrisches CAD für den 3D-Druck mit Skizzen, Constraints und Feature-History. Über den eingebauten MCP-Server (rund 40 Werkzeuge, laut Anbieter) bauen und prüfen KI-Assistenten Teile."
+ },
+ "licence": {
+  "en": "AGPL-3.0",
+  "de": "AGPL-3.0"
+ },
+ "open_source": true,
+ "vendor": "Paraxdev",
+ "price": {
+  "en": "free",
+  "de": "kostenlos"
+ },
+ "version": {
+  "en": "v1.0.739 (Beta); FundaCAD 2.0.0-rc.1 (release candidate)",
+  "de": "v1.0.739 (Beta); FundaCAD 2.0.0-rc.1 (Release-Kandidat)"
+ },
+ "version_date": "2026-12-02",
+ "platforms": [
+  "windows",
+  "macos",
+  "linux"
+ ],
+ "interfaces": [
+  "gui",
+  "mcp",
+  "plugin-sdk"
+ ],
+ "reads": [
+  "STEP",
+  "IGES",
+  "DXF",
+  "SVG",
+  "STL",
+  "OBJ",
+  "3MF"
+ ],
+ "writes": [
+  "STEP",
+  "STL",
+  "3MF",
+  "GLB",
+  "DXF",
+  "SVG"
+ ],
+ "topics": [
+  "cad",
+  "ai"
+ ],
+ "agent": {
+  "level": "create",
+  "route": null,
+  "evidence": "declared",
+  "note": null
+ },
+ "mcp": [],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

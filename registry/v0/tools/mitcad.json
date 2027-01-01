@@ -1,0 +1,121 @@
+{
+ "id": "mitcad",
+ "aliases": [],
+ "name": "MitCad",
+ "kind": "cad",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://mitcad.org/",
+  "repo": "https://github.com/mitcad/Mitcad",
+  "docs": "https://mitcad.org/docs/api/"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2027-01-01"
+ },
+ "bench": null,
+ "summary": {
+  "en": "Open-source parametric desktop CAD on OCCT 8 with assemblies, drawings, sheet metal and CAM; simulation is experimental. Opens IFC and .rvt with storeys and elements; MCP server and CLI.",
+  "de": "Parametrisches Open-Source-Desktop-CAD auf OCCT 8 mit Baugruppen, Zeichnungen, Blech und CAM; die Simulation ist experimentell. Öffnet IFC und .rvt mit Geschossen und Bauteilen; MCP-Server und CLI."
+ },
+ "licence": {
+  "en": "MIT",
+  "de": "MIT"
+ },
+ "open_source": true,
+ "vendor": "MitCad contributors",
+ "price": {
+  "en": "free",
+  "de": "kostenlos"
+ },
+ "version": {
+  "en": "0.99.0",
+  "de": "0.99.0"
+ },
+ "version_date": "2026-12-30",
+ "platforms": [
+  "windows",
+  "linux",
+  "macos"
+ ],
+ "interfaces": [
+  "gui",
+  "cli",
+  "script-api",
+  "mcp"
+ ],
+ "reads": [
+  "IFC2X3",
+  "IFC4",
+  "IFC4X3",
+  "RVT",
+  "DWG",
+  "3DM",
+  "FCStd",
+  "F3D",
+  "IPT",
+  "SLDPRT",
+  "SLDASM",
+  "SolidCraft",
+  "STEP",
+  "IGES",
+  "STL",
+  "OBJ",
+  "DXF",
+  "3MF",
+  "SVG",
+  "IAM",
+  "BREP",
+  "glTF",
+  "XT"
+ ],
+ "writes": [
+  "STEP",
+  "IGES",
+  "BREP",
+  "STL",
+  "OBJ",
+  "DXF",
+  "DWG",
+  "3MF",
+  "USDZ",
+  "PDF",
+  "SVG",
+  "glTF",
+  "HTML"
+ ],
+ "topics": [
+  "bim",
+  "cad",
+  "fabrication"
+ ],
+ "agent": {
+  "level": "edit",
+  "route": "vendor",
+  "evidence": "declared",
+  "note": null
+ },
+ "mcp": [
+  {
+   "name": "mitcad-cli mcp",
+   "url": "https://github.com/mitcad/Mitcad/blob/main/docs/mcp.md",
+   "by": "vendor",
+   "transport": [
+    "stdio"
+   ],
+   "registry_id": null,
+   "checked": true,
+   "note": {
+    "en": "Runs without a window on a workspace folder, optionally read-only, or connected to the open app.",
+    "de": "Läuft ohne Oberfläche auf einem Arbeitsordner, wahlweise nur lesend, oder verbunden mit der offenen App."
+   }
+  }
+ ],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

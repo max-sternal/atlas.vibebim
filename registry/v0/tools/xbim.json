@@ -1,0 +1,78 @@
+{
+ "id": "xbim",
+ "aliases": [
+  "xbim-toolkit-xbim-essentials"
+ ],
+ "name": "xBIM Toolkit (Xbim.Essentials)",
+ "kind": "data-engine",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://www.nuget.org/packages/Xbim.Essentials",
+  "repo": "https://github.com/xBimTeam/XbimEssentials"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2026-12-22"
+ },
+ "bench": null,
+ "summary": {
+  "en": "Open-source .NET library that reads and writes IFC (also the IFC4x3 schema), with a geometry engine.",
+  "de": "Open-Source-Bibliothek für .NET, die IFC liest und schreibt (auch das Schema IFC4x3), mit Geometrie-Engine."
+ },
+ "licence": {
+  "en": "CDDL-1.0",
+  "de": "CDDL-1.0"
+ },
+ "open_source": true,
+ "vendor": "xBIM Team",
+ "price": {
+  "en": "free",
+  "de": "kostenlos"
+ },
+ "version": {
+  "en": "6.1.605",
+  "de": "6.1.605"
+ },
+ "version_date": "2026-07-15",
+ "platforms": [
+  "windows",
+  "linux",
+  "macos"
+ ],
+ "interfaces": [
+  "script-api"
+ ],
+ "reads": [
+  "IFC2X3",
+  "IFC4",
+  "IFC4X3",
+  "ifcXML",
+  "ifcZIP"
+ ],
+ "writes": [
+  "IFC2X3",
+  "IFC4",
+  "IFC4X3",
+  "wexBIM"
+ ],
+ "topics": [
+  "bim",
+  "cad",
+  "infrastructure",
+  "digital-twin"
+ ],
+ "agent": {
+  "level": "none",
+  "route": null,
+  "evidence": null,
+  "note": null
+ },
+ "mcp": [],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "id": "floorkit",
+ "aliases": [
+  "floorkit-ploterr"
+ ],
+ "name": "Floorkit (Ploterr)",
+ "kind": "bim-authoring",
+ "core": true,
+ "core_group": 4,
+ "links": {
+  "web": "https://ploterr.com/floorkit/",
+  "docs": "https://docs.ploterr.com/floorkit"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2026-12-22"
+ },
+ "bench": null,
+ "summary": {
+  "en": "TypeScript SDK for the browser on OpenGeometry: models buildings with their own BIM families, plans and sheets. Exports GLB, PDF and SVG; IFC and DXF are announced.",
+  "de": "TypeScript-SDK für den Browser auf OpenGeometry: modelliert Gebäude mit eigenen BIM-Familien, Plänen und Blättern. Exportiert GLB, PDF und SVG; IFC und DXF sind angekündigt."
+ },
+ "licence": {
+  "en": "proprietary; free for development, production needs a trial key (14 days) or a commercial licence; block catalogue CC BY 4.0 / Apache-2.0",
+  "de": "proprietär; frei für die Entwicklung, Produktion nur mit Testschlüssel (14 Tage) oder kommerzieller Lizenz; Block-Katalog CC BY 4.0 / Apache-2.0"
+ },
+ "open_source": false,
+ "vendor": "Ploterr",
+ "price": {
+  "en": "free (local/development); commercial licence for own domains",
+  "de": "kostenlos (lokal/Entwicklung); kommerzielle Lizenz für eigene Domains"
+ },
+ "version": {
+  "en": "@opengeometry/floorkit 2.0.0",
+  "de": "@opengeometry/floorkit 2.0.0"
+ },
+ "version_date": "2026-11-10",
+ "platforms": [
+  "browser",
+  "node"
+ ],
+ "interfaces": [
+  "script-api"
+ ],
+ "reads": [
+  "GeoJSON",
+  "JSON"
+ ],
+ "writes": [
+  "GLB",
+  "PDF",
+  "SVG",
+  "JSON"
+ ],
+ "topics": [
+  "bim",
+  "cad",
+  "gis"
+ ],
+ "agent": {
+  "level": "none",
+  "route": null,
+  "evidence": null,
+  "note": null
+ },
+ "mcp": [],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

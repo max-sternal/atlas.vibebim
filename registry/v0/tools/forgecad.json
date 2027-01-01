@@ -1,0 +1,89 @@
+{
+ "id": "forgecad",
+ "aliases": [],
+ "name": "ForgeCAD",
+ "kind": "code-cad",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://forgecad.io",
+  "repo": "https://github.com/KoStard/forgecad-public-kit"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2026-12-22"
+ },
+ "bench": null,
+ "summary": {
+  "en": "Parametric CAD as code in JS/TS (browser and CLI). Agents build assets ready for simulation; exports OpenUSD, MJCF, URDF and STEP; hosted MCP server.",
+  "de": "Parametrisches CAD als Code in JS/TS (Browser und CLI). Agenten bauen simulationsfähige Modelle; exportiert OpenUSD, MJCF, URDF und STEP; gehosteter MCP-Server."
+ },
+ "licence": {
+  "en": "proprietary: free only for personal non-commercial use, Pro for commercial use; AI training, evaluation and benchmarks need an Enterprise agreement",
+  "de": "proprietär: kostenlos nur für private, nichtkommerzielle Nutzung, gewerblich Pro; KI-Training, Evaluation und Benchmarks nur mit Enterprise-Vereinbarung"
+ },
+ "open_source": false,
+ "vendor": null,
+ "price": {
+  "en": "Freemium (forgecad.io/pricing)",
+  "de": "Freemium (forgecad.io/pricing)"
+ },
+ "version": {
+  "en": "0.13.0",
+  "de": "0.13.0"
+ },
+ "version_date": "2026-07-05",
+ "platforms": [
+  "browser",
+  "cloud",
+  "linux",
+  "macos",
+  "windows"
+ ],
+ "interfaces": [
+  "script-api",
+  "cli",
+  "mcp",
+  "gui"
+ ],
+ "reads": [],
+ "writes": [
+  "STEP",
+  "OpenUSD",
+  "MJCF",
+  "URDF"
+ ],
+ "topics": [
+  "cad",
+  "ai",
+  "digital-twin"
+ ],
+ "agent": {
+  "level": "create",
+  "route": "vendor",
+  "evidence": "declared",
+  "note": null
+ },
+ "mcp": [
+  {
+   "name": "ForgeCAD MCP",
+   "url": "https://forgecad.io/mcp",
+   "by": "vendor",
+   "transport": [
+    "streamable-http"
+   ],
+   "registry_id": "io.forgecad/mcp",
+   "checked": true,
+   "note": {
+    "en": "Registry version 1.0.0.",
+    "de": "Registry-Version 1.0.0."
+   }
+  }
+ ],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://atlas.vibebim.org/registry/v0/schema/exchange.schema.json",
+ "title": "VibeBIMAtlas exchange graph",
+ "description": "Formats and tools (nodes), directed connections (edges) and what a transfer does with 17 features. The edges link to a source; feature values link to one where it was found, the others are a draft.",
+ "type": "object",
+ "required": ["status", "about", "features", "nodes", "edges", "not_found"],
+ "properties": {
+  "status": {"const": "partly-sourced"},
+  "features": {"type": "array", "items": {"type": "object", "required": ["id", "g", "l", "d"], "properties": {"id": {"type": "string"}, "g": {"enum": ["G", "T", "Q"], "description": "geometry, topology, quality"}, "l": {"$ref": "#/$defs/text"}, "d": {"$ref": "#/$defs/text"}}}},
+  "nodes": {"type": "array", "items": {"type": "object", "required": ["id", "l", "type", "domains", "dim", "open", "p"], "properties": {
+   "id": {"type": "string"}, "l": {"$ref": "#/$defs/text"}, "type": {"enum": ["format", "tool"]}, "domains": {"type": "array", "items": {"enum": ["bim", "bem", "gis", "geometry", "etl"]}},
+   "dim": {"type": "array", "items": {"$ref": "#/$defs/dim"}}, "open": {"$ref": "#/$defs/cap"}, "version": {"$ref": "#/$defs/text", "description": "Version the values were written for"}, "atlas_version": {"$ref": "#/$defs/text", "description": "Latest version in tools.json, only when it is another one"}, "note": {"$ref": "#/$defs/text"}, "url": {"type": ["string", "null"]},
+   "atlas_id": {"type": ["string", "null"], "description": "id of the same tool in tools.json"}, "p": {"description": "Profile: feature id to value. A value without an entry in s is a draft.", "type": "object", "additionalProperties": {"$ref": "#/$defs/cap"}},
+   "s": {"description": "Sources of the profile: feature id to [link, note, day of the check].", "type": "object", "additionalProperties": {"type": "array", "prefixItems": [{"type": "string"}, {"$ref": "#/$defs/text"}, {"type": "string"}]}}}}},
+  "edges": {"type": "array", "items": {"type": "object", "required": ["s", "t", "kind", "by", "src", "checked", "r"], "properties": {
+   "s": {"type": "string", "description": "id of the node it starts from"}, "t": {"type": "string", "description": "id of the node it leads to"}, "kind": {"enum": ["format-format", "format-tool", "tool-format", "tool-tool"]},
+   "by": {"enum": ["native", "plugin", "cli", "library", "script", "cloud", "live-link"]}, "via": {"$ref": "#/$defs/text"}, "manual": {"type": "boolean", "description": "Underlay: the source is only a background, the model is redrawn by hand"}, "note": {"$ref": "#/$defs/text"}, "url": {"type": ["string", "null"]}, "conf": {"enum": ["high", "medium", "low"]},
+   "dim": {"type": ["object", "null"], "properties": {"in": {"$ref": "#/$defs/dim"}, "out": {"$ref": "#/$defs/dim"}}},
+   "src": {"type": "array", "minItems": 1, "items": {"type": "string"}, "description": "Links that show the connection"}, "checked": {"type": ["string", "null"], "description": "Day on which the link was found or confirmed; null: no check date"},
+   "r": {"description": "Feature id to [in, out, note, source, halves shown by the source]; without a source the value is a draft. Features that are missing here are derived from the profiles.", "type": "object", "additionalProperties": {"type": "array", "prefixItems": [{"enum": ["must", "should", "any", "must-not", null]}, {"enum": ["kept", "created", "changed", "lost", "absent", "checked", "repaired", "unknown", null]}, {"$ref": "#/$defs/text"}, {"type": ["string", "null"]}, {"type": "array", "items": {"enum": ["in", "out"]}}]}}}}},
+  "not_found": {"description": "Connections that were looked for without a source, or that a source rules out. Not part of the graph.", "type": "array", "items": {"type": "object", "required": ["s", "t", "reason", "src"], "properties": {"s": {"type": "string"}, "t": {"type": "string"}, "reason": {"enum": ["no-source", "refuted"]}, "note": {"$ref": "#/$defs/text"}, "src": {"type": "array", "items": {"type": "string"}}, "checked": {"type": ["string", "null"]}}}}
+ },
+ "$defs": {
+  "text": {"description": "English, German", "type": ["array", "null"], "items": {"type": "string"}, "minItems": 2, "maxItems": 2},
+  "cap": {"enum": ["yes", "partly", "no", "unknown"]},
+  "dim": {"enum": ["2d", "2.5d", "3d"]}
+ }
+}

@@ -1,0 +1,93 @@
+{
+ "id": "dataregium",
+ "aliases": [
+  "dataregium-opencde-server"
+ ],
+ "name": "Dataregium (OpenCDE server)",
+ "name_de": "Dataregium (OpenCDE-Server)",
+ "kind": "cde",
+ "core": true,
+ "core_group": 2,
+ "links": {
+  "web": "https://github.com/marwiss/Dataregium",
+  "repo": "https://github.com/marwiss/Dataregium"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2027-01-01"
+ },
+ "bench": null,
+ "summary": {
+  "en": "OpenCDE server (beta) for models, documents and issues with an MCP endpoint. An AI agent proposes changes to the model, a person approves them.",
+  "de": "OpenCDE-Server (Beta) für Modelle, Dokumente und Issues mit MCP-Endpunkt. Ein KI-Agent schlägt Änderungen am Modell vor, ein Mensch gibt sie frei."
+ },
+ "licence": {
+  "en": "AGPL-3.0-or-later (server); client package LGPL-3.0-or-later",
+  "de": "AGPL-3.0-or-later (Server); Client-Paket LGPL-3.0-or-later"
+ },
+ "open_source": true,
+ "vendor": null,
+ "price": {
+  "en": "free",
+  "de": "kostenlos"
+ },
+ "version": {
+  "en": "0.5.9",
+  "de": "0.5.9"
+ },
+ "version_date": "2026-12-31",
+ "platforms": [
+  "windows",
+  "macos",
+  "linux",
+  "cloud"
+ ],
+ "interfaces": [
+  "rest",
+  "mcp"
+ ],
+ "reads": [
+  "IFC",
+  "BCF",
+  "IDS",
+  "GeoPackage",
+  "GeoJSON"
+ ],
+ "writes": [
+  "IFC",
+  "BCF"
+ ],
+ "topics": [
+  "bim",
+  "ai",
+  "collaboration"
+ ],
+ "agent": {
+  "level": "propose",
+  "route": "vendor",
+  "evidence": "declared",
+  "note": null
+ },
+ "mcp": [
+  {
+   "name": "Dataregium MCP",
+   "url": "https://github.com/marwiss/Dataregium",
+   "by": "vendor",
+   "transport": [
+    "streamable-http"
+   ],
+   "registry_id": null,
+   "checked": true,
+   "note": {
+    "en": "243 tools, 31 of them read-only; some need the BIM functions to be switched on. Off by default.",
+    "de": "243 Werkzeuge, davon 31 nur lesend; ein Teil braucht zugeschaltete BIM-Funktionen. Ab Werk ausgeschaltet."
+   }
+  }
+ ],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

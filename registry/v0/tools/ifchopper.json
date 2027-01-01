@@ -1,0 +1,71 @@
+{
+ "id": "ifchopper",
+ "aliases": [],
+ "name": "IfcHopper",
+ "kind": "bim-authoring",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://ifchopper.github.io/grasshopper-documentation/",
+  "repo": "https://github.com/IfcHopper/grasshopper-code"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2026-12-27"
+ },
+ "bench": null,
+ "summary": {
+  "en": "Open-source plugin for Grasshopper (Rhino 8 and 9) that reads, creates, changes and deletes directly in IFC 4.3, 4 and 2x3 files. Handles parametric solids and alignments as well as meshes.",
+  "de": "Open-Source-Plugin für Grasshopper (Rhino 8 und 9), das direkt in IFC-Dateien (4.3, 4 und 2x3) liest, erzeugt, ändert und löscht. Verarbeitet neben Netzen auch parametrische Volumen und Trassen."
+ },
+ "licence": {
+  "en": "LGPL-3.0",
+  "de": "LGPL-3.0"
+ },
+ "open_source": true,
+ "vendor": "IfcHopper",
+ "price": {
+  "en": "free",
+  "de": "kostenlos"
+ },
+ "version": {
+  "en": "1.2.0",
+  "de": "1.2.0"
+ },
+ "version_date": "2026-12-26",
+ "platforms": [
+  "windows",
+  "macos"
+ ],
+ "interfaces": [
+  "gui",
+  "script-api"
+ ],
+ "reads": [
+  "IFC2X3",
+  "IFC4",
+  "IFC4X3"
+ ],
+ "writes": [
+  "IFC2X3",
+  "IFC4",
+  "IFC4X3"
+ ],
+ "topics": [
+  "bim",
+  "infrastructure"
+ ],
+ "agent": {
+  "level": "none",
+  "route": null,
+  "evidence": null,
+  "note": null
+ },
+ "mcp": [],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

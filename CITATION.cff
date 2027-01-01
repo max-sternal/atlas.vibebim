@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: If you use the catalogue, please cite it.
+title: VibeBIMAtlas
+type: dataset
+version: 0.16.0
+date-released: 2027-01-01
+url: https://atlas.vibebim.org/
+repository-code: https://github.com/max-sternal/atlas.vibebim
+license: CC-BY-4.0
+authors:
+  - name: VibeBIM

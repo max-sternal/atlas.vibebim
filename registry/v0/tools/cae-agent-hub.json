@@ -1,0 +1,89 @@
+{
+ "id": "cae-agent-hub",
+ "aliases": [],
+ "name": "CAE Agent Hub",
+ "kind": "ai-agent",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://github.com/Cai-aa/CAE-Agent-Hub",
+  "repo": "https://github.com/Cai-aa/CAE-Agent-Hub",
+  "docs": "https://github.com/Cai-aa/CAE-Agent-Hub/blob/c2849bcd4cf7e0a1bbb80964b63eca3a5f3bc682/README.md"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2026-12-23"
+ },
+ "bench": null,
+ "summary": {
+  "en": "Collection of MCP servers and agent skills with which an AI assistant operates simulation programs such as Abaqus, Ansys, COMSOL and CalculiX. Result viewer in the browser; no BIM.",
+  "de": "Sammlung von MCP-Servern und Agent-Skills, mit denen ein KI-Assistent Simulationsprogramme wie Abaqus, Ansys, COMSOL und CalculiX bedient. Ergebnis-Betrachter im Browser; kein BIM."
+ },
+ "licence": {
+  "en": "MIT",
+  "de": "MIT"
+ },
+ "open_source": true,
+ "vendor": "Cai-aa",
+ "price": {
+  "en": "free",
+  "de": "kostenlos"
+ },
+ "version": {
+  "en": "1.0.2",
+  "de": "1.0.2"
+ },
+ "version_date": "2026-08-22",
+ "platforms": [
+  "windows",
+  "linux",
+  "macos"
+ ],
+ "interfaces": [
+  "mcp",
+  "cli",
+  "gui"
+ ],
+ "reads": [
+  "STEP",
+  "INP"
+ ],
+ "writes": [
+  "STEP",
+  "CSV",
+  "PNG"
+ ],
+ "topics": [
+  "cad",
+  "ai",
+  "structural"
+ ],
+ "agent": {
+  "level": "create",
+  "route": "vendor",
+  "evidence": "declared",
+  "note": null
+ },
+ "mcp": [
+  {
+   "name": "CAE Agent Hub",
+   "url": "https://github.com/Cai-aa/CAE-Agent-Hub",
+   "by": "vendor",
+   "transport": [
+    "stdio"
+   ],
+   "registry_id": null,
+   "checked": true,
+   "note": {
+    "en": "One separate server for each program.",
+    "de": "Je Programm ein eigener Server."
+   }
+  }
+ ],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "id": "sindricad",
+ "aliases": [],
+ "name": "SindriCAD",
+ "kind": "cad",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "repo": "https://github.com/MakerViking/sindricad"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2026-12-22"
+ },
+ "bench": null,
+ "summary": {
+  "en": "Parametric CAD for 3D printing on build123d/OCCT with multicolour export to OrcaSlicer, the origin of FundaCAD. AI agents read the open document and, once enabled, edit it.",
+  "de": "Parametrisches CAD für den 3D-Druck auf build123d/OCCT mit Mehrfarben-Export zu OrcaSlicer, Ausgangsprojekt von FundaCAD. KI-Agenten lesen das offene Dokument und bearbeiten es nach Freischaltung."
+ },
+ "licence": {
+  "en": "AGPL-3.0",
+  "de": "AGPL-3.0"
+ },
+ "open_source": true,
+ "vendor": "MakerViking",
+ "price": {
+  "en": "free",
+  "de": "kostenlos"
+ },
+ "version": {
+  "en": "rolling beta (last named version 0.1.274)",
+  "de": "rollierende Beta (letzter benannter Stand 0.1.274)"
+ },
+ "version_date": "2026-10-29",
+ "platforms": [
+  "windows",
+  "macos",
+  "linux"
+ ],
+ "interfaces": [
+  "gui",
+  "mcp"
+ ],
+ "reads": [
+  "STEP",
+  "BREP",
+  "STL",
+  "3MF",
+  "OBJ",
+  "GLB"
+ ],
+ "writes": [
+  "STEP",
+  "STL",
+  "3MF",
+  "GLB"
+ ],
+ "topics": [
+  "cad",
+  "ai"
+ ],
+ "agent": {
+  "level": "edit",
+  "route": "vendor",
+  "evidence": "declared",
+  "note": null
+ },
+ "mcp": [
+  {
+   "name": "sindri-mcp",
+   "url": "https://github.com/MakerViking/sindricad/blob/main/docs/AGENT.md",
+   "by": "vendor",
+   "transport": [
+    "stdio"
+   ],
+   "registry_id": null,
+   "checked": true,
+   "note": {
+    "en": "Reading always; editing only after enabling it in the settings. Saving and export need confirmation.",
+    "de": "Lesen immer; Bearbeiten erst nach Freischaltung in den Einstellungen. Speichern und Export brauchen eine Bestätigung."
+   }
+  }
+ ],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

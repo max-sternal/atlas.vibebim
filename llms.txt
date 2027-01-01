@@ -1,0 +1,48 @@
+# VibeBIMAtlas
+
+> Open catalogue of 199 BIM, CAD and geometry tools for people and AI agents: agent access, MCP servers, formats, licences. Version 0.16.0 of 2027-01-01.
+
+185 of 199 tools were compared with their sources; 14 could not be verified. Values are declared by vendors or read from code and documentation. They are not measured. Measured results are on https://bench.vibebim.org/
+
+## Data
+
+- [Index](https://atlas.vibebim.org/registry/index.json): version, counts, checksums
+- [All data](https://atlas.vibebim.org/registry/v0/all.json): tools, projects and data sets in one file; `check.status` says which entries are checked
+- [Tools](https://atlas.vibebim.org/registry/v0/tools.json): 199 tools; one tool: https://atlas.vibebim.org/registry/v0/tools/{id}.json; also as [CSV](https://atlas.vibebim.org/data/tools.csv)
+- [Projects](https://atlas.vibebim.org/registry/v0/projects.json): 43 public projects, programmes and platforms; also as [CSV](https://atlas.vibebim.org/data/projects.csv)
+- [Data sets](https://atlas.vibebim.org/registry/v0/datasets.json): 58 sources of IFC and other test models with their licence; also as [CSV](https://atlas.vibebim.org/data/datasets.csv)
+- [MCP servers](https://atlas.vibebim.org/registry/v0/mcp-servers.json): with transport and id in the official MCP Registry
+- [Schema](https://atlas.vibebim.org/registry/v0/schema/tool.schema.json)
+- [All tools](https://atlas.vibebim.org/registry/v0/all-tools.json): 4,028 entries from 19 public lists and this catalogue, not checked one by one; also as [CSV](https://atlas.vibebim.org/data/all-tools.csv)
+- [CAD](https://atlas.vibebim.org/registry/v0/cad.json): 73 tools, 19 columns; CAD tools and their functions; also as [CSV](https://atlas.vibebim.org/data/cad.csv)
+- [GIS](https://atlas.vibebim.org/registry/v0/gis.json): 51 tools, 18 columns; GIS tools and their functions; also as [CSV](https://atlas.vibebim.org/data/gis.csv)
+- [Functions](https://atlas.vibebim.org/registry/v0/functions.json): 159 tools, 12 columns; checked tools and the 12 areas they cover; also as [CSV](https://atlas.vibebim.org/data/functions.csv)
+- [Modelling](https://atlas.vibebim.org/registry/v0/modelling.json): 71 tools, 31 columns; modelling operations per tool, partly without a source; also as [CSV](https://atlas.vibebim.org/data/modelling.csv)
+- [Formats](https://atlas.vibebim.org/registry/v0/formats.json): 159 tools, 69 columns; who reads and writes which format; also as [CSV](https://atlas.vibebim.org/data/formats.csv)
+- [Georeferencing](https://atlas.vibebim.org/registry/v0/georeferencing.json): 69 tools, 13 columns; georeferencing per tool, standards and pitfalls, partly without a source; also as [CSV](https://atlas.vibebim.org/data/georeferencing.csv)
+- [Exchange graph](https://atlas.vibebim.org/registry/v0/exchange.json): 181 directed connections between 43 formats and tools, each with a source; [schema](https://atlas.vibebim.org/registry/v0/schema/exchange.schema.json), [CSV](https://atlas.vibebim.org/data/exchange.csv)
+- [Network](https://atlas.vibebim.org/registry/v0/network.json): which checked tools share a technology, vendor or format; [CSV](https://atlas.vibebim.org/data/network.csv)
+- [Organisations](https://atlas.vibebim.org/registry/v0/organisations.json): 44 organisations; also as [CSV](https://atlas.vibebim.org/data/organisations.csv). `open.standards` null: the organisation publishes no standard of its own.
+- [Media](https://atlas.vibebim.org/registry/v0/media.json): 20 magazines, portals and newsletters; also as [CSV](https://atlas.vibebim.org/data/media.csv).
+- [Agent skills](https://atlas.vibebim.org/registry/v0/skills.json): 59 packages, plus directories and single skills; also as [CSV](https://atlas.vibebim.org/data/skills.csv). `read` is the day the repository was read, `install_note` names what an installation runs or allows, with links to the files. The quality was not tested.
+- [Related benchmarks](https://atlas.vibebim.org/registry/v0/benchmarks.json): 98 benchmarks and studies; also as [CSV](https://atlas.vibebim.org/data/benchmarks.csv). `title` is the original title, `summary` is a short description, `best` was read on the day in `seen`.
+- These four are not checked one by one; `seen` is the day to which an entry refers.
+- [Latest versions](https://atlas.vibebim.org/registry/v0/timeline.json): 185 checked tools by date of their latest version, newest first; a date can be a year, a month or a day; null means that none was found, `last_activity` is then the day of the last known activity; also as [CSV](https://atlas.vibebim.org/data/timeline.csv)
+
+## How to read it
+
+- `check.status` in an entry: "checked" means compared with its sources on `check.date`; "unverified" means that the entry could not be verified, so only name, link and kind are given.
+- `checked` at the top of a file: true where the file rests on the check described above (`cad.json`, `gis.json`, `formats.json`, `timeline.json`); false where its values were not checked one by one (`all-tools.json`, `functions.json`, `modelling.json`, `georeferencing.json`, `exchange.json`, `network.json`, `organisations.json`, `media.json`, `skills.json`, `benchmarks.json`). `mcp-servers.json` has `checked` in every entry, the files without either have `check`.
+- `topics` are ids: `bim` (BIM), `cad` (CAD), `gis` (GIS & geodata), `ai` (AI & agents), `structural` (Structural engineering), `energy` (Energy & building physics), `mep` (Building services (MEP)), `sustainability` (Sustainability & circularity), `infrastructure` (Infrastructure & civil), `construction-management` (Construction & project management), `cost` (Cost & quantities), `digital-twin` (Digital twin & operations), `scan` (Scan & point cloud), `visualization` (Visualisation & 3D graphics), `collaboration` (Collaboration & CDE), `data-spaces` (Data spaces & exchange), `standards` (Standards), `classification` (Classification & properties), `permitting` (Permitting & compliance), `processes` (Adoption & processes), `fabrication` (Fabrication & 3D printing).
+- `agent.level`: none, read, propose, edit, create or unknown; the highest level documented for an agent from outside. `agent.route`: provided by the vendor or the community.
+- `all-tools.json`: `rows` are arrays in the order of `fields`; `lists` inside a row are positions in the top-level `lists`. Topic, type, licence, host and MCP server were assigned by keyword rules. `atlas_id` leads to a tool in `tools.json`; ids under `not_verified` could not be verified.
+- Overviews (`cad.json`, `gis.json`, `functions.json`, `modelling.json`, `formats.json`, `georeferencing.json`): `cols` are functions with label `l` and definition `d`, `rows` are tools, `c` maps a column id to [code, detail, source]; `codes` explains the codes. A row with `check` "unverified" is a tool whose own entry in the Atlas could not be confirmed. A missing cell means that nothing was found, not that the tool cannot do it. Cells in functions are not checked one by one. In modelling and georeferencing a cell without a source comes from general knowledge.
+- `exchange.json`: an edge leads from `s` to `t`, and `src` links to its source. `checked` is the day on which the link was checked. `not_found` lists 3 connections that are not in the graph; `reason` says why: "no-source" for 2 (no source found), "refuted" for 1 (a source, linked in `src`, rules it out). The feature values are `p` in nodes and `r` in edges as [in, out, note, source, halves]. A value of `p` is backed by `s` (source, note, day), a value of `r` by its fourth item. Values without a source are a draft. Features that `r` does not name are derived from the two profiles; the rule and the path search are in https://atlas.vibebim.org/assets/exchange-rules.js
+- `open_source` null: mixed, contradictory or not stated. Read `licence`.
+- Text fields have `en` and `de`. `name` is English; `name_de` is there only where the German name differs.
+- Licence of the data: CC BY 4.0, name VibeBIMAtlas.
+
+## More
+
+- [Method](https://atlas.vibebim.org/docs/): selection, levels, checking, corrections
+- [Changes](https://atlas.vibebim.org/changes/)

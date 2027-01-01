@@ -1,0 +1,69 @@
+{
+ "id": "truck",
+ "aliases": [],
+ "name": "Truck",
+ "kind": "kernel",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "repo": "https://github.com/ricosjp/truck"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2027-01-01"
+ },
+ "bench": null,
+ "summary": {
+  "en": "Modular B-rep and NURBS kernel in Rust with crates for modelling, Boolean operations, STEP, meshes and WebGPU rendering.",
+  "de": "Modularer B-Rep- und NURBS-Kern in Rust mit Crates für Modellieren, Boolesche Operationen, STEP, Meshes und WebGPU-Rendering."
+ },
+ "licence": {
+  "en": "Apache-2.0",
+  "de": "Apache-2.0"
+ },
+ "open_source": true,
+ "vendor": "RICOS Co. Ltd.",
+ "price": {
+  "en": "free",
+  "de": "kostenlos"
+ },
+ "version": {
+  "en": "truck-modeling 0.7.0 / truck-shapeops 0.5.0",
+  "de": "truck-modeling 0.7.0 / truck-shapeops 0.5.0"
+ },
+ "version_date": "2026-12-29",
+ "platforms": [
+  "linux",
+  "macos",
+  "windows",
+  "browser"
+ ],
+ "interfaces": [
+  "script-api"
+ ],
+ "reads": [
+  "STEP"
+ ],
+ "writes": [
+  "STEP",
+  "OBJ",
+  "STL"
+ ],
+ "topics": [
+  "cad",
+  "visualization"
+ ],
+ "agent": {
+  "level": "none",
+  "route": null,
+  "evidence": null,
+  "note": null
+ },
+ "mcp": [],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

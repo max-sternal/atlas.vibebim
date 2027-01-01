@@ -1,0 +1,96 @@
+{
+ "id": "bricscad-bim",
+ "aliases": [
+  "bricscad-bim-v27"
+ ],
+ "name": "BricsCAD BIM V27",
+ "kind": "bim-authoring",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://bricscad.octave.com",
+  "docs": "https://boa.bricscad.octave.com/common/releasenotes.jsp"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2026-12-22"
+ },
+ "bench": null,
+ "summary": {
+  "en": "CAD and BIM platform based on DWG (Hexagon/Bricsys, now under the 'Octave' brand); the current version is V27.",
+  "de": "CAD- und BIM-Plattform auf DWG-Basis (Hexagon/Bricsys, jetzt unter der Marke 'Octave'); die aktuelle Version ist V27."
+ },
+ "licence": {
+  "en": "proprietary",
+  "de": "proprietär"
+ },
+ "open_source": false,
+ "vendor": "Bricsys, Octave brand",
+ "price": {
+  "en": "Purchase or subscription",
+  "de": "Kauf/Abo"
+ },
+ "version": {
+  "en": "V27.1.06",
+  "de": "V27.1.06"
+ },
+ "version_date": null,
+ "platforms": [
+  "windows",
+  "macos",
+  "linux"
+ ],
+ "interfaces": [
+  "gui",
+  "script-api",
+  "plugin-sdk",
+  "mcp"
+ ],
+ "reads": [
+  "DWG",
+  "DXF",
+  "IFC2X3",
+  "IFC4",
+  "RVT",
+  "STEP",
+  "3DM"
+ ],
+ "writes": [
+  "DWG",
+  "IFC2X3",
+  "IFC4",
+  "PDF"
+ ],
+ "topics": [
+  "bim",
+  "cad"
+ ],
+ "agent": {
+  "level": "edit",
+  "route": "community",
+  "evidence": "declared",
+  "note": null
+ },
+ "mcp": [
+  {
+   "name": "BricsCAD MCP",
+   "url": "https://github.com/alesdev88/bricscad-mcp",
+   "by": "community",
+   "transport": [
+    "stdio"
+   ],
+   "registry_id": "io.github.alesdev88/bricscad-mcp",
+   "checked": true,
+   "note": {
+    "en": "Requires BricsCAD.",
+    "de": "Braucht BricsCAD."
+   }
+  }
+ ],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

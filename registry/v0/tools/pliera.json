@@ -1,0 +1,68 @@
+{
+ "id": "pliera",
+ "aliases": [
+  "pliera-ehem-neobim"
+ ],
+ "name": "Pliera (NeoBIM)",
+ "kind": "bim-authoring",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://aecmag.com/bim/pliera-a-new-bim-2-0/"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2026-12-22"
+ },
+ "bench": null,
+ "summary": {
+  "en": "AI-supported platform for early design: Pliera Gen checks the feasibility of residential sites in Germany, Pliera One for general modelling is in alpha.",
+  "de": "KI-gestützte Plattform für den frühen Entwurf: Pliera Gen prüft die Machbarkeit von Wohnbau-Standorten in Deutschland, Pliera One zum allgemeinen Modellieren ist in der Alpha."
+ },
+ "licence": {
+  "en": "proprietary",
+  "de": "proprietär"
+ },
+ "open_source": false,
+ "vendor": "NeoBIM",
+ "price": {
+  "en": "Pliera Gen: Starter 99 EUR/month, Pro 499 EUR/month, Enterprise on request; Pliera One not published",
+  "de": "Pliera Gen: Starter 99 EUR/Monat, Pro 499 EUR/Monat, Enterprise auf Anfrage; Pliera One nicht veröffentlicht"
+ },
+ "version": null,
+ "version_date": null,
+ "platforms": [
+  "browser",
+  "cloud"
+ ],
+ "interfaces": [],
+ "reads": [
+  "IFC",
+  "DXF",
+  "DWG"
+ ],
+ "writes": [
+  "IFC",
+  "RVT",
+  "DWG",
+  "PDF"
+ ],
+ "topics": [
+  "bim",
+  "cad",
+  "ai"
+ ],
+ "agent": {
+  "level": "create",
+  "route": null,
+  "evidence": "declared",
+  "note": null
+ },
+ "mcp": [],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

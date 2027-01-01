@@ -1,0 +1,94 @@
+{
+ "id": "text-to-cad",
+ "aliases": [
+  "text-to-cad-earthtojake"
+ ],
+ "name": "text-to-cad (earthtojake)",
+ "kind": "ai-agent",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://www.texttocad.dev",
+  "repo": "https://github.com/earthtojake/text-to-cad"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2027-01-01"
+ },
+ "bench": null,
+ "summary": {
+  "en": "Agent skills with which an AI agent writes build123d models in Python, builds and displays them. Also 2D drawings, PCB, URDF, manufacturing checks and FEA stress checks.",
+  "de": "Agent-Skills, mit denen ein KI-Agent build123d-Modelle in Python schreibt, baut und anzeigt. Dazu 2D-Zeichnungen, PCB, URDF, Fertigbarkeits- und FEM-Festigkeitsprüfungen."
+ },
+ "licence": {
+  "en": "MIT",
+  "de": "MIT"
+ },
+ "open_source": true,
+ "vendor": null,
+ "price": {
+  "en": "free",
+  "de": "kostenlos"
+ },
+ "version": {
+  "en": "cad 0.11.32",
+  "de": "cad 0.11.32"
+ },
+ "version_date": "2026-12-31",
+ "platforms": [
+  "linux",
+  "macos",
+  "windows"
+ ],
+ "interfaces": [
+  "cli",
+  "script-api",
+  "plugin-sdk",
+  "mcp"
+ ],
+ "reads": [],
+ "writes": [
+  "STEP",
+  "STL",
+  "3MF",
+  "GLB",
+  "DXF",
+  "PDF",
+  "KiCad",
+  "URDF",
+  "SRDF",
+  "MJCF"
+ ],
+ "topics": [
+  "cad",
+  "ai"
+ ],
+ "agent": {
+  "level": "create",
+  "route": "vendor",
+  "evidence": "declared",
+  "note": null
+ },
+ "mcp": [
+  {
+   "name": "CAD MCP (cad mcp)",
+   "url": "https://github.com/earthtojake/text-to-cad/blob/main/apps/mcp/README.md",
+   "by": "vendor",
+   "transport": [
+    "stdio"
+   ],
+   "registry_id": null,
+   "checked": true,
+   "note": {
+    "en": "CAD viewer as an MCP App, started with cad mcp. Only the Codex app gets tools; other agents use the skills and the CLI.",
+    "de": "CAD-Viewer als MCP App, gestartet mit cad mcp. Werkzeuge erhält nur die Codex-App; andere Agenten nutzen Skills und CLI."
+   }
+  }
+ ],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

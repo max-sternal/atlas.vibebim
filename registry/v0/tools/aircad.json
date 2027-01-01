@@ -1,0 +1,74 @@
+{
+ "id": "aircad",
+ "aliases": [],
+ "name": "Aircad",
+ "kind": "cad",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://aircad.com/",
+  "docs": "https://aircad.com/docs"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2026-12-22"
+ },
+ "bench": null,
+ "summary": {
+  "en": "CAD in the browser (OCCT kernel): 2D drafting, solids and surfaces, an AI command line whose changes you approve, and a scripting API. MCP access is in early access.",
+  "de": "CAD im Browser (OCCT-Kern): 2D-Zeichnen, Volumen und Flächen, eine KI-Kommandozeile mit Freigabe der Änderungen und eine Skript-API. Der MCP-Zugang ist im Early Access."
+ },
+ "licence": {
+  "en": "proprietary",
+  "de": "proprietär"
+ },
+ "open_source": false,
+ "vendor": "Aircad",
+ "price": {
+  "en": "Free (3 files); Pro USD 29/month or USD 290/year; Founder's Club USD 19/month (limited time); Team USD 35/month per editor",
+  "de": "Free (3 Dateien); Pro 29 USD/Monat oder 290 USD/Jahr; Founder's Club 19 USD/Monat (befristet); Team 35 USD/Monat je Editor"
+ },
+ "version": null,
+ "version_date": null,
+ "platforms": [
+  "browser"
+ ],
+ "interfaces": [
+  "gui",
+  "script-api",
+  "mcp",
+  "built-in-assistant"
+ ],
+ "reads": [
+  "DWG",
+  "DXF",
+  "STEP",
+  "3DM"
+ ],
+ "writes": [
+  "DWG",
+  "DXF",
+  "STEP",
+  "3DM",
+  "STL",
+  "OBJ"
+ ],
+ "topics": [
+  "cad",
+  "ai",
+  "collaboration"
+ ],
+ "agent": {
+  "level": "create",
+  "route": null,
+  "evidence": "declared",
+  "note": null
+ },
+ "mcp": [],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

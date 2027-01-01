@@ -1,0 +1,83 @@
+{
+ "id": "materializr",
+ "aliases": [],
+ "name": "Materializr",
+ "kind": "cad",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://materializr.com",
+  "repo": "https://github.com/materializr-cad/materializr"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2027-01-01"
+ },
+ "bench": null,
+ "summary": {
+  "en": "Open-source parametric CAD for makers on OCCT, for desktop, iPad and Android tablets. The AI assistant turns voice commands into modelling steps that can be undone.",
+  "de": "Quelloffenes parametrisches CAD für Maker auf OCCT, für Desktop, iPad und Android-Tablets. Der KI-Assistent macht aus Sprachbefehlen Modellierschritte, die sich rückgängig machen lassen."
+ },
+ "licence": {
+  "en": "GPL-3.0 (with additional permissions under section 7)",
+  "de": "GPL-3.0 (mit Zusatzrechten nach Abschnitt 7)"
+ },
+ "open_source": true,
+ "vendor": null,
+ "price": {
+  "en": "free",
+  "de": "kostenlos"
+ },
+ "version": {
+  "en": "1.8.1",
+  "de": "1.8.1"
+ },
+ "version_date": "2026-12-28",
+ "platforms": [
+  "windows",
+  "macos",
+  "linux",
+  "ipad",
+  "android"
+ ],
+ "interfaces": [
+  "gui",
+  "built-in-assistant"
+ ],
+ "reads": [
+  "STEP",
+  "IGES",
+  "STL",
+  "OBJ",
+  "3MF",
+  "SVG",
+  "DXF"
+ ],
+ "writes": [
+  "STEP",
+  "IGES",
+  "STL",
+  "OBJ",
+  "3MF",
+  "SVG",
+  "DXF",
+  "PDF"
+ ],
+ "topics": [
+  "cad",
+  "ai"
+ ],
+ "agent": {
+  "level": "create",
+  "route": null,
+  "evidence": "declared",
+  "note": null
+ },
+ "mcp": [],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

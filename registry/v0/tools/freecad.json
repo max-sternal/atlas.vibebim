@@ -1,0 +1,121 @@
+{
+ "id": "freecad",
+ "aliases": [
+  "freecad-1-1-bim-workbench"
+ ],
+ "name": "FreeCAD 26.3 (BIM Workbench)",
+ "kind": "bim-authoring",
+ "core": true,
+ "core_group": 1,
+ "links": {
+  "web": "https://www.freecad.org",
+  "repo": "https://github.com/FreeCAD/FreeCAD"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2026-12-22"
+ },
+ "bench": "https://bench.vibebim.org/#tool-freecad",
+ "summary": {
+  "en": "Open-source parametric CAD on OCCT with BIM Workbench and NativeIFC (via IfcOpenShell). Three releases per year since 26.3.",
+  "de": "Parametrisches Open-Source-CAD auf OCCT mit BIM-Workbench und NativeIFC (über IfcOpenShell). Seit 26.3 drei Releases pro Jahr."
+ },
+ "licence": {
+  "en": "LGPL-2.1",
+  "de": "LGPL-2.1"
+ },
+ "open_source": true,
+ "vendor": "FreeCAD project",
+ "price": {
+  "en": "free",
+  "de": "kostenlos"
+ },
+ "version": {
+  "en": "26.3",
+  "de": "26.3"
+ },
+ "version_date": "2026-12-03",
+ "platforms": [
+  "windows",
+  "macos",
+  "linux"
+ ],
+ "interfaces": [
+  "gui",
+  "script-api",
+  "cli",
+  "plugin-sdk"
+ ],
+ "reads": [
+  "FCStd",
+  "STEP",
+  "IGES",
+  "IFC2X3",
+  "IFC4",
+  "DWG",
+  "DXF",
+  "STL",
+  "OBJ"
+ ],
+ "writes": [
+  "IFC2X3",
+  "IFC4",
+  "IFC4X3",
+  "FCStd",
+  "STEP",
+  "DXF",
+  "STL",
+  "SVG",
+  "PDF"
+ ],
+ "topics": [
+  "bim",
+  "cad"
+ ],
+ "agent": {
+  "level": "create",
+  "route": "community",
+  "evidence": "declared",
+  "note": null
+ },
+ "mcp": [
+  {
+   "name": "freecad-mcp (neka-nat)",
+   "url": "https://github.com/neka-nat/freecad-mcp",
+   "by": "community",
+   "transport": [],
+   "registry_id": "io.github.neka-nat/freecad-mcp",
+   "checked": true,
+   "note": null
+  },
+  {
+   "name": "freecad-robust-mcp",
+   "url": "https://pypi.org/project/freecad-robust-mcp/",
+   "by": "community",
+   "transport": [],
+   "registry_id": null,
+   "checked": true,
+   "note": null
+  },
+  {
+   "name": "freecad-mcp (blwfish)",
+   "url": "https://github.com/blwfish/freecad-mcp",
+   "by": "community",
+   "transport": [
+    "stdio"
+   ],
+   "registry_id": "io.github.blwfish/freecad-mcp",
+   "checked": true,
+   "note": {
+    "en": "Modelling, PartDesign and CAM, no BIM tools mentioned; registry version 8.7.1.",
+    "de": "Modellieren, PartDesign und CAM, keine BIM-Werkzeuge genannt; Registry-Version 8.7.1."
+   }
+  }
+ ],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

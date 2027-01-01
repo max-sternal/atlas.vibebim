@@ -1,0 +1,68 @@
+{
+ "id": "solidcore",
+ "aliases": [],
+ "name": "solidcore",
+ "kind": "kernel",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://tangency-labs.github.io/solidcore/",
+  "repo": "https://github.com/tangency-labs/solidcore"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2026-12-22"
+ },
+ "bench": null,
+ "summary": {
+  "en": "B-rep kernel of SolidCraft in Rust, a port of NVIDIA's SMLib with further developments such as the rolling-ball blend. NURBS, booleans, fillets and STEP; also runs as WASM.",
+  "de": "B-Rep-Kern von SolidCraft in Rust, eine Portierung von NVIDIAs SMLib mit Weiterentwicklungen wie dem Rolling-Ball-Blend. NURBS, Booleans, Fillets und STEP; läuft auch als WASM."
+ },
+ "licence": {
+  "en": "Apache-2.0",
+  "de": "Apache-2.0"
+ },
+ "open_source": true,
+ "vendor": "Tangency Labs",
+ "price": {
+  "en": "free",
+  "de": "kostenlos"
+ },
+ "version": {
+  "en": "1.0.1 (API experimental)",
+  "de": "1.0.1 (API experimentell)"
+ },
+ "version_date": "2026-10-30",
+ "platforms": [
+  "windows",
+  "macos",
+  "linux",
+  "browser"
+ ],
+ "interfaces": [
+  "script-api"
+ ],
+ "reads": [
+  "STEP"
+ ],
+ "writes": [
+  "STEP",
+  "Mesh"
+ ],
+ "topics": [
+  "cad"
+ ],
+ "agent": {
+  "level": "none",
+  "route": null,
+  "evidence": null,
+  "note": null
+ },
+ "mcp": [],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

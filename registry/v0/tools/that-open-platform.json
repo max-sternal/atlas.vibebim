@@ -1,0 +1,88 @@
+{
+ "id": "that-open-platform",
+ "aliases": [],
+ "name": "That Open Platform",
+ "kind": "cde",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://thatopen.com/platform/",
+  "repo": "https://github.com/ThatOpen/platform_services"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2027-01-01"
+ },
+ "bench": null,
+ "summary": {
+  "en": "Browser platform for AECO software with CDE, coordination, model editing, drawings and automations. Plugins for Revit and Rhino; official MCP server.",
+  "de": "Browser-Plattform für AECO-Software mit CDE, Koordination, Modellbearbeitung, Plänen und Automationen. Plugins für Revit und Rhino; offizieller MCP-Server."
+ },
+ "licence": {
+  "en": "proprietary; engine, Fragments and CLI/MCP package MIT",
+  "de": "proprietär; Engine, Fragments und CLI/MCP-Paket MIT"
+ },
+ "open_source": null,
+ "vendor": "That Open Company",
+ "price": {
+  "en": "Free (30 days, 2 GB) / Pro from USD 100 in credits (1 credit = 1 USD) / Enterprise",
+  "de": "Free (30 Tage, 2 GB) / Pro ab 100 USD in Credits (1 Credit = 1 USD) / Enterprise"
+ },
+ "version": {
+  "en": "CLI/MCP @thatopen/services 0.37.9",
+  "de": "CLI/MCP @thatopen/services 0.37.9"
+ },
+ "version_date": "2026-12-31",
+ "platforms": [
+  "cloud",
+  "browser"
+ ],
+ "interfaces": [
+  "gui",
+  "mcp",
+  "rest",
+  "cli"
+ ],
+ "reads": [
+  "IFC",
+  "Revit",
+  "Rhino"
+ ],
+ "writes": [
+  "IFC"
+ ],
+ "topics": [
+  "bim",
+  "cad",
+  "ai",
+  "collaboration"
+ ],
+ "agent": {
+  "level": "create",
+  "route": "vendor",
+  "evidence": "declared",
+  "note": null
+ },
+ "mcp": [
+  {
+   "name": "thatopen mcp (@thatopen/services)",
+   "url": "https://github.com/ThatOpen/platform_services/blob/main/docs/cli/mcp.md",
+   "by": "vendor",
+   "transport": [
+    "stdio"
+   ],
+   "registry_id": null,
+   "checked": true,
+   "note": {
+    "en": "Two tools that relay commands to an app open in the browser. What an agent can do depends on the commands of that app.",
+    "de": "Zwei Werkzeuge, die Befehle an eine im Browser offene App weiterleiten. Was ein Agent kann, hängt von den Befehlen der App ab."
+   }
+  }
+ ],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

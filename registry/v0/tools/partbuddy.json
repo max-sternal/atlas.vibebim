@@ -1,0 +1,67 @@
+{
+ "id": "partbuddy",
+ "aliases": [],
+ "name": "PartBuddy",
+ "kind": "cad",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://partbuddy.github.io/",
+  "repo": "https://github.com/PartBuddy/partbuddy"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2027-01-01"
+ },
+ "bench": null,
+ "summary": {
+  "en": "Free desktop app in which an AI assistant designs parts for FDM printing in conversation and checks walls, overhangs and adhesion. Runs on Windows (macOS untested), exports 3MF, STL and STEP.",
+  "de": "Freie Desktop-App, in der ein KI-Assistent im Gespräch Teile für den FDM-Druck konstruiert und Wände, Überhänge und Haftung prüft. Läuft unter Windows (macOS ungetestet), exportiert 3MF, STL und STEP."
+ },
+ "licence": {
+  "en": "GPL-3.0-or-later",
+  "de": "GPL-3.0-or-later"
+ },
+ "open_source": true,
+ "vendor": null,
+ "price": {
+  "en": "free",
+  "de": "kostenlos"
+ },
+ "version": {
+  "en": "0.3.19",
+  "de": "0.3.19"
+ },
+ "version_date": "2026-12-30",
+ "platforms": [
+  "windows",
+  "macos"
+ ],
+ "interfaces": [
+  "gui",
+  "built-in-assistant"
+ ],
+ "reads": [],
+ "writes": [
+  "3MF",
+  "STL",
+  "STEP"
+ ],
+ "topics": [
+  "cad",
+  "ai"
+ ],
+ "agent": {
+  "level": "create",
+  "route": null,
+  "evidence": "declared",
+  "note": null
+ },
+ "mcp": [],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "id": "bluebeam-revu",
+ "aliases": [
+  "bluebeam-revu-max"
+ ],
+ "name": "Bluebeam Revu (Bluebeam Max)",
+ "kind": "cde",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://www.bluebeam.com/bluebeam-max/",
+  "docs": "https://support.bluebeam.com/revu/resources/revu-mcp.html"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2026-12-22"
+ },
+ "bench": null,
+ "summary": {
+  "en": "PDF markup and collaboration platform. The Bluebeam Max subscription adds a local MCP server for the desktop version of Revu from 21.9, Magic Markups, Smart Overlay and Smart Review.",
+  "de": "Plattform für PDF-Markup und Zusammenarbeit. Das Abo Bluebeam Max bringt einen lokalen MCP-Server für die Desktop-Version von Revu ab 21.9, Magic Markups, Smart Overlay und Smart Review."
+ },
+ "licence": {
+  "en": "proprietary",
+  "de": "proprietär"
+ },
+ "open_source": false,
+ "vendor": "Bluebeam",
+ "price": {
+  "en": "Subscription (Bluebeam Max)",
+  "de": "Abo (Bluebeam Max)"
+ },
+ "version": null,
+ "version_date": null,
+ "platforms": [
+  "windows",
+  "cloud"
+ ],
+ "interfaces": [
+  "gui",
+  "mcp"
+ ],
+ "reads": [
+  "PDF"
+ ],
+ "writes": [
+  "PDF",
+  "CSV"
+ ],
+ "topics": [
+  "ai",
+  "collaboration"
+ ],
+ "agent": {
+  "level": "edit",
+  "route": null,
+  "evidence": "declared",
+  "note": null
+ },
+ "mcp": [],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "id": "keystone",
+ "aliases": [
+  "keystone-milleleaf"
+ ],
+ "name": "Keystone (Milleleaf)",
+ "kind": "analysis",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://milleleaf.com/keystone"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2026-12-22"
+ },
+ "bench": null,
+ "summary": {
+  "en": "openBIM checking environment on That Open Platform, driven by a BIM execution plan: clashes, IDS, revisions and embodied carbon, findings as BCF. Shown only as a demonstration so far.",
+  "de": "openBIM-Prüfumgebung auf der That Open Platform, gesteuert durch einen BIM-Abwicklungsplan: Kollisionen, IDS, Revisionen und graue Emissionen, Befunde als BCF. Bisher nur als Demonstration gezeigt."
+ },
+ "licence": null,
+ "open_source": null,
+ "vendor": "Milleleaf",
+ "price": null,
+ "version": null,
+ "version_date": null,
+ "platforms": [
+  "browser"
+ ],
+ "interfaces": [
+  "gui",
+  "built-in-assistant"
+ ],
+ "reads": [
+  "IFC",
+  "IDS",
+  "BEP (dotBEP)"
+ ],
+ "writes": [
+  "BCF",
+  "HTML",
+  "CSV",
+  "IFC"
+ ],
+ "topics": [
+  "bim",
+  "scan",
+  "collaboration"
+ ],
+ "agent": {
+  "level": "read",
+  "route": null,
+  "evidence": "declared",
+  "note": null
+ },
+ "mcp": [],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

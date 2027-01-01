@@ -1,0 +1,49 @@
+{
+ "id": "craft-anything",
+ "aliases": [],
+ "name": "Craft Anything",
+ "kind": "other",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://github.com/storytold/craft-anything"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2026-12-22"
+ },
+ "bench": null,
+ "summary": {
+  "en": "Reverse-engineering engine for software (not CAD), early alpha: studies a website, app or game and has a coding agent build its own version.",
+  "de": "Reverse-Engineering-Engine für Software (kein CAD), frühe Alpha: untersucht eine Website, App oder ein Spiel und lässt einen Coding-Agent eine eigene Version bauen."
+ },
+ "licence": {
+  "en": "MIT/Apache-2.0",
+  "de": "MIT/Apache-2.0"
+ },
+ "open_source": true,
+ "vendor": null,
+ "price": null,
+ "version": null,
+ "version_date": null,
+ "platforms": [],
+ "interfaces": [],
+ "reads": [],
+ "writes": [],
+ "topics": [
+  "cad"
+ ],
+ "agent": {
+  "level": "unknown",
+  "route": null,
+  "evidence": null,
+  "note": null
+ },
+ "mcp": [],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

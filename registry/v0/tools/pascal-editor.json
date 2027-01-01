@@ -1,0 +1,82 @@
+{
+ "id": "pascal-editor",
+ "aliases": [],
+ "name": "Pascal Editor",
+ "kind": "bim-authoring",
+ "core": true,
+ "core_group": 3,
+ "links": {
+  "repo": "https://github.com/pascalorg/editor"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2026-12-22"
+ },
+ "bench": null,
+ "summary": {
+  "en": "Open-source 3D architecture editor in the browser with a local CLI, MCP tools and agent skills.",
+  "de": "Quelloffener 3D-Architektureditor im Browser mit lokaler CLI, MCP-Werkzeugen und Agent-Skills."
+ },
+ "licence": {
+  "en": "MIT",
+  "de": "MIT"
+ },
+ "open_source": true,
+ "vendor": "Pascal",
+ "price": {
+  "en": "free",
+  "de": "kostenlos"
+ },
+ "version": {
+  "en": "@pascal-app/cli/core/mcp 1.1.6",
+  "de": "@pascal-app/cli/core/mcp 1.1.6"
+ },
+ "version_date": "2026-11-17",
+ "platforms": [
+  "browser"
+ ],
+ "interfaces": [
+  "gui",
+  "cli",
+  "mcp"
+ ],
+ "reads": [
+  "IFC"
+ ],
+ "writes": [
+  "IFC4"
+ ],
+ "topics": [
+  "bim",
+  "ai"
+ ],
+ "agent": {
+  "level": "create",
+  "route": "vendor",
+  "evidence": "declared",
+  "note": null
+ },
+ "mcp": [
+  {
+   "name": "Pascal Editor MCP (@pascal-app/mcp)",
+   "url": "https://github.com/pascalorg/editor",
+   "by": "vendor",
+   "transport": [
+    "stdio",
+    "streamable-http"
+   ],
+   "registry_id": "app.pascal/editor",
+   "checked": true,
+   "note": {
+    "en": "Registry version 1.1.6; hosted at https://editor.pascal.app/api/mcp.",
+    "de": "Registry-Version 1.1.6; gehostet unter https://editor.pascal.app/api/mcp."
+   }
+  }
+ ],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

@@ -1,0 +1,1229 @@
+﻿tool_id,tool,tool_de,kind,core,relation,name
+3d-new-era,3d-new-era-ai,3d-new-era-ai,bim-authoring,yes,technology,Rust
+3d-new-era,3d-new-era-ai,3d-new-era-ai,bim-authoring,yes,technology,WebGPU
+3d-new-era,3d-new-era-ai,3d-new-era-ai,bim-authoring,yes,technology,WebGL
+3d-new-era,3d-new-era-ai,3d-new-era-ai,bim-authoring,yes,technology,MCP
+3d-new-era,3d-new-era-ai,3d-new-era-ai,bim-authoring,yes,format,OBJ
+3d-new-era,3d-new-era-ai,3d-new-era-ai,bim-authoring,yes,format,glTF
+3d-new-era,3d-new-era-ai,3d-new-era-ai,bim-authoring,yes,format,Scan
+3d-new-era,3d-new-era-ai,3d-new-era-ai,bim-authoring,yes,format,PDF
+3d-new-era,3d-new-era-ai,3d-new-era-ai,bim-authoring,yes,format,SVG
+3d-new-era,3d-new-era-ai,3d-new-era-ai,bim-authoring,yes,format,PNG
+3d-new-era,3d-new-era-ai,3d-new-era-ai,bim-authoring,yes,format,DXF
+3d-new-era,3d-new-era-ai,3d-new-era-ai,bim-authoring,yes,format,CSV
+aibimtool,AIBIMTool,AIBIMTool,ai-agent,yes,technology,Next.js
+aibimtool,AIBIMTool,AIBIMTool,ai-agent,yes,vendor,MeltFlex s.r.o.
+aibimtool,AIBIMTool,AIBIMTool,ai-agent,yes,format,IFC
+arch3d,Arch3D,Arch3D,bim-authoring,yes,technology,Rust
+arch3d,Arch3D,Arch3D,bim-authoring,yes,technology,WASM
+arch3d,Arch3D,Arch3D,bim-authoring,yes,format,IFC
+arch3d,Arch3D,Arch3D,bim-authoring,yes,format,DWG
+arch3d,Arch3D,Arch3D,bim-authoring,yes,format,DXF
+arch3d,Arch3D,Arch3D,bim-authoring,yes,format,SKP
+arch3d,Arch3D,Arch3D,bim-authoring,yes,format,glTF
+forma,Autodesk Forma,Autodesk Forma,bim-authoring,yes,technology,TypeScript
+forma,Autodesk Forma,Autodesk Forma,bim-authoring,yes,vendor,Autodesk
+forma,Autodesk Forma,Autodesk Forma,bim-authoring,yes,format,IFC
+forma,Autodesk Forma,Autodesk Forma,bim-authoring,yes,format,Revit/RVT
+forma,Autodesk Forma,Autodesk Forma,bim-authoring,yes,format,DWG
+forma,Autodesk Forma,Autodesk Forma,bim-authoring,yes,format,OBJ
+revit,Autodesk Revit 2027,Autodesk Revit 2027,bim-authoring,yes,technology,C#/.NET
+revit,Autodesk Revit 2027,Autodesk Revit 2027,bim-authoring,yes,technology,Dynamo
+revit,Autodesk Revit 2027,Autodesk Revit 2027,bim-authoring,yes,technology,Python
+revit,Autodesk Revit 2027,Autodesk Revit 2027,bim-authoring,yes,vendor,Autodesk
+revit,Autodesk Revit 2027,Autodesk Revit 2027,bim-authoring,yes,format,Revit/RVT
+revit,Autodesk Revit 2027,Autodesk Revit 2027,bim-authoring,yes,format,IFC
+revit,Autodesk Revit 2027,Autodesk Revit 2027,bim-authoring,yes,format,DWG
+revit,Autodesk Revit 2027,Autodesk Revit 2027,bim-authoring,yes,format,DGN
+revit,Autodesk Revit 2027,Autodesk Revit 2027,bim-authoring,yes,format,SKP
+revit,Autodesk Revit 2027,Autodesk Revit 2027,bim-authoring,yes,format,3DM
+revit,Autodesk Revit 2027,Autodesk Revit 2027,bim-authoring,yes,format,PDF
+revit,Autodesk Revit 2027,Autodesk Revit 2027,bim-authoring,yes,format,NWC
+revit,Autodesk Revit 2027,Autodesk Revit 2027,bim-authoring,yes,format,CSV
+microstation-openbuildings,Bentley MicroStation 2026 / OpenBuildings,Bentley MicroStation 2026 / OpenBuildings,bim-authoring,yes,technology,C++
+microstation-openbuildings,Bentley MicroStation 2026 / OpenBuildings,Bentley MicroStation 2026 / OpenBuildings,bim-authoring,yes,technology,C#/.NET
+microstation-openbuildings,Bentley MicroStation 2026 / OpenBuildings,Bentley MicroStation 2026 / OpenBuildings,bim-authoring,yes,technology,Python
+microstation-openbuildings,Bentley MicroStation 2026 / OpenBuildings,Bentley MicroStation 2026 / OpenBuildings,bim-authoring,yes,format,DGN
+microstation-openbuildings,Bentley MicroStation 2026 / OpenBuildings,Bentley MicroStation 2026 / OpenBuildings,bim-authoring,yes,format,DWG
+microstation-openbuildings,Bentley MicroStation 2026 / OpenBuildings,Bentley MicroStation 2026 / OpenBuildings,bim-authoring,yes,format,IFC
+microstation-openbuildings,Bentley MicroStation 2026 / OpenBuildings,Bentley MicroStation 2026 / OpenBuildings,bim-authoring,yes,format,STEP
+microstation-openbuildings,Bentley MicroStation 2026 / OpenBuildings,Bentley MicroStation 2026 / OpenBuildings,bim-authoring,yes,format,SKP
+microstation-openbuildings,Bentley MicroStation 2026 / OpenBuildings,Bentley MicroStation 2026 / OpenBuildings,bim-authoring,yes,format,PDF
+bimcraft,BIMCraft,BIMCraft,bim-authoring,yes,format,IFC
+bimcraft-ipedrax,BIMCraft (IPedrax),BIMCraft (IPedrax),bim-authoring,yes,technology,Rust
+bimcraft-ipedrax,BIMCraft (IPedrax),BIMCraft (IPedrax),bim-authoring,yes,format,IFC
+bimcraft-ipedrax,BIMCraft (IPedrax),BIMCraft (IPedrax),bim-authoring,yes,format,Revit/RVT
+bimcraft-ipedrax,BIMCraft (IPedrax),BIMCraft (IPedrax),bim-authoring,yes,format,DWG
+bimcraft-ipedrax,BIMCraft (IPedrax),BIMCraft (IPedrax),bim-authoring,yes,format,DXF
+bimcraft-ipedrax,BIMCraft (IPedrax),BIMCraft (IPedrax),bim-authoring,yes,format,PDF
+bimcraft-ipedrax,BIMCraft (IPedrax),BIMCraft (IPedrax),bim-authoring,yes,format,OBJ
+bimcraft-ipedrax,BIMCraft (IPedrax),BIMCraft (IPedrax),bim-authoring,yes,format,glTF
+bimopen,BIMopen,BIMopen,bim-authoring,yes,technology,Rust
+bimopen,BIMopen,BIMopen,bim-authoring,yes,technology,WASM
+bimopen,BIMopen,BIMopen,bim-authoring,yes,technology,WebGPU
+bimopen,BIMopen,BIMopen,bim-authoring,yes,format,IFC
+bimopen,BIMopen,BIMopen,bim-authoring,yes,format,Revit/RVT
+bimopen,BIMopen,BIMopen,bim-authoring,yes,format,PDF
+bimopen,BIMopen,BIMopen,bim-authoring,yes,format,DXF
+bimopen,BIMopen,BIMopen,bim-authoring,yes,format,DWG
+blender-bonsai,Blender + Bonsai,Blender + Bonsai,bim-authoring,yes,technology,Python
+blender-bonsai,Blender + Bonsai,Blender + Bonsai,bim-authoring,yes,technology,C++
+blender-bonsai,Blender + Bonsai,Blender + Bonsai,bim-authoring,yes,technology,IfcOpenShell
+blender-bonsai,Blender + Bonsai,Blender + Bonsai,bim-authoring,yes,technology,OCCT
+blender-bonsai,Blender + Bonsai,Blender + Bonsai,bim-authoring,yes,technology,CGAL
+blender-bonsai,Blender + Bonsai,Blender + Bonsai,bim-authoring,yes,technology,Blender
+blender-bonsai,Blender + Bonsai,Blender + Bonsai,bim-authoring,yes,format,IFC
+blender-bonsai,Blender + Bonsai,Blender + Bonsai,bim-authoring,yes,format,BCF
+blender-bonsai,Blender + Bonsai,Blender + Bonsai,bim-authoring,yes,format,DWG
+blender-bonsai,Blender + Bonsai,Blender + Bonsai,bim-authoring,yes,format,SVG
+blender-bonsai,Blender + Bonsai,Blender + Bonsai,bim-authoring,yes,format,PDF
+blender-bonsai,Blender + Bonsai,Blender + Bonsai,bim-authoring,yes,format,glTF
+cartes,Cartes,Cartes,bim-authoring,yes,technology,TypeScript
+cartes,Cartes,Cartes,bim-authoring,yes,format,IDF
+constructcraft,ConstructCraft,ConstructCraft,bim-authoring,yes,technology,Rust
+constructcraft,ConstructCraft,ConstructCraft,bim-authoring,yes,format,IFC
+constructcraft,ConstructCraft,ConstructCraft,bim-authoring,yes,format,DWG
+constructcraft,ConstructCraft,ConstructCraft,bim-authoring,yes,format,DXF
+constructcraft,ConstructCraft,ConstructCraft,bim-authoring,yes,format,SKP
+constructcraft,ConstructCraft,ConstructCraft,bim-authoring,yes,format,OBJ
+constructcraft,ConstructCraft,ConstructCraft,bim-authoring,yes,format,glTF
+constructcraft,ConstructCraft,ConstructCraft,bim-authoring,yes,format,STEP
+constructcraft,ConstructCraft,ConstructCraft,bim-authoring,yes,format,BCF
+creabim,CreaBIM,CreaBIM,bim-authoring,yes,technology,Rust
+creabim,CreaBIM,CreaBIM,bim-authoring,yes,format,IFC
+creabim,CreaBIM,CreaBIM,bim-authoring,yes,format,FCStd
+creabim,CreaBIM,CreaBIM,bim-authoring,yes,format,JSON
+creabim,CreaBIM,CreaBIM,bim-authoring,yes,format,glTF
+creabim,CreaBIM,CreaBIM,bim-authoring,yes,format,PDF
+creabim,CreaBIM,CreaBIM,bim-authoring,yes,format,CSV
+creabim,CreaBIM,CreaBIM,bim-authoring,yes,format,XLSX
+creabim,CreaBIM,CreaBIM,bim-authoring,yes,format,SVG
+creabim,CreaBIM,CreaBIM,bim-authoring,yes,format,DXF
+cue,Cue (QAECY),Cue (QAECY),data-engine,yes,technology,MCP
+cue,Cue (QAECY),Cue (QAECY),data-engine,yes,format,IFC
+cue,Cue (QAECY),Cue (QAECY),data-engine,yes,format,PDF
+dataregium,Dataregium (OpenCDE server),Dataregium (OpenCDE-Server),cde,yes,technology,Python
+dataregium,Dataregium (OpenCDE server),Dataregium (OpenCDE-Server),cde,yes,format,IFC
+dataregium,Dataregium (OpenCDE server),Dataregium (OpenCDE-Server),cde,yes,format,BCF
+dataregium,Dataregium (OpenCDE server),Dataregium (OpenCDE-Server),cde,yes,format,IDS
+dataregium,Dataregium (OpenCDE server),Dataregium (OpenCDE-Server),cde,yes,format,GeoPackage
+dataregium,Dataregium (OpenCDE server),Dataregium (OpenCDE-Server),cde,yes,format,GeoJSON
+dragonfly,Dragonfly / Ladybug Tools,Dragonfly / Ladybug Tools,bim-authoring,yes,technology,Python
+dreambim,Dream BIM (DreamBIM),Dream BIM (DreamBIM),bim-authoring,yes,technology,Tauri
+dreambim,Dream BIM (DreamBIM),Dream BIM (DreamBIM),bim-authoring,yes,technology,Rust
+dreambim,Dream BIM (DreamBIM),Dream BIM (DreamBIM),bim-authoring,yes,technology,TypeScript
+dreambim,Dream BIM (DreamBIM),Dream BIM (DreamBIM),bim-authoring,yes,technology,Vite
+dreambim,Dream BIM (DreamBIM),Dream BIM (DreamBIM),bim-authoring,yes,technology,three.js
+dreambim,Dream BIM (DreamBIM),Dream BIM (DreamBIM),bim-authoring,yes,technology,Manifold
+dreambim,Dream BIM (DreamBIM),Dream BIM (DreamBIM),bim-authoring,yes,technology,Python
+dreambim,Dream BIM (DreamBIM),Dream BIM (DreamBIM),bim-authoring,yes,technology,IfcOpenShell
+dreambim,Dream BIM (DreamBIM),Dream BIM (DreamBIM),bim-authoring,yes,format,IFC
+dreambim,Dream BIM (DreamBIM),Dream BIM (DreamBIM),bim-authoring,yes,format,CSV
+dreambim,Dream BIM (DreamBIM),Dream BIM (DreamBIM),bim-authoring,yes,format,XLSX
+floorkit,Floorkit (Ploterr),Floorkit (Ploterr),bim-authoring,yes,technology,TypeScript
+floorkit,Floorkit (Ploterr),Floorkit (Ploterr),bim-authoring,yes,technology,Rust
+floorkit,Floorkit (Ploterr),Floorkit (Ploterr),bim-authoring,yes,technology,WASM
+floorkit,Floorkit (Ploterr),Floorkit (Ploterr),bim-authoring,yes,technology,three.js
+floorkit,Floorkit (Ploterr),Floorkit (Ploterr),bim-authoring,yes,format,GeoJSON
+floorkit,Floorkit (Ploterr),Floorkit (Ploterr),bim-authoring,yes,format,JSON
+floorkit,Floorkit (Ploterr),Floorkit (Ploterr),bim-authoring,yes,format,glTF
+floorkit,Floorkit (Ploterr),Floorkit (Ploterr),bim-authoring,yes,format,PDF
+floorkit,Floorkit (Ploterr),Floorkit (Ploterr),bim-authoring,yes,format,SVG
+freecad,FreeCAD 26.3 (BIM Workbench),FreeCAD 26.3 (BIM Workbench),bim-authoring,yes,technology,C++
+freecad,FreeCAD 26.3 (BIM Workbench),FreeCAD 26.3 (BIM Workbench),bim-authoring,yes,technology,Python
+freecad,FreeCAD 26.3 (BIM Workbench),FreeCAD 26.3 (BIM Workbench),bim-authoring,yes,technology,Qt
+freecad,FreeCAD 26.3 (BIM Workbench),FreeCAD 26.3 (BIM Workbench),bim-authoring,yes,technology,OCCT
+freecad,FreeCAD 26.3 (BIM Workbench),FreeCAD 26.3 (BIM Workbench),bim-authoring,yes,technology,IfcOpenShell
+freecad,FreeCAD 26.3 (BIM Workbench),FreeCAD 26.3 (BIM Workbench),bim-authoring,yes,vendor,FreeCAD project
+freecad,FreeCAD 26.3 (BIM Workbench),FreeCAD 26.3 (BIM Workbench),bim-authoring,yes,format,FCStd
+freecad,FreeCAD 26.3 (BIM Workbench),FreeCAD 26.3 (BIM Workbench),bim-authoring,yes,format,STEP
+freecad,FreeCAD 26.3 (BIM Workbench),FreeCAD 26.3 (BIM Workbench),bim-authoring,yes,format,IGES
+freecad,FreeCAD 26.3 (BIM Workbench),FreeCAD 26.3 (BIM Workbench),bim-authoring,yes,format,IFC
+freecad,FreeCAD 26.3 (BIM Workbench),FreeCAD 26.3 (BIM Workbench),bim-authoring,yes,format,DWG
+freecad,FreeCAD 26.3 (BIM Workbench),FreeCAD 26.3 (BIM Workbench),bim-authoring,yes,format,DXF
+freecad,FreeCAD 26.3 (BIM Workbench),FreeCAD 26.3 (BIM Workbench),bim-authoring,yes,format,STL
+freecad,FreeCAD 26.3 (BIM Workbench),FreeCAD 26.3 (BIM Workbench),bim-authoring,yes,format,OBJ
+freecad,FreeCAD 26.3 (BIM Workbench),FreeCAD 26.3 (BIM Workbench),bim-authoring,yes,format,SVG
+freecad,FreeCAD 26.3 (BIM Workbench),FreeCAD 26.3 (BIM Workbench),bim-authoring,yes,format,PDF
+archicad,Graphisoft Archicad 30,Graphisoft Archicad 30,bim-authoring,yes,technology,C++
+archicad,Graphisoft Archicad 30,Graphisoft Archicad 30,bim-authoring,yes,technology,Python
+archicad,Graphisoft Archicad 30,Graphisoft Archicad 30,bim-authoring,yes,format,IFC
+archicad,Graphisoft Archicad 30,Graphisoft Archicad 30,bim-authoring,yes,format,DWG
+archicad,Graphisoft Archicad 30,Graphisoft Archicad 30,bim-authoring,yes,format,Revit/RVT
+archicad,Graphisoft Archicad 30,Graphisoft Archicad 30,bim-authoring,yes,format,SKP
+archicad,Graphisoft Archicad 30,Graphisoft Archicad 30,bim-authoring,yes,format,3DM
+archicad,Graphisoft Archicad 30,Graphisoft Archicad 30,bim-authoring,yes,format,PDF
+archicad,Graphisoft Archicad 30,Graphisoft Archicad 30,bim-authoring,yes,format,BCF
+hestia,Hestia,Hestia,bim-authoring,yes,technology,Rust
+hestia,Hestia,Hestia,bim-authoring,yes,technology,WebGPU
+hestia,Hestia,Hestia,bim-authoring,yes,technology,WebGL2
+hestia,Hestia,Hestia,bim-authoring,yes,technology,TypeScript
+hestia,Hestia,Hestia,bim-authoring,yes,format,IFC
+hestia,Hestia,Hestia,bim-authoring,yes,format,DXF
+hestia,Hestia,Hestia,bim-authoring,yes,format,PDF
+hestia,Hestia,Hestia,bim-authoring,yes,format,CSV
+idfkit,idfkit + idfkit-mcp + Shoebox,idfkit + idfkit-mcp + Shoebox,analysis,yes,technology,Python
+idfkit,idfkit + idfkit-mcp + Shoebox,idfkit + idfkit-mcp + Shoebox,analysis,yes,technology,WASM
+idfkit,idfkit + idfkit-mcp + Shoebox,idfkit + idfkit-mcp + Shoebox,analysis,yes,format,IDF
+ifc-lite,IFClite (ifc-lite),IFClite (ifc-lite),data-engine,yes,technology,Rust
+ifc-lite,IFClite (ifc-lite),IFClite (ifc-lite),data-engine,yes,technology,WASM
+ifc-lite,IFClite (ifc-lite),IFClite (ifc-lite),data-engine,yes,technology,WebGPU
+ifc-lite,IFClite (ifc-lite),IFClite (ifc-lite),data-engine,yes,technology,TypeScript
+ifc-lite,IFClite (ifc-lite),IFClite (ifc-lite),data-engine,yes,format,IFC
+ifc-lite,IFClite (ifc-lite),IFClite (ifc-lite),data-engine,yes,format,glTF
+ifc-lite,IFClite (ifc-lite),IFClite (ifc-lite),data-engine,yes,format,CSV
+ifc-lite,IFClite (ifc-lite),IFClite (ifc-lite),data-engine,yes,format,Parquet
+ifc-lite,IFClite (ifc-lite),IFClite (ifc-lite),data-engine,yes,format,USD
+ifcsheet,IfcSheet,IfcSheet,viewer,yes,technology,TypeScript
+ifcsheet,IfcSheet,IfcSheet,viewer,yes,technology,Rust
+ifcsheet,IfcSheet,IfcSheet,viewer,yes,format,IFC
+ifcsheet,IfcSheet,IfcSheet,viewer,yes,format,PDF
+ifcsheet,IfcSheet,IfcSheet,viewer,yes,format,SVG
+ifcsheet,IfcSheet,IfcSheet,viewer,yes,format,DXF
+ingetrazo,IngeTrazo,IngeTrazo,bim-authoring,yes,technology,Python
+ingetrazo,IngeTrazo,IngeTrazo,bim-authoring,yes,technology,Qt
+ingetrazo,IngeTrazo,IngeTrazo,bim-authoring,yes,format,IFC
+lapin,Lapin,Lapin,bim-authoring,yes,technology,C#/.NET
+lapin,Lapin,Lapin,bim-authoring,yes,technology,React
+lapin,Lapin,Lapin,bim-authoring,yes,technology,TypeScript
+lapin,Lapin,Lapin,bim-authoring,yes,technology,three.js
+lapin,Lapin,Lapin,bim-authoring,yes,technology,Tauri
+lapin,Lapin,Lapin,bim-authoring,yes,technology,WebSocket
+lapin,Lapin,Lapin,bim-authoring,yes,technology,Manifold
+lapin,Lapin,Lapin,bim-authoring,yes,technology,Python
+lapin,Lapin,Lapin,bim-authoring,yes,format,IFC
+lapin,Lapin,Lapin,bim-authoring,yes,format,DXF
+massing,Massing,Massing,bim-authoring,yes,technology,Python
+massing,Massing,Massing,bim-authoring,yes,technology,TypeScript
+massing,Massing,Massing,bim-authoring,yes,technology,IfcOpenShell
+massing,Massing,Massing,bim-authoring,yes,technology,web-ifc
+massing,Massing,Massing,bim-authoring,yes,format,IFC
+massing,Massing,Massing,bim-authoring,yes,format,DXF
+massing,Massing,Massing,bim-authoring,yes,format,SVG
+massing,Massing,Massing,bim-authoring,yes,format,PDF
+massing,Massing,Massing,bim-authoring,yes,format,BCF
+massing,Massing,Massing,bim-authoring,yes,format,COBie
+mutinybim,MutinyBIM,MutinyBIM,bim-authoring,yes,technology,TypeScript
+mutinybim,MutinyBIM,MutinyBIM,bim-authoring,yes,technology,Manifold
+mutinybim,MutinyBIM,MutinyBIM,bim-authoring,yes,technology,WebSocket
+mutinybim,MutinyBIM,MutinyBIM,bim-authoring,yes,format,IFC
+mutinybim,MutinyBIM,MutinyBIM,bim-authoring,yes,format,DXF
+mutinybim,MutinyBIM,MutinyBIM,bim-authoring,yes,format,PDF
+open-bim-studio,Open BIM Studio,Open BIM Studio,bim-authoring,yes,technology,Vulkan
+open-bim-studio,Open BIM Studio,Open BIM Studio,bim-authoring,yes,technology,Python
+open-bim-studio,Open BIM Studio,Open BIM Studio,bim-authoring,yes,vendor,OpenAEC Foundation
+open-bim-studio,Open BIM Studio,Open BIM Studio,bim-authoring,yes,format,IFC
+open-bim-studio,Open BIM Studio,Open BIM Studio,bim-authoring,yes,format,DXF
+open-bim-studio,Open BIM Studio,Open BIM Studio,bim-authoring,yes,format,DWG
+open-bim-suite,"Open BIM Suite (incl. Open BIM Modeller, Open BIM Validator)","Open BIM Suite (inkl. Open BIM Modeller, Open BIM Validator)",bim-authoring,yes,technology,Rust
+open-bim-suite,"Open BIM Suite (incl. Open BIM Modeller, Open BIM Validator)","Open BIM Suite (inkl. Open BIM Modeller, Open BIM Validator)",bim-authoring,yes,vendor,OpenAEC Foundation
+open-bim-suite,"Open BIM Suite (incl. Open BIM Modeller, Open BIM Validator)","Open BIM Suite (inkl. Open BIM Modeller, Open BIM Validator)",bim-authoring,yes,format,IFC
+open-bim-suite,"Open BIM Suite (incl. Open BIM Modeller, Open BIM Validator)","Open BIM Suite (inkl. Open BIM Modeller, Open BIM Validator)",bim-authoring,yes,format,Revit/RVT
+open-bim-suite,"Open BIM Suite (incl. Open BIM Modeller, Open BIM Validator)","Open BIM Suite (inkl. Open BIM Modeller, Open BIM Validator)",bim-authoring,yes,format,SKP
+open-bim-suite,"Open BIM Suite (incl. Open BIM Modeller, Open BIM Validator)","Open BIM Suite (inkl. Open BIM Modeller, Open BIM Validator)",bim-authoring,yes,format,DWG
+open-bim-suite,"Open BIM Suite (incl. Open BIM Modeller, Open BIM Validator)","Open BIM Suite (inkl. Open BIM Modeller, Open BIM Validator)",bim-authoring,yes,format,DXF
+open-bim-suite,"Open BIM Suite (incl. Open BIM Modeller, Open BIM Validator)","Open BIM Suite (inkl. Open BIM Modeller, Open BIM Validator)",bim-authoring,yes,format,DGN
+open-bim-suite,"Open BIM Suite (incl. Open BIM Modeller, Open BIM Validator)","Open BIM Suite (inkl. Open BIM Modeller, Open BIM Validator)",bim-authoring,yes,format,STEP
+open-bim-suite,"Open BIM Suite (incl. Open BIM Modeller, Open BIM Validator)","Open BIM Suite (inkl. Open BIM Modeller, Open BIM Validator)",bim-authoring,yes,format,3DM
+open-bim-suite,"Open BIM Suite (incl. Open BIM Modeller, Open BIM Validator)","Open BIM Suite (inkl. Open BIM Modeller, Open BIM Validator)",bim-authoring,yes,format,BCF
+open-bim-suite,"Open BIM Suite (incl. Open BIM Modeller, Open BIM Validator)","Open BIM Suite (inkl. Open BIM Modeller, Open BIM Validator)",bim-authoring,yes,format,PDF
+open-bim-suite,"Open BIM Suite (incl. Open BIM Modeller, Open BIM Validator)","Open BIM Suite (inkl. Open BIM Modeller, Open BIM Validator)",bim-authoring,yes,format,SVG
+open-bim-suite,"Open BIM Suite (incl. Open BIM Modeller, Open BIM Validator)","Open BIM Suite (inkl. Open BIM Modeller, Open BIM Validator)",bim-authoring,yes,format,PNG
+open-frame-studio,Open Frame Studio,Open Frame Studio,bim-authoring,yes,technology,Rust
+open-frame-studio,Open Frame Studio,Open Frame Studio,bim-authoring,yes,technology,Tauri
+open-frame-studio,Open Frame Studio,Open Frame Studio,bim-authoring,yes,technology,three.js
+open-frame-studio,Open Frame Studio,Open Frame Studio,bim-authoring,yes,technology,WASM
+open-frame-studio,Open Frame Studio,Open Frame Studio,bim-authoring,yes,vendor,OpenAEC Foundation
+open-frame-studio,Open Frame Studio,Open Frame Studio,bim-authoring,yes,format,IFC
+open-frame-studio,Open Frame Studio,Open Frame Studio,bim-authoring,yes,format,DXF
+open-frame-studio,Open Frame Studio,Open Frame Studio,bim-authoring,yes,format,PDF
+open-frame-studio,Open Frame Studio,Open Frame Studio,bim-authoring,yes,format,Scan
+open-frame-studio,Open Frame Studio,Open Frame Studio,bim-authoring,yes,format,glTF
+open-frame-studio,Open Frame Studio,Open Frame Studio,bim-authoring,yes,format,XLSX
+open-frame-studio,Open Frame Studio,Open Frame Studio,bim-authoring,yes,format,CSV
+open-infra-studio,Open Infra Studio,Open Infra Studio,bim-authoring,yes,vendor,OpenAEC Foundation
+open-infra-studio,Open Infra Studio,Open Infra Studio,bim-authoring,yes,format,DWG
+open-infra-studio,Open Infra Studio,Open Infra Studio,bim-authoring,yes,format,CityGML
+open-infra-studio,Open Infra Studio,Open Infra Studio,bim-authoring,yes,format,CityJSON
+open-infra-studio,Open Infra Studio,Open Infra Studio,bim-authoring,yes,format,LandXML
+open-infra-studio,Open Infra Studio,Open Infra Studio,bim-authoring,yes,format,IFC
+openarch,OpenArch BIM,OpenArch BIM,bim-authoring,yes,technology,Rust
+openarch,OpenArch BIM,OpenArch BIM,bim-authoring,yes,technology,Tauri
+openarch,OpenArch BIM,OpenArch BIM,bim-authoring,yes,format,IFC
+openarch,OpenArch BIM,OpenArch BIM,bim-authoring,yes,format,DXF
+openarch,OpenArch BIM,OpenArch BIM,bim-authoring,yes,format,DWG
+openarch,OpenArch BIM,OpenArch BIM,bim-authoring,yes,format,PDF
+openconstructiondesign,OpenConstructionDesign (DDC),OpenConstructionDesign (DDC),bim-authoring,yes,technology,Rust
+openconstructiondesign,OpenConstructionDesign (DDC),OpenConstructionDesign (DDC),bim-authoring,yes,technology,WASM
+openconstructiondesign,OpenConstructionDesign (DDC),OpenConstructionDesign (DDC),bim-authoring,yes,vendor,DataDrivenConstruction
+openconstructiondesign,OpenConstructionDesign (DDC),OpenConstructionDesign (DDC),bim-authoring,yes,format,IFC
+openconstructiondesign,OpenConstructionDesign (DDC),OpenConstructionDesign (DDC),bim-authoring,yes,format,DWG
+openconstructiondesign,OpenConstructionDesign (DDC),OpenConstructionDesign (DDC),bim-authoring,yes,format,IDS
+openconstructiondesign,OpenConstructionDesign (DDC),OpenConstructionDesign (DDC),bim-authoring,yes,format,PDF
+openconstructiondesign,OpenConstructionDesign (DDC),OpenConstructionDesign (DDC),bim-authoring,yes,format,SVG
+openconstructiondesign,OpenConstructionDesign (DDC),OpenConstructionDesign (DDC),bim-authoring,yes,format,XLSX
+openconstructiondesign,OpenConstructionDesign (DDC),OpenConstructionDesign (DDC),bim-authoring,yes,format,CSV
+openconstructiondesign,OpenConstructionDesign (DDC),OpenConstructionDesign (DDC),bim-authoring,yes,format,glTF
+openconstructiondesign,OpenConstructionDesign (DDC),OpenConstructionDesign (DDC),bim-authoring,yes,format,STEP
+openconstructiondesign,OpenConstructionDesign (DDC),OpenConstructionDesign (DDC),bim-authoring,yes,format,STL
+openconstructiondesign,OpenConstructionDesign (DDC),OpenConstructionDesign (DDC),bim-authoring,yes,format,OBJ
+openconstructiondesign,OpenConstructionDesign (DDC),OpenConstructionDesign (DDC),bim-authoring,yes,format,3MF
+openconstructiondesign,OpenConstructionDesign (DDC),OpenConstructionDesign (DDC),bim-authoring,yes,format,BCF
+openconstructiondesign,OpenConstructionDesign (DDC),OpenConstructionDesign (DDC),bim-authoring,yes,format,gbXML
+openconstructiondesign,OpenConstructionDesign (DDC),OpenConstructionDesign (DDC),bim-authoring,yes,format,IDF
+opentakeoff,OpenTakeoff,OpenTakeoff,analysis,yes,technology,TypeScript
+opentakeoff,OpenTakeoff,OpenTakeoff,analysis,yes,technology,React
+opentakeoff,OpenTakeoff,OpenTakeoff,analysis,yes,technology,Vite
+opentakeoff,OpenTakeoff,OpenTakeoff,analysis,yes,technology,pdf-lib
+opentakeoff,OpenTakeoff,OpenTakeoff,analysis,yes,format,PDF
+opentakeoff,OpenTakeoff,OpenTakeoff,analysis,yes,format,PNG
+opentakeoff,OpenTakeoff,OpenTakeoff,analysis,yes,format,CSV
+opentakeoff,OpenTakeoff,OpenTakeoff,analysis,yes,format,XLSX
+opentakeoff,OpenTakeoff,OpenTakeoff,analysis,yes,format,JSON
+opentakeoff,OpenTakeoff,OpenTakeoff,analysis,yes,format,DXF
+pascal-editor,Pascal Editor,Pascal Editor,bim-authoring,yes,technology,TypeScript
+pascal-editor,Pascal Editor,Pascal Editor,bim-authoring,yes,technology,Next.js
+pascal-editor,Pascal Editor,Pascal Editor,bim-authoring,yes,format,IFC
+qonic,Qonic,Qonic,bim-authoring,yes,technology,C++
+qonic,Qonic,Qonic,bim-authoring,yes,technology,WASM
+qonic,Qonic,Qonic,bim-authoring,yes,technology,WebGPU
+qonic,Qonic,Qonic,bim-authoring,yes,format,IFC
+qonic,Qonic,Qonic,bim-authoring,yes,format,Revit/RVT
+qonic,Qonic,Qonic,bim-authoring,yes,format,DWG
+qonic,Qonic,Qonic,bim-authoring,yes,format,PDF
+speckle,Speckle,Speckle,cde,yes,technology,TypeScript
+speckle,Speckle,Speckle,cde,yes,technology,Python
+speckle,Speckle,Speckle,cde,yes,technology,C#/.NET
+speckle,Speckle,Speckle,cde,yes,technology,three.js
+speckle,Speckle,Speckle,cde,yes,format,IFC
+speckle,Speckle,Speckle,cde,yes,format,Revit/RVT
+speckle,Speckle,Speckle,cde,yes,format,3DM
+speckle,Speckle,Speckle,cde,yes,format,SKP
+speckle,Speckle,Speckle,cde,yes,format,DWG
+speckle,Speckle,Speckle,cde,yes,format,OBJ
+speckle,Speckle,Speckle,cde,yes,format,STL
+syntopy,Syntopy,Syntopy,analysis,yes,technology,TopologicPy
+syntopy,Syntopy,Syntopy,analysis,yes,format,IFC
+tekla-structures,Tekla Structures 2026,Tekla Structures 2026,bim-authoring,yes,technology,C#/.NET
+tekla-structures,Tekla Structures 2026,Tekla Structures 2026,bim-authoring,yes,vendor,Trimble
+tekla-structures,Tekla Structures 2026,Tekla Structures 2026,bim-authoring,yes,format,IFC
+tekla-structures,Tekla Structures 2026,Tekla Structures 2026,bim-authoring,yes,format,DWG
+tekla-structures,Tekla Structures 2026,Tekla Structures 2026,bim-authoring,yes,format,DGN
+tekla-structures,Tekla Structures 2026,Tekla Structures 2026,bim-authoring,yes,format,SKP
+tekla-structures,Tekla Structures 2026,Tekla Structures 2026,bim-authoring,yes,format,STEP
+tekla-structures,Tekla Structures 2026,Tekla Structures 2026,bim-authoring,yes,format,PDF
+trimble-connect,Trimble Connect,Trimble Connect,cde,yes,vendor,Trimble
+trimble-connect,Trimble Connect,Trimble Connect,cde,yes,format,IFC
+trimble-connect,Trimble Connect,Trimble Connect,cde,yes,format,SKP
+trimble-connect,Trimble Connect,Trimble Connect,cde,yes,format,DWG
+trimble-connect,Trimble Connect,Trimble Connect,cde,yes,format,Revit/RVT
+sketchup,Trimble SketchUp 2027,Trimble SketchUp 2027,bim-authoring,yes,technology,C++
+sketchup,Trimble SketchUp 2027,Trimble SketchUp 2027,bim-authoring,yes,technology,Qt
+sketchup,Trimble SketchUp 2027,Trimble SketchUp 2027,bim-authoring,yes,vendor,Trimble
+sketchup,Trimble SketchUp 2027,Trimble SketchUp 2027,bim-authoring,yes,format,SKP
+sketchup,Trimble SketchUp 2027,Trimble SketchUp 2027,bim-authoring,yes,format,DWG
+sketchup,Trimble SketchUp 2027,Trimble SketchUp 2027,bim-authoring,yes,format,IFC
+sketchup,Trimble SketchUp 2027,Trimble SketchUp 2027,bim-authoring,yes,format,STL
+sketchup,Trimble SketchUp 2027,Trimble SketchUp 2027,bim-authoring,yes,format,PDF
+sketchup,Trimble SketchUp 2027,Trimble SketchUp 2027,bim-authoring,yes,format,OBJ
+sketchup,Trimble SketchUp 2027,Trimble SketchUp 2027,bim-authoring,yes,format,glTF
+twb,"TWB – Thin-walled Blueprints (TWB Architect, SDK)","TWB – Thin-walled Blueprints (TWB Architect, SDK)",bim-authoring,yes,technology,MCP
+twb,"TWB – Thin-walled Blueprints (TWB Architect, SDK)","TWB – Thin-walled Blueprints (TWB Architect, SDK)",bim-authoring,yes,format,IFC
+twb,"TWB – Thin-walled Blueprints (TWB Architect, SDK)","TWB – Thin-walled Blueprints (TWB Architect, SDK)",bim-authoring,yes,format,XLSX
+twb,"TWB – Thin-walled Blueprints (TWB Architect, SDK)","TWB – Thin-walled Blueprints (TWB Architect, SDK)",bim-authoring,yes,format,PDF
+union,UNION (unionbim),UNION (unionbim),bim-authoring,yes,technology,MCP
+union,UNION (unionbim),UNION (unionbim),bim-authoring,yes,technology,C++
+union,UNION (unionbim),UNION (unionbim),bim-authoring,yes,technology,Vulkan
+union,UNION (unionbim),UNION (unionbim),bim-authoring,yes,format,DWG
+union,UNION (unionbim),UNION (unionbim),bim-authoring,yes,format,DXF
+union,UNION (unionbim),UNION (unionbim),bim-authoring,yes,format,IFC
+union,UNION (unionbim),UNION (unionbim),bim-authoring,yes,format,PDF
+webcad,WebCAD (Romblad CAD & BIM),WebCAD (Romblad CAD & BIM),bim-authoring,yes,format,IFC
+webcad,WebCAD (Romblad CAD & BIM),WebCAD (Romblad CAD & BIM),bim-authoring,yes,format,BCF
+acis,ACIS / Spatial 3D Modeling,ACIS / Spatial 3D Modeling,kernel,no,technology,C++
+acis,ACIS / Spatial 3D Modeling,ACIS / Spatial 3D Modeling,kernel,no,format,SAT
+acis,ACIS / Spatial 3D Modeling,ACIS / Spatial 3D Modeling,kernel,no,format,STEP
+cadam,Adam / CADAM,Adam / CADAM,ai-agent,no,technology,TypeScript
+cadam,Adam / CADAM,Adam / CADAM,ai-agent,no,technology,React
+cadam,Adam / CADAM,Adam / CADAM,ai-agent,no,technology,Vite
+cadam,Adam / CADAM,Adam / CADAM,ai-agent,no,format,STL
+cadam,Adam / CADAM,Adam / CADAM,ai-agent,no,format,SCAD
+cadam,Adam / CADAM,Adam / CADAM,ai-agent,no,format,DXF
+aec-model-bridge,AEC Model Bridge,AEC Model Bridge,ai-agent,no,technology,C#/.NET
+aec-model-bridge,AEC Model Bridge,AEC Model Bridge,ai-agent,no,technology,Revit API
+aec-model-bridge,AEC Model Bridge,AEC Model Bridge,ai-agent,no,format,Revit/RVT
+aibimtool-mcp,AIBIMTool MCP Server (aibimtool-mcp),AIBIMTool MCP Server (aibimtool-mcp),ai-agent,no,technology,Node.js
+aibimtool-mcp,AIBIMTool MCP Server (aibimtool-mcp),AIBIMTool MCP Server (aibimtool-mcp),ai-agent,no,technology,MCP
+aibimtool-mcp,AIBIMTool MCP Server (aibimtool-mcp),AIBIMTool MCP Server (aibimtool-mcp),ai-agent,no,vendor,MeltFlex s.r.o.
+aibimtool-mcp,AIBIMTool MCP Server (aibimtool-mcp),AIBIMTool MCP Server (aibimtool-mcp),ai-agent,no,format,IFC
+aibimtool-mcp,AIBIMTool MCP Server (aibimtool-mcp),AIBIMTool MCP Server (aibimtool-mcp),ai-agent,no,format,image
+aircad,Aircad,Aircad,cad,no,technology,C++
+aircad,Aircad,Aircad,cad,no,technology,WASM
+aircad,Aircad,Aircad,cad,no,technology,WebGL2
+aircad,Aircad,Aircad,cad,no,technology,OCCT
+aircad,Aircad,Aircad,cad,no,technology,MCP
+aircad,Aircad,Aircad,cad,no,format,DWG
+aircad,Aircad,Aircad,cad,no,format,DXF
+aircad,Aircad,Aircad,cad,no,format,STEP
+aircad,Aircad,Aircad,cad,no,format,3DM
+aircad,Aircad,Aircad,cad,no,format,STL
+aircad,Aircad,Aircad,cad,no,format,OBJ
+allplan,Allplan (Allplan Max 2027),Allplan (Allplan Max 2027),bim-authoring,no,technology,C++
+allplan,Allplan (Allplan Max 2027),Allplan (Allplan Max 2027),bim-authoring,no,technology,Python
+allplan,Allplan (Allplan Max 2027),Allplan (Allplan Max 2027),bim-authoring,no,format,IFC
+allplan,Allplan (Allplan Max 2027),Allplan (Allplan Max 2027),bim-authoring,no,format,DWG
+allplan,Allplan (Allplan Max 2027),Allplan (Allplan Max 2027),bim-authoring,no,format,DXF
+allplan,Allplan (Allplan Max 2027),Allplan (Allplan Max 2027),bim-authoring,no,format,Revit/RVT
+allplan,Allplan (Allplan Max 2027),Allplan (Allplan Max 2027),bim-authoring,no,format,SKP
+allplan,Allplan (Allplan Max 2027),Allplan (Allplan Max 2027),bim-authoring,no,format,PDF
+arcol,Arcol,Arcol,bim-authoring,no,technology,TypeScript
+arcol,Arcol,Arcol,bim-authoring,no,technology,WebGL
+arcol,Arcol,Arcol,bim-authoring,no,format,Revit/RVT
+arcol,Arcol,Arcol,bim-authoring,no,format,DWG
+arcol,Arcol,Arcol,bim-authoring,no,format,SKP
+arcol,Arcol,Arcol,bim-authoring,no,format,IFC
+arcol,Arcol,Arcol,bim-authoring,no,format,PDF
+arris,arris,arris,kernel,no,technology,Rust
+arris,arris,arris,kernel,no,technology,Python
+arris,arris,arris,kernel,no,technology,WASM
+arris,arris,arris,kernel,no,format,STEP
+arris,arris,arris,kernel,no,format,STL
+arris,arris,arris,kernel,no,format,OBJ
+autodesk-marketplace,Autodesk Design and Make Marketplace (ex App Store),Autodesk Design and Make Marketplace (ex App Store),marketplace,no,vendor,Autodesk
+auxalia-projectbox,auxalia Revit ProjectBox,auxalia Revit ProjectBox,bim-authoring,no,technology,Dynamo
+auxalia-projectbox,auxalia Revit ProjectBox,auxalia Revit ProjectBox,bim-authoring,no,technology,MCP
+auxalia-projectbox,auxalia Revit ProjectBox,auxalia Revit ProjectBox,bim-authoring,no,format,Revit/RVT
+auxalia-projectbox,auxalia Revit ProjectBox,auxalia Revit ProjectBox,bim-authoring,no,format,DWG
+bcf-manager-studio,BCF Manager Studio / Open BIM Platform,BCF Manager Studio / Open BIM Platform,cde,no,vendor,OpenAEC Foundation
+bcf-manager-studio,BCF Manager Studio / Open BIM Platform,BCF Manager Studio / Open BIM Platform,cde,no,format,IFC
+bcf-manager-studio,BCF Manager Studio / Open BIM Platform,BCF Manager Studio / Open BIM Platform,cde,no,format,BCF
+beegraphy,BeeGraphy,BeeGraphy,cad,no,technology,OCCT
+beegraphy,BeeGraphy,BeeGraphy,cad,no,technology,TypeScript
+beegraphy,BeeGraphy,BeeGraphy,cad,no,format,DWG
+beegraphy,BeeGraphy,BeeGraphy,cad,no,format,DXF
+beegraphy,BeeGraphy,BeeGraphy,cad,no,format,STEP
+beegraphy,BeeGraphy,BeeGraphy,cad,no,format,IGES
+beegraphy,BeeGraphy,BeeGraphy,cad,no,format,OBJ
+beegraphy,BeeGraphy,BeeGraphy,cad,no,format,STL
+beegraphy,BeeGraphy,BeeGraphy,cad,no,format,G-Code
+beegraphy,BeeGraphy,BeeGraphy,cad,no,format,XLSX
+beegraphy,BeeGraphy,BeeGraphy,cad,no,format,PDF
+bhom,BHoM (Buildings and Habitats object Model),BHoM (Buildings and Habitats object Model),converter,no,technology,C#/.NET
+bhom,BHoM (Buildings and Habitats object Model),BHoM (Buildings and Habitats object Model),converter,no,technology,Python
+bhom,BHoM (Buildings and Habitats object Model),BHoM (Buildings and Habitats object Model),converter,no,format,Revit/RVT
+bhom,BHoM (Buildings and Habitats object Model),BHoM (Buildings and Habitats object Model),converter,no,format,3DM
+bhom,BHoM (Buildings and Habitats object Model),BHoM (Buildings and Habitats object Model),converter,no,format,XLSX
+bhom,BHoM (Buildings and Habitats object Model),BHoM (Buildings and Habitats object Model),converter,no,format,ETABS
+bhom,BHoM (Buildings and Habitats object Model),BHoM (Buildings and Habitats object Model),converter,no,format,Tekla
+bhom,BHoM (Buildings and Habitats object Model),BHoM (Buildings and Habitats object Model),converter,no,format,IFC
+bhom-motif-toolkit,BHoM Motif_Toolkit,BHoM Motif_Toolkit,converter,no,technology,C#/.NET
+bim-permit,BIM.permit (VSK Software),BIM.permit (VSK Software),analysis,no,format,IFC
+bim-permit,BIM.permit (VSK Software),BIM.permit (VSK Software),analysis,no,format,IDS
+bim-permit,BIM.permit (VSK Software),BIM.permit (VSK Software),analysis,no,format,BCF
+bimifc,bimifc,bimifc,viewer,no,technology,Rust
+bimifc,bimifc,bimifc,viewer,no,technology,WASM
+bimifc,bimifc,bimifc,viewer,no,format,IFC
+bluebeam-revu,Bluebeam Revu (Bluebeam Max),Bluebeam Revu (Bluebeam Max),cde,no,format,PDF
+bluebeam-revu,Bluebeam Revu (Bluebeam Max),Bluebeam Revu (Bluebeam Max),cde,no,format,CSV
+bob,Bob (bndrwe),Bob (bndrwe),code-cad,no,technology,MCP
+bob,Bob (bndrwe),Bob (bndrwe),code-cad,no,format,glTF
+bob,Bob (bndrwe),Bob (bndrwe),code-cad,no,format,STL
+bob,Bob (bndrwe),Bob (bndrwe),code-cad,no,format,OBJ
+bob,Bob (bndrwe),Bob (bndrwe),code-cad,no,format,3MF
+bob,Bob (bndrwe),Bob (bndrwe),code-cad,no,format,PLY
+bob,Bob (bndrwe),Bob (bndrwe),code-cad,no,format,OFF
+bob,Bob (bndrwe),Bob (bndrwe),code-cad,no,format,STEP
+bob,Bob (bndrwe),Bob (bndrwe),code-cad,no,format,USD
+bob,Bob (bndrwe),Bob (bndrwe),code-cad,no,format,AMF
+bob,Bob (bndrwe),Bob (bndrwe),code-cad,no,format,DAE
+bob,Bob (bndrwe),Bob (bndrwe),code-cad,no,format,X3D
+bob,Bob (bndrwe),Bob (bndrwe),code-cad,no,format,VRML
+bob,Bob (bndrwe),Bob (bndrwe),code-cad,no,format,SVG
+bob,Bob (bndrwe),Bob (bndrwe),code-cad,no,format,PNG
+brepjs,brepjs,brepjs,code-cad,no,technology,TypeScript
+brepjs,brepjs,brepjs,code-cad,no,technology,WASM
+brepjs,brepjs,brepjs,code-cad,no,technology,OCCT
+brepjs,brepjs,brepjs,code-cad,no,format,STEP
+brepjs,brepjs,brepjs,code-cad,no,format,STL
+brepjs,brepjs,brepjs,code-cad,no,format,glTF
+brepjs,brepjs,brepjs,code-cad,no,format,DXF
+brepjs,brepjs,brepjs,code-cad,no,format,IFC
+brepkit,brepkit,brepkit,kernel,no,technology,Rust
+brepkit,brepkit,brepkit,kernel,no,technology,WASM
+brepkit,brepkit,brepkit,kernel,no,format,STEP
+brepkit,brepkit,brepkit,kernel,no,format,IGES
+brepkit,brepkit,brepkit,kernel,no,format,STL
+brepkit,brepkit,brepkit,kernel,no,format,3MF
+brepkit,brepkit,brepkit,kernel,no,format,OBJ
+brepkit,brepkit,brepkit,kernel,no,format,PLY
+brepkit,brepkit,brepkit,kernel,no,format,glTF
+bricscad-bim,BricsCAD BIM V27,BricsCAD BIM V27,bim-authoring,no,technology,C++
+bricscad-bim,BricsCAD BIM V27,BricsCAD BIM V27,bim-authoring,no,technology,C#/.NET
+bricscad-bim,BricsCAD BIM V27,BricsCAD BIM V27,bim-authoring,no,technology,Python
+bricscad-bim,BricsCAD BIM V27,BricsCAD BIM V27,bim-authoring,no,format,DWG
+bricscad-bim,BricsCAD BIM V27,BricsCAD BIM V27,bim-authoring,no,format,DXF
+bricscad-bim,BricsCAD BIM V27,BricsCAD BIM V27,bim-authoring,no,format,IFC
+bricscad-bim,BricsCAD BIM V27,BricsCAD BIM V27,bim-authoring,no,format,Revit/RVT
+bricscad-bim,BricsCAD BIM V27,BricsCAD BIM V27,bim-authoring,no,format,STEP
+bricscad-bim,BricsCAD BIM V27,BricsCAD BIM V27,bim-authoring,no,format,3DM
+bricscad-bim,BricsCAD BIM V27,BricsCAD BIM V27,bim-authoring,no,format,PDF
+build123d,build123d,build123d,code-cad,no,technology,Python
+build123d,build123d,build123d,code-cad,no,technology,OCCT
+build123d,build123d,build123d,code-cad,no,format,STEP
+build123d,build123d,build123d,code-cad,no,format,STL
+build123d,build123d,build123d,code-cad,no,format,DXF
+build123d,build123d,build123d,code-cad,no,format,SVG
+build123d,build123d,build123d,code-cad,no,format,3MF
+build123d,build123d,build123d,code-cad,no,format,glTF
+build123d-mcp,build123d-mcp,build123d-mcp,ai-agent,no,technology,Python
+build123d-mcp,build123d-mcp,build123d-mcp,ai-agent,no,technology,build123d
+build123d-mcp,build123d-mcp,build123d-mcp,ai-agent,no,technology,OCCT
+build123d-mcp,build123d-mcp,build123d-mcp,ai-agent,no,technology,MCP
+build123d-mcp,build123d-mcp,build123d-mcp,ai-agent,no,format,STEP
+build123d-mcp,build123d-mcp,build123d-mcp,ai-agent,no,format,STL
+build123d-mcp,build123d-mcp,build123d-mcp,ai-agent,no,format,SVG
+build123d-mcp,build123d-mcp,build123d-mcp,ai-agent,no,format,DXF
+cad-ai-agent,cad-ai-agent (cad-dxf-agent),cad-ai-agent (cad-dxf-agent),ai-agent,no,technology,Python
+cad-ai-agent,cad-ai-agent (cad-dxf-agent),cad-ai-agent (cad-dxf-agent),ai-agent,no,technology,React
+cad-ai-agent,cad-ai-agent (cad-dxf-agent),cad-ai-agent (cad-dxf-agent),ai-agent,no,technology,Vite
+cad-ai-agent,cad-ai-agent (cad-dxf-agent),cad-ai-agent (cad-dxf-agent),ai-agent,no,format,DXF
+cad-ai-agent,cad-ai-agent (cad-dxf-agent),cad-ai-agent (cad-dxf-agent),ai-agent,no,format,PDF
+cad-ai-agent,cad-ai-agent (cad-dxf-agent),cad-ai-agent (cad-dxf-agent),ai-agent,no,format,DWG
+cadcraft,CADCraft (ArtCraft),CADCraft (ArtCraft),cad,no,technology,Rust
+cadcraft,CADCraft (ArtCraft),CADCraft (ArtCraft),cad,no,technology,WASM
+cadcraft,CADCraft (ArtCraft),CADCraft (ArtCraft),cad,no,format,DXF
+cadcraft,CADCraft (ArtCraft),CADCraft (ArtCraft),cad,no,format,DWG
+cadcraft,CADCraft (ArtCraft),CADCraft (ArtCraft),cad,no,format,PDF
+cadcraft,CADCraft (ArtCraft),CADCraft (ArtCraft),cad,no,format,SVG
+cadcraft,CADCraft (ArtCraft),CADCraft (ArtCraft),cad,no,format,PNG
+cadquader,CADQuader,CADQuader,converter,no,format,STEP
+cadquader,CADQuader,CADQuader,converter,no,format,IGES
+cadquader,CADQuader,CADQuader,converter,no,format,FBX
+cadquader,CADQuader,CADQuader,converter,no,format,OBJ
+cadquery,CadQuery,CadQuery,code-cad,no,technology,Python
+cadquery,CadQuery,CadQuery,code-cad,no,technology,OCCT
+cadquery,CadQuery,CadQuery,code-cad,no,technology,OCP
+cadquery,CadQuery,CadQuery,code-cad,no,format,STEP
+cadquery,CadQuery,CadQuery,code-cad,no,format,DXF
+cadquery,CadQuery,CadQuery,code-cad,no,format,STL
+cadquery,CadQuery,CadQuery,code-cad,no,format,SVG
+cadquery,CadQuery,CadQuery,code-cad,no,format,glTF
+cadquery,CadQuery,CadQuery,code-cad,no,format,VRML
+cadquery,CadQuery,CadQuery,code-cad,no,format,3MF
+cae-agent-hub,CAE Agent Hub,CAE Agent Hub,ai-agent,no,technology,Python
+cae-agent-hub,CAE Agent Hub,CAE Agent Hub,ai-agent,no,technology,MCP
+cae-agent-hub,CAE Agent Hub,CAE Agent Hub,ai-agent,no,technology,TypeScript
+cae-agent-hub,CAE Agent Hub,CAE Agent Hub,ai-agent,no,format,STEP
+cae-agent-hub,CAE Agent Hub,CAE Agent Hub,ai-agent,no,format,CSV
+cae-agent-hub,CAE Agent Hub,CAE Agent Hub,ai-agent,no,format,PNG
+cgal,CGAL,CGAL,kernel,no,technology,C++
+cgal,CGAL,CGAL,kernel,no,technology,CMake
+cgal,CGAL,CGAL,kernel,no,format,OFF
+cgal,CGAL,CGAL,kernel,no,format,OBJ
+cgal,CGAL,CGAL,kernel,no,format,STL
+cgal,CGAL,CGAL,kernel,no,format,PLY
+chili3d,Chili3D,Chili3D,cad,no,technology,TypeScript
+chili3d,Chili3D,Chili3D,cad,no,technology,three.js
+chili3d,Chili3D,Chili3D,cad,no,technology,WASM
+chili3d,Chili3D,Chili3D,cad,no,technology,Emscripten
+chili3d,Chili3D,Chili3D,cad,no,technology,OCCT
+chili3d,Chili3D,Chili3D,cad,no,format,STEP
+chili3d,Chili3D,Chili3D,cad,no,format,IGES
+chili3d,Chili3D,Chili3D,cad,no,format,BREP
+chili3d,Chili3D,Chili3D,cad,no,format,STL
+classcad-mcp,ClassCAD / smlibpy MCP,ClassCAD / smlibpy MCP,code-cad,no,technology,WASM
+classcad-mcp,ClassCAD / smlibpy MCP,ClassCAD / smlibpy MCP,code-cad,no,technology,Python
+classcad-mcp,ClassCAD / smlibpy MCP,ClassCAD / smlibpy MCP,code-cad,no,technology,MCP
+classcad-mcp,ClassCAD / smlibpy MCP,ClassCAD / smlibpy MCP,code-cad,no,format,STEP
+classcad-mcp,ClassCAD / smlibpy MCP,ClassCAD / smlibpy MCP,code-cad,no,format,STL
+classcad-mcp,ClassCAD / smlibpy MCP,ClassCAD / smlibpy MCP,code-cad,no,format,glTF
+claude-3d-builds,Claude 3D Builds,Claude 3D Builds,cad,no,format,STEP
+claude-3d-builds,Claude 3D Builds,Claude 3D Builds,cad,no,format,STL
+claude-3d-builds,Claude 3D Builds,Claude 3D Builds,cad,no,format,3MF
+claude-3d-builds,Claude 3D Builds,Claude 3D Builds,cad,no,format,OBJ
+claude-3d-builds,Claude 3D Builds,Claude 3D Builds,cad,no,format,DXF
+claude-3d-builds,Claude 3D Builds,Claude 3D Builds,cad,no,format,SVG
+claykit,claykit,claykit,code-cad,no,technology,Rust
+claykit,claykit,claykit,code-cad,no,technology,WASM
+claykit,claykit,claykit,code-cad,no,technology,MCP
+claykit,claykit,claykit,code-cad,no,format,STL
+claykit,claykit,claykit,code-cad,no,format,OBJ
+claykit,claykit,claykit,code-cad,no,format,glTF
+claykit,claykit,claykit,code-cad,no,format,3MF
+claykit,claykit,claykit,code-cad,no,format,STEP
+claykit,claykit,claykit,code-cad,no,format,PNG
+claykit,claykit,claykit,code-cad,no,format,SVG
+commonplace-kernel,Commonplace kernel,Commonplace kernel,kernel,no,technology,TypeScript
+commonplace-kernel,Commonplace kernel,Commonplace kernel,kernel,no,technology,MCP
+commonplace-kernel,Commonplace kernel,Commonplace kernel,kernel,no,format,STEP
+commonplace-kernel,Commonplace kernel,Commonplace kernel,kernel,no,format,IFC
+commonplace-kernel,Commonplace kernel,Commonplace kernel,kernel,no,format,STL
+commonplace-kernel,Commonplace kernel,Commonplace kernel,kernel,no,format,DXF
+commonplace-kernel,Commonplace kernel,Commonplace kernel,kernel,no,format,JSON
+commonplace-kernel,Commonplace kernel,Commonplace kernel,kernel,no,format,OBJ
+commonplace-kernel,Commonplace kernel,Commonplace kernel,kernel,no,format,PDF
+commonplace-kernel,Commonplace kernel,Commonplace kernel,kernel,no,format,SVG
+crayon-rhino,Crayon (Rhino Sketching Tool),Crayon (Rhino Sketching Tool),ai-agent,no,technology,C#/.NET
+crayon-rhino,Crayon (Rhino Sketching Tool),Crayon (Rhino Sketching Tool),ai-agent,no,technology,RhinoCommon
+crayon-rhino,Crayon (Rhino Sketching Tool),Crayon (Rhino Sketching Tool),ai-agent,no,format,text
+crayon-rhino,Crayon (Rhino Sketching Tool),Crayon (Rhino Sketching Tool),ai-agent,no,format,3DM
+endra,Endra,Endra,bim-authoring,no,format,DXF
+endra,Endra,Endra,bim-authoring,no,format,IFC
+endra,Endra,Endra,bim-authoring,no,format,PDF
+endra,Endra,Endra,bim-authoring,no,format,DWG
+fluidcad,FluidCAD,FluidCAD,code-cad,no,technology,JavaScript
+fluidcad,FluidCAD,FluidCAD,code-cad,no,technology,OCCT
+fluidcad,FluidCAD,FluidCAD,code-cad,no,technology,WASM
+fluidcad,FluidCAD,FluidCAD,code-cad,no,format,STEP
+fluidcad,FluidCAD,FluidCAD,code-cad,no,format,STL
+fluidcad,FluidCAD,FluidCAD,code-cad,no,format,PNG
+forgecad,ForgeCAD,ForgeCAD,code-cad,no,technology,TypeScript
+forgecad,ForgeCAD,ForgeCAD,code-cad,no,technology,WASM
+forgecad,ForgeCAD,ForgeCAD,code-cad,no,technology,Manifold
+forgecad,ForgeCAD,ForgeCAD,code-cad,no,technology,CadQuery
+forgecad,ForgeCAD,ForgeCAD,code-cad,no,technology,OCCT
+forgecad,ForgeCAD,ForgeCAD,code-cad,no,format,STEP
+forgecad,ForgeCAD,ForgeCAD,code-cad,no,format,USD
+forgecad,ForgeCAD,ForgeCAD,code-cad,no,format,MJCF
+forgecad,ForgeCAD,ForgeCAD,code-cad,no,format,URDF
+fornjot,Fornjot,Fornjot,kernel,no,technology,Rust
+freecad-addon-manager,FreeCAD Addon Manager (Index FreeCAD/Addons),FreeCAD Addon Manager (Index FreeCAD/Addons),marketplace,no,vendor,FreeCAD project
+fundacad,FundaCAD,FundaCAD,cad,no,technology,Rust
+fundacad,FundaCAD,FundaCAD,cad,no,technology,Tauri
+fundacad,FundaCAD,FundaCAD,cad,no,technology,three.js
+fundacad,FundaCAD,FundaCAD,cad,no,technology,build123d
+fundacad,FundaCAD,FundaCAD,cad,no,technology,OCCT
+fundacad,FundaCAD,FundaCAD,cad,no,format,STEP
+fundacad,FundaCAD,FundaCAD,cad,no,format,IGES
+fundacad,FundaCAD,FundaCAD,cad,no,format,DXF
+fundacad,FundaCAD,FundaCAD,cad,no,format,SVG
+fundacad,FundaCAD,FundaCAD,cad,no,format,STL
+fundacad,FundaCAD,FundaCAD,cad,no,format,OBJ
+fundacad,FundaCAD,FundaCAD,cad,no,format,3MF
+fundacad,FundaCAD,FundaCAD,cad,no,format,glTF
+geogram,Geogram,Geogram,kernel,no,technology,C++
+geogram,Geogram,Geogram,kernel,no,technology,CMake
+geogram,Geogram,Geogram,kernel,no,technology,WASM
+geogram,Geogram,Geogram,kernel,no,format,OBJ
+geogram,Geogram,Geogram,kernel,no,format,STL
+geogram,Geogram,Geogram,kernel,no,format,PLY
+geogram,Geogram,Geogram,kernel,no,format,OFF
+horizun-revit-mcp,Horizun Revit MCP,Horizun Revit MCP,ai-agent,no,technology,C#/.NET
+horizun-revit-mcp,Horizun Revit MCP,Horizun Revit MCP,ai-agent,no,technology,Revit API
+horizun-revit-mcp,Horizun Revit MCP,Horizun Revit MCP,ai-agent,no,format,Revit/RVT
+horizun-revit-mcp,Horizun Revit MCP,Horizun Revit MCP,ai-agent,no,format,RFA
+horizun-revit-mcp,Horizun Revit MCP,Horizun Revit MCP,ai-agent,no,format,DWG
+horizun-revit-mcp,Horizun Revit MCP,Horizun Revit MCP,ai-agent,no,format,IFC
+horizun-revit-mcp,Horizun Revit MCP,Horizun Revit MCP,ai-agent,no,format,PDF
+horizun-revit-mcp,Horizun Revit MCP,Horizun Revit MCP,ai-agent,no,format,XLSX
+horizun-revit-mcp,Horizun Revit MCP,Horizun Revit MCP,ai-agent,no,format,CSV
+horizun-revit-mcp,Horizun Revit MCP,Horizun Revit MCP,ai-agent,no,format,BCF
+horizun-revit-mcp,Horizun Revit MCP,Horizun Revit MCP,ai-agent,no,format,IDS
+horizun-revit-mcp,Horizun Revit MCP,Horizun Revit MCP,ai-agent,no,format,DGN
+horizun-revit-mcp,Horizun Revit MCP,Horizun Revit MCP,ai-agent,no,format,NWC
+horizun-revit-mcp,Horizun Revit MCP,Horizun Revit MCP,ai-agent,no,format,FBX
+horizun-revit-mcp,Horizun Revit MCP,Horizun Revit MCP,ai-agent,no,format,gbXML
+horizun-revit-mcp,Horizun Revit MCP,Horizun Revit MCP,ai-agent,no,format,COBie
+hypar,Hypar,Hypar,bim-authoring,no,technology,C#/.NET
+hypar,Hypar,Hypar,bim-authoring,no,technology,TypeScript
+hypar,Hypar,Hypar,bim-authoring,no,format,IFC
+hypar,Hypar,Hypar,bim-authoring,no,format,Revit/RVT
+hypar,Hypar,Hypar,bim-authoring,no,format,DWG
+hypar,Hypar,Hypar,bim-authoring,no,format,glTF
+ifc-checker,IFC Checker (ifcchecker.com),IFC Checker (ifcchecker.com),analysis,no,technology,WebGPU
+ifc-checker,IFC Checker (ifcchecker.com),IFC Checker (ifcchecker.com),analysis,no,format,IFC
+ifc-checker,IFC Checker (ifcchecker.com),IFC Checker (ifcchecker.com),analysis,no,format,IDS
+ifc-checker,IFC Checker (ifcchecker.com),IFC Checker (ifcchecker.com),analysis,no,format,BCF
+ifc-checker,IFC Checker (ifcchecker.com),IFC Checker (ifcchecker.com),analysis,no,format,XLSX
+ifc-checker,IFC Checker (ifcchecker.com),IFC Checker (ifcchecker.com),analysis,no,format,CSV
+ifc-checker,IFC Checker (ifcchecker.com),IFC Checker (ifcchecker.com),analysis,no,format,PDF
+ifc-georeferencer,IFC Georeferencer,IFC Georeferencer,converter,no,technology,TypeScript
+ifc-georeferencer,IFC Georeferencer,IFC Georeferencer,converter,no,format,IFC
+ifc2graph,ifc2graph,ifc2graph,converter,no,technology,Python
+ifc2graph,ifc2graph,ifc2graph,converter,no,technology,IfcOpenShell
+ifc2graph,ifc2graph,ifc2graph,converter,no,format,IFC
+ifc2lbd-neo,IFC2LBD-Neo,IFC2LBD-Neo,converter,no,technology,Rust
+ifc2lbd-neo,IFC2LBD-Neo,IFC2LBD-Neo,converter,no,technology,WASM
+ifc2lbd-neo,IFC2LBD-Neo,IFC2LBD-Neo,converter,no,technology,Electron
+ifc2lbd-neo,IFC2LBD-Neo,IFC2LBD-Neo,converter,no,format,IFC
+ifc2lbd-neo,IFC2LBD-Neo,IFC2LBD-Neo,converter,no,format,JSON
+ifc2lbd-neo,IFC2LBD-Neo,IFC2LBD-Neo,converter,no,format,CSV
+ifc2lbd-neo,IFC2LBD-Neo,IFC2LBD-Neo,converter,no,format,RDF
+ifc2lbd-neo,IFC2LBD-Neo,IFC2LBD-Neo,converter,no,format,Fragments
+ifc2lbd-neo,IFC2LBD-Neo,IFC2LBD-Neo,converter,no,format,glTF
+ifc2lbd-neo,IFC2LBD-Neo,IFC2LBD-Neo,converter,no,format,Parquet
+ifcblick,ifcblick,ifcblick,analysis,no,format,IFC
+ifcblick,ifcblick,ifcblick,analysis,no,format,XLSX
+ifcblick,ifcblick,ifcblick,analysis,no,format,CSV
+ifccad-ifcx,IFCCAD / IFCX,IFCCAD / IFCX,data-engine,no,technology,Rust
+ifccad-ifcx,IFCCAD / IFCX,IFCCAD / IFCX,data-engine,no,technology,WASM
+ifccad-ifcx,IFCCAD / IFCX,IFCCAD / IFCX,data-engine,no,vendor,OpenAEC Foundation
+ifccad-ifcx,IFCCAD / IFCX,IFCCAD / IFCX,data-engine,no,format,IFC
+ifccad-ifcx,IFCCAD / IFCX,IFCCAD / IFCX,data-engine,no,format,DWG
+ifccad-ifcx,IFCCAD / IFCX,IFCCAD / IFCX,data-engine,no,format,DXF
+ifchopper,IfcHopper,IfcHopper,bim-authoring,no,technology,C#/.NET
+ifchopper,IfcHopper,IfcHopper,bim-authoring,no,technology,RhinoCommon
+ifchopper,IfcHopper,IfcHopper,bim-authoring,no,format,IFC
+ifcopenshell,IfcOpenShell,IfcOpenShell,data-engine,no,technology,C++
+ifcopenshell,IfcOpenShell,IfcOpenShell,data-engine,no,technology,Python
+ifcopenshell,IfcOpenShell,IfcOpenShell,data-engine,no,technology,OCCT
+ifcopenshell,IfcOpenShell,IfcOpenShell,data-engine,no,technology,CGAL
+ifcopenshell,IfcOpenShell,IfcOpenShell,data-engine,no,technology,WASM
+ifcopenshell,IfcOpenShell,IfcOpenShell,data-engine,no,format,IFC
+ifcopenshell,IfcOpenShell,IfcOpenShell,data-engine,no,format,glTF
+ifcopenshell,IfcOpenShell,IfcOpenShell,data-engine,no,format,OBJ
+ifcopenshell,IfcOpenShell,IfcOpenShell,data-engine,no,format,SVG
+ifcopenshell,IfcOpenShell,IfcOpenShell,data-engine,no,format,STEP
+ifcopenshell,IfcOpenShell,IfcOpenShell,data-engine,no,format,DAE
+keystone,Keystone (Milleleaf),Keystone (Milleleaf),analysis,no,vendor,Milleleaf
+keystone,Keystone (Milleleaf),Keystone (Milleleaf),analysis,no,format,IFC
+keystone,Keystone (Milleleaf),Keystone (Milleleaf),analysis,no,format,IDS
+keystone,Keystone (Milleleaf),Keystone (Milleleaf),analysis,no,format,BCF
+keystone,Keystone (Milleleaf),Keystone (Milleleaf),analysis,no,format,HTML
+keystone,Keystone (Milleleaf),Keystone (Milleleaf),analysis,no,format,CSV
+lapin-browser,Lapin Browser (hldrjnr fork),Lapin Browser (hldrjnr-Fork),bim-authoring,no,technology,Rust
+lapin-browser,Lapin Browser (hldrjnr fork),Lapin Browser (hldrjnr-Fork),bim-authoring,no,technology,WASM
+lapin-browser,Lapin Browser (hldrjnr fork),Lapin Browser (hldrjnr-Fork),bim-authoring,no,technology,WebGPU
+lapin-browser,Lapin Browser (hldrjnr fork),Lapin Browser (hldrjnr-Fork),bim-authoring,no,technology,TypeScript
+lapin-browser,Lapin Browser (hldrjnr fork),Lapin Browser (hldrjnr-Fork),bim-authoring,no,format,IFC
+lapin-browser,Lapin Browser (hldrjnr fork),Lapin Browser (hldrjnr-Fork),bim-authoring,no,format,PDF
+lapin-browser,Lapin Browser (hldrjnr fork),Lapin Browser (hldrjnr-Fork),bim-authoring,no,format,SVG
+libigl,libigl,libigl,kernel,no,technology,C++
+libigl,libigl,libigl,kernel,no,technology,Python
+libigl,libigl,libigl,kernel,no,format,OBJ
+libigl,libigl,libigl,kernel,no,format,OFF
+libigl,libigl,libigl,kernel,no,format,STL
+libigl,libigl,libigl,kernel,no,format,PLY
+mabna,Mabna,Mabna,bim-authoring,no,format,ETABS
+mabna,Mabna,Mabna,bim-authoring,no,format,PDF
+manifold,Manifold / ManifoldCAD,Manifold / ManifoldCAD,kernel,no,technology,C++
+manifold,Manifold / ManifoldCAD,Manifold / ManifoldCAD,kernel,no,technology,WASM
+manifold,Manifold / ManifoldCAD,Manifold / ManifoldCAD,kernel,no,technology,Python
+manifold,Manifold / ManifoldCAD,Manifold / ManifoldCAD,kernel,no,technology,TypeScript
+manifold,Manifold / ManifoldCAD,Manifold / ManifoldCAD,kernel,no,format,glTF
+manifold,Manifold / ManifoldCAD,Manifold / ManifoldCAD,kernel,no,format,3MF
+manifold,Manifold / ManifoldCAD,Manifold / ManifoldCAD,kernel,no,format,STL
+materializr,Materializr,Materializr,cad,no,technology,C++
+materializr,Materializr,Materializr,cad,no,technology,OCCT
+materializr,Materializr,Materializr,cad,no,format,STEP
+materializr,Materializr,Materializr,cad,no,format,IGES
+materializr,Materializr,Materializr,cad,no,format,STL
+materializr,Materializr,Materializr,cad,no,format,OBJ
+materializr,Materializr,Materializr,cad,no,format,3MF
+materializr,Materializr,Materializr,cad,no,format,SVG
+materializr,Materializr,Materializr,cad,no,format,DXF
+materializr,Materializr,Materializr,cad,no,format,PDF
+rhino,McNeel Rhino 9 + Grasshopper 2,McNeel Rhino 9 + Grasshopper 2,cad,no,technology,C++
+rhino,McNeel Rhino 9 + Grasshopper 2,McNeel Rhino 9 + Grasshopper 2,cad,no,technology,C#/.NET
+rhino,McNeel Rhino 9 + Grasshopper 2,McNeel Rhino 9 + Grasshopper 2,cad,no,technology,Python
+rhino,McNeel Rhino 9 + Grasshopper 2,McNeel Rhino 9 + Grasshopper 2,cad,no,format,3DM
+rhino,McNeel Rhino 9 + Grasshopper 2,McNeel Rhino 9 + Grasshopper 2,cad,no,format,STEP
+rhino,McNeel Rhino 9 + Grasshopper 2,McNeel Rhino 9 + Grasshopper 2,cad,no,format,IGES
+rhino,McNeel Rhino 9 + Grasshopper 2,McNeel Rhino 9 + Grasshopper 2,cad,no,format,DWG
+rhino,McNeel Rhino 9 + Grasshopper 2,McNeel Rhino 9 + Grasshopper 2,cad,no,format,OBJ
+rhino,McNeel Rhino 9 + Grasshopper 2,McNeel Rhino 9 + Grasshopper 2,cad,no,format,STL
+rhino,McNeel Rhino 9 + Grasshopper 2,McNeel Rhino 9 + Grasshopper 2,cad,no,format,SKP
+rhino,McNeel Rhino 9 + Grasshopper 2,McNeel Rhino 9 + Grasshopper 2,cad,no,format,IFC
+rhino,McNeel Rhino 9 + Grasshopper 2,McNeel Rhino 9 + Grasshopper 2,cad,no,format,glTF
+mcp-servers-for-revit,mcp-servers-for-revit,mcp-servers-for-revit,ai-agent,no,technology,C#/.NET
+mcp-servers-for-revit,mcp-servers-for-revit,mcp-servers-for-revit,ai-agent,no,technology,Revit API
+mcp-servers-for-revit,mcp-servers-for-revit,mcp-servers-for-revit,ai-agent,no,technology,Python
+mcp-servers-for-revit,mcp-servers-for-revit,mcp-servers-for-revit,ai-agent,no,technology,MCP
+mesh2cad,mesh2cad,mesh2cad,converter,no,technology,Python
+mesh2cad,mesh2cad,mesh2cad,converter,no,technology,OCP
+mesh2cad,mesh2cad,mesh2cad,converter,no,technology,CadQuery
+mesh2cad,mesh2cad,mesh2cad,converter,no,format,STL
+mesh2cad,mesh2cad,mesh2cad,converter,no,format,OBJ
+mesh2cad,mesh2cad,mesh2cad,converter,no,format,PLY
+mesh2cad,mesh2cad,mesh2cad,converter,no,format,STEP
+mesh2cad,mesh2cad,mesh2cad,converter,no,format,CadQuery-Python
+milleleaf,Milleleaf (office tool and craft apps in the browser),Milleleaf (Office-Werkzeug und Craft-Apps im Browser),other,no,technology,Rust
+milleleaf,Milleleaf (office tool and craft apps in the browser),Milleleaf (Office-Werkzeug und Craft-Apps im Browser),other,no,technology,WASM
+milleleaf,Milleleaf (office tool and craft apps in the browser),Milleleaf (Office-Werkzeug und Craft-Apps im Browser),other,no,vendor,Milleleaf
+milleleaf,Milleleaf (office tool and craft apps in the browser),Milleleaf (Office-Werkzeug und Craft-Apps im Browser),other,no,format,XLSX
+milleleaf,Milleleaf (office tool and craft apps in the browser),Milleleaf (Office-Werkzeug und Craft-Apps im Browser),other,no,format,HTML
+milleleaf,Milleleaf (office tool and craft apps in the browser),Milleleaf (Office-Werkzeug und Craft-Apps im Browser),other,no,format,DWG
+milleleaf,Milleleaf (office tool and craft apps in the browser),Milleleaf (Office-Werkzeug und Craft-Apps im Browser),other,no,format,DXF
+milleleaf,Milleleaf (office tool and craft apps in the browser),Milleleaf (Office-Werkzeug und Craft-Apps im Browser),other,no,format,PDF
+mitcad,MitCad,MitCad,cad,no,technology,C++
+mitcad,MitCad,MitCad,cad,no,technology,Rust
+mitcad,MitCad,MitCad,cad,no,technology,OCCT
+mitcad,MitCad,MitCad,cad,no,technology,MCP
+mitcad,MitCad,MitCad,cad,no,format,IFC
+mitcad,MitCad,MitCad,cad,no,format,Revit/RVT
+mitcad,MitCad,MitCad,cad,no,format,DWG
+mitcad,MitCad,MitCad,cad,no,format,3DM
+mitcad,MitCad,MitCad,cad,no,format,FCStd
+mitcad,MitCad,MitCad,cad,no,format,F3D
+mitcad,MitCad,MitCad,cad,no,format,STEP
+mitcad,MitCad,MitCad,cad,no,format,IGES
+mitcad,MitCad,MitCad,cad,no,format,STL
+mitcad,MitCad,MitCad,cad,no,format,OBJ
+mitcad,MitCad,MitCad,cad,no,format,DXF
+mitcad,MitCad,MitCad,cad,no,format,3MF
+mitcad,MitCad,MitCad,cad,no,format,SVG
+mitcad,MitCad,MitCad,cad,no,format,BREP
+mitcad,MitCad,MitCad,cad,no,format,glTF
+mitcad,MitCad,MitCad,cad,no,format,USD
+mitcad,MitCad,MitCad,cad,no,format,PDF
+mitcad,MitCad,MitCad,cad,no,format,HTML
+moddl,moddl,moddl,bim-authoring,no,technology,MCP
+moddl,moddl,moddl,bim-authoring,no,format,IFC
+moddl,moddl,moddl,bim-authoring,no,format,DWG
+monty-ifc-viewer,Monty IFC Viewer,Monty IFC Viewer,viewer,no,vendor,OpenAEC Foundation
+monty-ifc-viewer,Monty IFC Viewer,Monty IFC Viewer,viewer,no,format,IFC
+motif-api,Motif API (Management REST + Data gRPC),Motif API (Management REST + Data gRPC),bim-authoring,no,technology,gRPC
+motif-api,Motif API (Management REST + Data gRPC),Motif API (Management REST + Data gRPC),bim-authoring,no,technology,Connect RPC
+motif-api,Motif API (Management REST + Data gRPC),Motif API (Management REST + Data gRPC),bim-authoring,no,technology,Protobuf
+motif-api,Motif API (Management REST + Data gRPC),Motif API (Management REST + Data gRPC),bim-authoring,no,technology,TypeScript
+motif-api,Motif API (Management REST + Data gRPC),Motif API (Management REST + Data gRPC),bim-authoring,no,technology,Node.js
+motif-api,Motif API (Management REST + Data gRPC),Motif API (Management REST + Data gRPC),bim-authoring,no,technology,REST
+motif-api,Motif API (Management REST + Data gRPC),Motif API (Management REST + Data gRPC),bim-authoring,no,technology,WebSocket
+motif-api,Motif API (Management REST + Data gRPC),Motif API (Management REST + Data gRPC),bim-authoring,no,vendor,Motif
+motif-design,Motif Design,Motif Design,bim-authoring,no,technology,Protobuf
+motif-design,Motif Design,Motif Design,bim-authoring,no,technology,gRPC
+motif-design,Motif Design,Motif Design,bim-authoring,no,technology,Connect RPC
+motif-design,Motif Design,Motif Design,bim-authoring,no,technology,WebSocket
+motif-design,Motif Design,Motif Design,bim-authoring,no,vendor,Motif
+motif-design,Motif Design,Motif Design,bim-authoring,no,format,Revit/RVT
+motif-design,Motif Design,Motif Design,bim-authoring,no,format,3DM
+motif-design,Motif Design,Motif Design,bim-authoring,no,format,IFC
+motif-proto,motif-proto,motif-proto,data-engine,no,technology,Protobuf
+motif-proto,motif-proto,motif-proto,data-engine,no,vendor,Motif
+nasscad,NASSCAD,NASSCAD,cad,no,technology,JavaScript
+nasscad,NASSCAD,NASSCAD,cad,no,format,STEP
+nasscad,NASSCAD,NASSCAD,cad,no,format,IFC
+nasscad,NASSCAD,NASSCAD,cad,no,format,STL
+nasscad,NASSCAD,NASSCAD,cad,no,format,OBJ
+nasscad,NASSCAD,NASSCAD,cad,no,format,3MF
+nasscad,NASSCAD,NASSCAD,cad,no,format,glTF
+nasscad,NASSCAD,NASSCAD,cad,no,format,PLY
+nasscad,NASSCAD,NASSCAD,cad,no,format,SVG
+nasscad,NASSCAD,NASSCAD,cad,no,format,DXF
+next-brep,next.BREP (BREP / BREP_kernel),next.BREP (BREP / BREP_kernel),cad,no,technology,Rust
+next-brep,next.BREP (BREP / BREP_kernel),next.BREP (BREP / BREP_kernel),cad,no,technology,WASM
+nomic,Nomic Drafts (Nomic Platform),Nomic Drafts (Nomic Platform),ai-agent,no,format,DWG
+nomic,Nomic Drafts (Nomic Platform),Nomic Drafts (Nomic Platform),ai-agent,no,format,DXF
+nomic,Nomic Drafts (Nomic Platform),Nomic Drafts (Nomic Platform),ai-agent,no,format,DGN
+nomic,Nomic Drafts (Nomic Platform),Nomic Drafts (Nomic Platform),ai-agent,no,format,PDF
+nomic,Nomic Drafts (Nomic Platform),Nomic Drafts (Nomic Platform),ai-agent,no,format,Scan
+nvidia-usd-brep,NVIDIA USD BRep (SMLib),NVIDIA USD BRep (SMLib),kernel,no,technology,C++
+nvidia-usd-brep,NVIDIA USD BRep (SMLib),NVIDIA USD BRep (SMLib),kernel,no,technology,Python
+nvidia-usd-brep,NVIDIA USD BRep (SMLib),NVIDIA USD BRep (SMLib),kernel,no,technology,OCCT
+nvidia-usd-brep,NVIDIA USD BRep (SMLib),NVIDIA USD BRep (SMLib),kernel,no,format,USD
+nvidia-usd-brep,NVIDIA USD BRep (SMLib),NVIDIA USD BRep (SMLib),kernel,no,format,STEP
+nvidia-usd-brep,NVIDIA USD BRep (SMLib),NVIDIA USD BRep (SMLib),kernel,no,format,IGES
+occt-wasm,occt-wasm,occt-wasm,kernel,no,technology,WASM
+occt-wasm,occt-wasm,occt-wasm,kernel,no,technology,TypeScript
+occt-wasm,occt-wasm,occt-wasm,kernel,no,technology,Emscripten
+occt-wasm,occt-wasm,occt-wasm,kernel,no,technology,OCCT
+occt-wasm,occt-wasm,occt-wasm,kernel,no,format,STEP
+occt-wasm,occt-wasm,occt-wasm,kernel,no,format,STL
+occt-wasm,occt-wasm,occt-wasm,kernel,no,format,glTF
+occt-wasm,occt-wasm,occt-wasm,kernel,no,format,BREP
+okpy-agent,OkPy Agent (Orkestra),OkPy Agent (Orkestra),ai-agent,no,technology,Python
+okpy-agent,OkPy Agent (Orkestra),OkPy Agent (Orkestra),ai-agent,no,technology,C#/.NET
+open-3d-viewer-studio,Open 3D Viewer Studio (Open BIM Suite),Open 3D Viewer Studio (Open BIM Suite),viewer,no,vendor,OpenAEC Foundation
+open-3d-viewer-studio,Open 3D Viewer Studio (Open BIM Suite),Open 3D Viewer Studio (Open BIM Suite),viewer,no,format,IFC
+open-3d-viewer-studio,Open 3D Viewer Studio (Open BIM Suite),Open 3D Viewer Studio (Open BIM Suite),viewer,no,format,Revit/RVT
+open-3d-viewer-studio,Open 3D Viewer Studio (Open BIM Suite),Open 3D Viewer Studio (Open BIM Suite),viewer,no,format,SKP
+open-3d-viewer-studio,Open 3D Viewer Studio (Open BIM Suite),Open 3D Viewer Studio (Open BIM Suite),viewer,no,format,Tekla
+open-3d-viewer-studio,Open 3D Viewer Studio (Open BIM Suite),Open 3D Viewer Studio (Open BIM Suite),viewer,no,format,Archicad
+open-3d-viewer-studio,Open 3D Viewer Studio (Open BIM Suite),Open 3D Viewer Studio (Open BIM Suite),viewer,no,format,DWG
+open-3d-viewer-studio,Open 3D Viewer Studio (Open BIM Suite),Open 3D Viewer Studio (Open BIM Suite),viewer,no,format,DXF
+open-3d-viewer-studio,Open 3D Viewer Studio (Open BIM Suite),Open 3D Viewer Studio (Open BIM Suite),viewer,no,format,DGN
+open-3d-viewer-studio,Open 3D Viewer Studio (Open BIM Suite),Open 3D Viewer Studio (Open BIM Suite),viewer,no,format,STEP
+open-3d-viewer-studio,Open 3D Viewer Studio (Open BIM Suite),Open 3D Viewer Studio (Open BIM Suite),viewer,no,format,LAS/LAZ
+open-3d-viewer-studio,Open 3D Viewer Studio (Open BIM Suite),Open 3D Viewer Studio (Open BIM Suite),viewer,no,format,E57
+open-3d-viewer-studio,Open 3D Viewer Studio (Open BIM Suite),Open 3D Viewer Studio (Open BIM Suite),viewer,no,format,PDF
+open-3d-viewer-studio,Open 3D Viewer Studio (Open BIM Suite),Open 3D Viewer Studio (Open BIM Suite),viewer,no,format,PNG
+open-3d-viewer-studio,Open 3D Viewer Studio (Open BIM Suite),Open 3D Viewer Studio (Open BIM Suite),viewer,no,format,SVG
+open-cad-studio,Open CAD Studio,Open CAD Studio,cad,no,technology,Rust
+open-cad-studio,Open CAD Studio,Open CAD Studio,cad,no,format,DWG
+open-cad-studio,Open CAD Studio,Open CAD Studio,cad,no,format,DXF
+open-cad-studio,Open CAD Studio,Open CAD Studio,cad,no,format,STEP
+open-cad-studio,Open CAD Studio,Open CAD Studio,cad,no,format,IFC
+open-cad-studio,Open CAD Studio,Open CAD Studio,cad,no,format,OBJ
+open-cad-studio,Open CAD Studio,Open CAD Studio,cad,no,format,SVG
+open-cad-studio,Open CAD Studio,Open CAD Studio,cad,no,format,STL
+open-calc-studio,Open Calc Studio,Open Calc Studio,other,no,vendor,OpenAEC Foundation
+open-calc-studio,Open Calc Studio,Open Calc Studio,other,no,format,IFC
+open-calc-studio,Open Calc Studio,Open Calc Studio,other,no,format,XLSX
+open-calc-studio,Open Calc Studio,Open Calc Studio,other,no,format,CSV
+open-calc-studio,Open Calc Studio,Open Calc Studio,other,no,format,PDF
+open-calcsheet-studio,Open CalcSheet Studio,Open CalcSheet Studio,analysis,no,vendor,OpenAEC Foundation
+open-calcsheet-studio,Open CalcSheet Studio,Open CalcSheet Studio,analysis,no,format,IFC
+open-calcsheet-studio,Open CalcSheet Studio,Open CalcSheet Studio,analysis,no,format,PDF
+opencascade,Open CASCADE Technology (OCCT),Open CASCADE Technology (OCCT),kernel,no,technology,C++
+opencascade,Open CASCADE Technology (OCCT),Open CASCADE Technology (OCCT),kernel,no,technology,CMake
+opencascade,Open CASCADE Technology (OCCT),Open CASCADE Technology (OCCT),kernel,no,format,STEP
+opencascade,Open CASCADE Technology (OCCT),Open CASCADE Technology (OCCT),kernel,no,format,IGES
+opencascade,Open CASCADE Technology (OCCT),Open CASCADE Technology (OCCT),kernel,no,format,BREP
+opencascade,Open CASCADE Technology (OCCT),Open CASCADE Technology (OCCT),kernel,no,format,STL
+opencascade,Open CASCADE Technology (OCCT),Open CASCADE Technology (OCCT),kernel,no,format,glTF
+opencascade,Open CASCADE Technology (OCCT),Open CASCADE Technology (OCCT),kernel,no,format,OBJ
+oda-sdks,Open Design Alliance (ODA) SDKs + MCP Servers,Open Design Alliance (ODA) SDKs + MCP Servers,converter,no,technology,C++
+oda-sdks,Open Design Alliance (ODA) SDKs + MCP Servers,Open Design Alliance (ODA) SDKs + MCP Servers,converter,no,technology,C#/.NET
+oda-sdks,Open Design Alliance (ODA) SDKs + MCP Servers,Open Design Alliance (ODA) SDKs + MCP Servers,converter,no,technology,Python
+oda-sdks,Open Design Alliance (ODA) SDKs + MCP Servers,Open Design Alliance (ODA) SDKs + MCP Servers,converter,no,technology,WASM
+oda-sdks,Open Design Alliance (ODA) SDKs + MCP Servers,Open Design Alliance (ODA) SDKs + MCP Servers,converter,no,format,DWG
+oda-sdks,Open Design Alliance (ODA) SDKs + MCP Servers,Open Design Alliance (ODA) SDKs + MCP Servers,converter,no,format,DXF
+oda-sdks,Open Design Alliance (ODA) SDKs + MCP Servers,Open Design Alliance (ODA) SDKs + MCP Servers,converter,no,format,STEP
+oda-sdks,Open Design Alliance (ODA) SDKs + MCP Servers,Open Design Alliance (ODA) SDKs + MCP Servers,converter,no,format,IFC
+open-pdf-studio,Open PDF Studio,Open PDF Studio,viewer,no,technology,Rust
+open-pdf-studio,Open PDF Studio,Open PDF Studio,viewer,no,technology,Tauri
+open-pdf-studio,Open PDF Studio,Open PDF Studio,viewer,no,technology,pdf-lib
+open-pdf-studio,Open PDF Studio,Open PDF Studio,viewer,no,vendor,OpenAEC Foundation
+open-pdf-studio,Open PDF Studio,Open PDF Studio,viewer,no,format,PDF
+open-pdf-studio,Open PDF Studio,Open PDF Studio,viewer,no,format,DWG
+open-pdf-studio,Open PDF Studio,Open PDF Studio,viewer,no,format,DXF
+open-pdf-studio,Open PDF Studio,Open PDF Studio,viewer,no,format,CSV
+open-pdf-studio,Open PDF Studio,Open PDF Studio,viewer,no,format,IFC
+open-pdf-studio,Open PDF Studio,Open PDF Studio,viewer,no,format,XLSX
+open-planner-studio,Open Planner Studio,Open Planner Studio,other,no,technology,Rust
+open-planner-studio,Open Planner Studio,Open Planner Studio,other,no,technology,React
+open-planner-studio,Open Planner Studio,Open Planner Studio,other,no,vendor,OpenAEC Foundation
+open-planner-studio,Open Planner Studio,Open Planner Studio,other,no,format,IFC
+open-planner-studio,Open Planner Studio,Open Planner Studio,other,no,format,CSV
+open-pointcloud-studio,Open Pointcloud Studio,Open Pointcloud Studio,viewer,no,vendor,OpenAEC Foundation
+open-pointcloud-studio,Open Pointcloud Studio,Open Pointcloud Studio,viewer,no,format,LAS/LAZ
+open-pointcloud-studio,Open Pointcloud Studio,Open Pointcloud Studio,viewer,no,format,E57
+open-pointcloud-studio,Open Pointcloud Studio,Open Pointcloud Studio,viewer,no,format,PLY
+open-pointcloud-studio,Open Pointcloud Studio,Open Pointcloud Studio,viewer,no,format,CSV
+open-pointcloud-studio,Open Pointcloud Studio,Open Pointcloud Studio,viewer,no,format,OBJ
+open-pointcloud-studio,Open Pointcloud Studio,Open Pointcloud Studio,viewer,no,format,STL
+open-pointcloud-studio,Open Pointcloud Studio,Open Pointcloud Studio,viewer,no,format,OFF
+open-pointcloud-studio,Open Pointcloud Studio,Open Pointcloud Studio,viewer,no,format,glTF
+open-pointcloud-studio,Open Pointcloud Studio,Open Pointcloud Studio,viewer,no,format,DXF
+open-pointcloud-studio,Open Pointcloud Studio,Open Pointcloud Studio,viewer,no,format,IFC
+open-pointcloud-studio,Open Pointcloud Studio,Open Pointcloud Studio,viewer,no,format,DWG
+open-pointcloud-studio,Open Pointcloud Studio,Open Pointcloud Studio,viewer,no,format,BCF
+open-pointcloud-studio,Open Pointcloud Studio,Open Pointcloud Studio,viewer,no,format,JSON
+open-pointcloud-studio,Open Pointcloud Studio,Open Pointcloud Studio,viewer,no,format,PNG
+openaec-engineering-tools,"OpenAEC engineering tools (Energy, Heatloss, Geotechniek, Pile Plan, Field, Speech, Paint, Office, Books, Y-app)","OpenAEC Fach-Tools (Energy, Heatloss, Geotechniek, Pile Plan, Field, Speech, Paint, Office, Books, Y-app)",analysis,no,vendor,OpenAEC Foundation
+opencascade-js,opencascade.js,opencascade.js,kernel,no,technology,WASM
+opencascade-js,opencascade.js,opencascade.js,kernel,no,technology,Emscripten
+opencascade-js,opencascade.js,opencascade.js,kernel,no,technology,OCCT
+opencascade-js,opencascade.js,opencascade.js,kernel,no,technology,JavaScript
+opencascade-js,opencascade.js,opencascade.js,kernel,no,format,STEP
+opencascade-js,opencascade.js,opencascade.js,kernel,no,format,IGES
+opencascade-js,opencascade.js,opencascade.js,kernel,no,format,STL
+openconstructionerp,OpenConstructionERP,OpenConstructionERP,data-engine,no,technology,Python
+openconstructionerp,OpenConstructionERP,OpenConstructionERP,data-engine,no,technology,TypeScript
+openconstructionerp,OpenConstructionERP,OpenConstructionERP,data-engine,no,vendor,DataDrivenConstruction
+openconstructionerp,OpenConstructionERP,OpenConstructionERP,data-engine,no,format,IFC
+openconstructionerp,OpenConstructionERP,OpenConstructionERP,data-engine,no,format,Revit/RVT
+openconstructionerp,OpenConstructionERP,OpenConstructionERP,data-engine,no,format,DWG
+openconstructionerp,OpenConstructionERP,OpenConstructionERP,data-engine,no,format,PDF
+openconstructionerp,OpenConstructionERP,OpenConstructionERP,data-engine,no,format,XLSX
+opengeometry,OpenGeometry,OpenGeometry,kernel,no,technology,Rust
+opengeometry,OpenGeometry,OpenGeometry,kernel,no,technology,WASM
+opengeometry,OpenGeometry,OpenGeometry,kernel,no,technology,TypeScript
+opengeometry,OpenGeometry,OpenGeometry,kernel,no,technology,three.js
+opengeometry,OpenGeometry,OpenGeometry,kernel,no,format,STEP
+paramacraft,ParamaCraft (Web + Studio),ParamaCraft (Web + Studio),cad,no,format,text
+paramacraft,ParamaCraft (Web + Studio),ParamaCraft (Web + Studio),cad,no,format,STL
+paramacraft,ParamaCraft (Web + Studio),ParamaCraft (Web + Studio),cad,no,format,3MF
+paramacraft,ParamaCraft (Web + Studio),ParamaCraft (Web + Studio),cad,no,format,OBJ
+parasolid,Parasolid,Parasolid,kernel,no,format,Parasolid files
+partbuddy,PartBuddy,PartBuddy,cad,no,technology,Electron
+partbuddy,PartBuddy,PartBuddy,cad,no,technology,TypeScript
+partbuddy,PartBuddy,PartBuddy,cad,no,format,3MF
+partbuddy,PartBuddy,PartBuddy,cad,no,format,STL
+partbuddy,PartBuddy,PartBuddy,cad,no,format,STEP
+partmode,PartMode,PartMode,cad,no,technology,OCCT
+partmode,PartMode,PartMode,cad,no,technology,three.js
+partmode,PartMode,PartMode,cad,no,technology,MCP
+partmode,PartMode,PartMode,cad,no,format,STEP
+partmode,PartMode,PartMode,cad,no,format,STL
+partmode,PartMode,PartMode,cad,no,format,AMF
+partmode,PartMode,PartMode,cad,no,format,3MF
+partmode,PartMode,PartMode,cad,no,format,SVG
+partmode,PartMode,PartMode,cad,no,format,PDF
+partmode,PartMode,PartMode,cad,no,format,DXF
+physcad,PhysCAD,PhysCAD,cad,no,format,STEP
+physcad,PhysCAD,PhysCAD,cad,no,format,SVG
+physcad,PhysCAD,PhysCAD,cad,no,format,DXF
+physcad,PhysCAD,PhysCAD,cad,no,format,DWG
+physcad,PhysCAD,PhysCAD,cad,no,format,F3D
+physcad,PhysCAD,PhysCAD,cad,no,format,STL
+physcad,PhysCAD,PhysCAD,cad,no,format,3MF
+physcad,PhysCAD,PhysCAD,cad,no,format,OBJ
+physcad,PhysCAD,PhysCAD,cad,no,format,DAE
+physcad,PhysCAD,PhysCAD,cad,no,format,FBX
+physcad,PhysCAD,PhysCAD,cad,no,format,glTF
+physcad,PhysCAD,PhysCAD,cad,no,format,PDF
+physcad,PhysCAD,PhysCAD,cad,no,format,G-Code
+pliera,Pliera (NeoBIM),Pliera (NeoBIM),bim-authoring,no,format,IFC
+pliera,Pliera (NeoBIM),Pliera (NeoBIM),bim-authoring,no,format,DXF
+pliera,Pliera (NeoBIM),Pliera (NeoBIM),bim-authoring,no,format,DWG
+pliera,Pliera (NeoBIM),Pliera (NeoBIM),bim-authoring,no,format,Revit/RVT
+pliera,Pliera (NeoBIM),Pliera (NeoBIM),bim-authoring,no,format,PDF
+popkern,popkern,popkern,kernel,no,technology,Rust
+popkern,popkern,popkern,kernel,no,technology,WASM
+popkern,popkern,popkern,kernel,no,format,STEP
+popkern,popkern,popkern,kernel,no,format,STL
+popkern,popkern,popkern,kernel,no,format,PNG
+onshape,PTC Onshape (+ Onshape Labs MCP server),PTC Onshape (+ Onshape Labs MCP-Server),cad,no,technology,REST
+onshape,PTC Onshape (+ Onshape Labs MCP server),PTC Onshape (+ Onshape Labs MCP-Server),cad,no,technology,Parasolid kernel
+onshape,PTC Onshape (+ Onshape Labs MCP server),PTC Onshape (+ Onshape Labs MCP-Server),cad,no,format,STEP
+onshape,PTC Onshape (+ Onshape Labs MCP server),PTC Onshape (+ Onshape Labs MCP-Server),cad,no,format,IGES
+onshape,PTC Onshape (+ Onshape Labs MCP server),PTC Onshape (+ Onshape Labs MCP-Server),cad,no,format,Parasolid files
+onshape,PTC Onshape (+ Onshape Labs MCP server),PTC Onshape (+ Onshape Labs MCP-Server),cad,no,format,SAT
+onshape,PTC Onshape (+ Onshape Labs MCP server),PTC Onshape (+ Onshape Labs MCP-Server),cad,no,format,DWG
+onshape,PTC Onshape (+ Onshape Labs MCP server),PTC Onshape (+ Onshape Labs MCP-Server),cad,no,format,STL
+onshape,PTC Onshape (+ Onshape Labs MCP server),PTC Onshape (+ Onshape Labs MCP-Server),cad,no,format,glTF
+qymcad,QymCAD,QymCAD,cad,no,technology,Rust
+qymcad,QymCAD,QymCAD,cad,no,format,STEP
+qymcad,QymCAD,QymCAD,cad,no,format,IGES
+qymcad,QymCAD,QymCAD,cad,no,format,STL
+qymcad,QymCAD,QymCAD,cad,no,format,OBJ
+qymcad,QymCAD,QymCAD,cad,no,format,PLY
+qymcad,QymCAD,QymCAD,cad,no,format,glTF
+qymcad,QymCAD,QymCAD,cad,no,format,3MF
+qymcad,QymCAD,QymCAD,cad,no,format,AMF
+qymcad,QymCAD,QymCAD,cad,no,format,DXF
+qymcad,QymCAD,QymCAD,cad,no,format,SVG
+road-to-bim-ifc-viewer,Road to BIM IFC Viewer,Road to BIM IFC Viewer,viewer,no,format,IFC
+road-to-bim-ifc-viewer,Road to BIM IFC Viewer,Road to BIM IFC Viewer,viewer,no,format,IDS
+rodeo,Rodeo,Rodeo,bim-authoring,no,technology,TypeScript
+rodeo,Rodeo,Rodeo,bim-authoring,no,technology,web-ifc
+rodeo,Rodeo,Rodeo,bim-authoring,no,technology,WebGPU
+rodeo,Rodeo,Rodeo,bim-authoring,no,technology,MCP
+rodeo,Rodeo,Rodeo,bim-authoring,no,format,IFC
+rodeo,Rodeo,Rodeo,bim-authoring,no,format,DWG
+rodeo,Rodeo,Rodeo,bim-authoring,no,format,DXF
+rodeo,Rodeo,Rodeo,bim-authoring,no,format,Revit/RVT
+rodeo,Rodeo,Rodeo,bim-authoring,no,format,Archicad
+rodeo,Rodeo,Rodeo,bim-authoring,no,format,SKP
+rodeo,Rodeo,Rodeo,bim-authoring,no,format,3DM
+rodeo,Rodeo,Rodeo,bim-authoring,no,format,STEP
+rodeo,Rodeo,Rodeo,bim-authoring,no,format,PDF
+rustgis,RustGIS,RustGIS,analysis,no,technology,Rust
+rustgis,RustGIS,RustGIS,analysis,no,technology,WASM
+rustgis,RustGIS,RustGIS,analysis,no,technology,MCP
+rustgis,RustGIS,RustGIS,analysis,no,technology,Python
+rustgis,RustGIS,RustGIS,analysis,no,format,CityGML
+rustgis,RustGIS,RustGIS,analysis,no,format,CityJSON
+rustgis,RustGIS,RustGIS,analysis,no,format,GeoJSON
+rustgis,RustGIS,RustGIS,analysis,no,format,GeoPackage
+rustgis,RustGIS,RustGIS,analysis,no,format,LAS/LAZ
+rustgis,RustGIS,RustGIS,analysis,no,format,DXF
+rustgis,RustGIS,RustGIS,analysis,no,format,LandXML
+rustgis,RustGIS,RustGIS,analysis,no,format,CSV
+rvt-mcp,rvt-mcp (bimwright),rvt-mcp (bimwright),ai-agent,no,technology,C#/.NET
+rvt-mcp,rvt-mcp (bimwright),rvt-mcp (bimwright),ai-agent,no,technology,Revit API
+rvt-mcp,rvt-mcp (bimwright),rvt-mcp (bimwright),ai-agent,no,format,Revit/RVT
+rvt-rs,rvt-rs,rvt-rs,converter,no,technology,Rust
+rvt-rs,rvt-rs,rvt-rs,converter,no,technology,Python
+rvt-rs,rvt-rs,rvt-rs,converter,no,format,Revit/RVT
+rvt-rs,rvt-rs,rvt-rs,converter,no,format,RFA
+rvt-rs,rvt-rs,rvt-rs,converter,no,format,IFC
+rvt-rs,rvt-rs,rvt-rs,converter,no,format,glTF
+rvt-rs,rvt-rs,rvt-rs,converter,no,format,SVG
+rvt-rs,rvt-rs,rvt-rs,converter,no,format,CSV
+sand3d,sand3d,sand3d,code-cad,no,technology,Python
+sand3d,sand3d,sand3d,code-cad,no,technology,Blender
+sand3d,sand3d,sand3d,code-cad,no,format,glTF
+sand3d,sand3d,sand3d,code-cad,no,format,URDF
+sand3d,sand3d,sand3d,code-cad,no,format,USD
+sand3d,sand3d,sand3d,code-cad,no,format,IFC
+sand3d,sand3d,sand3d,code-cad,no,format,OBJ
+sand3d,sand3d,sand3d,code-cad,no,format,STL
+sculta,Sculta (formerly Forma),Sculta (früher Forma),code-cad,no,technology,Rust
+sculta,Sculta (formerly Forma),Sculta (früher Forma),code-cad,no,technology,WASM
+sculta,Sculta (formerly Forma),Sculta (früher Forma),code-cad,no,technology,MCP
+sculta,Sculta (formerly Forma),Sculta (früher Forma),code-cad,no,format,glTF
+sculta,Sculta (formerly Forma),Sculta (früher Forma),code-cad,no,format,OBJ
+sculta,Sculta (formerly Forma),Sculta (früher Forma),code-cad,no,format,STL
+sculta,Sculta (formerly Forma),Sculta (früher Forma),code-cad,no,format,3MF
+sculta,Sculta (formerly Forma),Sculta (früher Forma),code-cad,no,format,PLY
+sculta,Sculta (formerly Forma),Sculta (früher Forma),code-cad,no,format,OFF
+sculta,Sculta (formerly Forma),Sculta (früher Forma),code-cad,no,format,USD
+sculta,Sculta (formerly Forma),Sculta (früher Forma),code-cad,no,format,DAE
+sculta,Sculta (formerly Forma),Sculta (früher Forma),code-cad,no,format,AMF
+sculta,Sculta (formerly Forma),Sculta (früher Forma),code-cad,no,format,X3D
+sculta,Sculta (formerly Forma),Sculta (früher Forma),code-cad,no,format,VRML
+sculta,Sculta (formerly Forma),Sculta (früher Forma),code-cad,no,format,FBX
+sculta,Sculta (formerly Forma),Sculta (früher Forma),code-cad,no,format,DXF
+sculta,Sculta (formerly Forma),Sculta (früher Forma),code-cad,no,format,SVG
+sculta,Sculta (formerly Forma),Sculta (früher Forma),code-cad,no,format,STEP
+sculta,Sculta (formerly Forma),Sculta (früher Forma),code-cad,no,format,PNG
+sindricad,SindriCAD,SindriCAD,cad,no,technology,Tauri
+sindricad,SindriCAD,SindriCAD,cad,no,technology,TypeScript
+sindricad,SindriCAD,SindriCAD,cad,no,technology,Python
+sindricad,SindriCAD,SindriCAD,cad,no,technology,build123d
+sindricad,SindriCAD,SindriCAD,cad,no,technology,OCCT
+sindricad,SindriCAD,SindriCAD,cad,no,format,STEP
+sindricad,SindriCAD,SindriCAD,cad,no,format,BREP
+sindricad,SindriCAD,SindriCAD,cad,no,format,STL
+sindricad,SindriCAD,SindriCAD,cad,no,format,3MF
+sindricad,SindriCAD,SindriCAD,cad,no,format,OBJ
+sindricad,SindriCAD,SindriCAD,cad,no,format,glTF
+sketchpad-3d-mcp,Sketchpad 3D MCP,Sketchpad 3D MCP,code-cad,no,technology,TypeScript
+sketchpad-3d-mcp,Sketchpad 3D MCP,Sketchpad 3D MCP,code-cad,no,technology,Node.js
+sketchpad-3d-mcp,Sketchpad 3D MCP,Sketchpad 3D MCP,code-cad,no,technology,Manifold
+sketchpad-3d-mcp,Sketchpad 3D MCP,Sketchpad 3D MCP,code-cad,no,technology,MCP
+sketchpad-3d-mcp,Sketchpad 3D MCP,Sketchpad 3D MCP,code-cad,no,format,SCAD
+sketchpad-3d-mcp,Sketchpad 3D MCP,Sketchpad 3D MCP,code-cad,no,format,STL
+sketchpad-3d-mcp,Sketchpad 3D MCP,Sketchpad 3D MCP,code-cad,no,format,3MF
+sketchpad-3d-mcp,Sketchpad 3D MCP,Sketchpad 3D MCP,code-cad,no,format,OBJ
+sketchpad-3d-mcp,Sketchpad 3D MCP,Sketchpad 3D MCP,code-cad,no,format,OFF
+sketchpad-3d-mcp,Sketchpad 3D MCP,Sketchpad 3D MCP,code-cad,no,format,SVG
+sketchpad-3d-mcp,Sketchpad 3D MCP,Sketchpad 3D MCP,code-cad,no,format,DXF
+sketchup-extension-warehouse,SketchUp Extension Warehouse,SketchUp Extension Warehouse,marketplace,no,vendor,Trimble
+snaptrude,Snaptrude (+ Snaptrude Agent),Snaptrude (+ Snaptrude Agent),ai-agent,no,technology,TypeScript
+snaptrude,Snaptrude (+ Snaptrude Agent),Snaptrude (+ Snaptrude Agent),ai-agent,no,format,Revit/RVT
+snaptrude,Snaptrude (+ Snaptrude Agent),Snaptrude (+ Snaptrude Agent),ai-agent,no,format,3DM
+snaptrude,Snaptrude (+ Snaptrude Agent),Snaptrude (+ Snaptrude Agent),ai-agent,no,format,SKP
+snaptrude,Snaptrude (+ Snaptrude Agent),Snaptrude (+ Snaptrude Agent),ai-agent,no,format,DWG
+snaptrude,Snaptrude (+ Snaptrude Agent),Snaptrude (+ Snaptrude Agent),ai-agent,no,format,PDF
+snaptrude,Snaptrude (+ Snaptrude Agent),Snaptrude (+ Snaptrude Agent),ai-agent,no,format,IFC
+solidcore,solidcore,solidcore,kernel,no,technology,Rust
+solidcore,solidcore,solidcore,kernel,no,technology,WASM
+solidcore,solidcore,solidcore,kernel,no,vendor,Tangency Labs
+solidcore,solidcore,solidcore,kernel,no,format,STEP
+solidcore,solidcore,solidcore,kernel,no,format,Mesh
+solidcraft,SolidCraft,SolidCraft,cad,no,technology,Rust
+solidcraft,SolidCraft,SolidCraft,cad,no,technology,WASM
+solidcraft,SolidCraft,SolidCraft,cad,no,technology,MCP
+solidcraft,SolidCraft,SolidCraft,cad,no,vendor,Tangency Labs
+solidcraft,SolidCraft,SolidCraft,cad,no,format,STEP
+solidcraft,SolidCraft,SolidCraft,cad,no,format,IGES
+solidcraft,SolidCraft,SolidCraft,cad,no,format,3MF
+solidcraft,SolidCraft,SolidCraft,cad,no,format,STL
+solidcraft,SolidCraft,SolidCraft,cad,no,format,OBJ
+solidcraft,SolidCraft,SolidCraft,cad,no,format,glTF
+solidcraft,SolidCraft,SolidCraft,cad,no,format,USD
+solidcraft,SolidCraft,SolidCraft,cad,no,format,FCStd
+solidcraft,SolidCraft,SolidCraft,cad,no,format,3DM
+solidcraft,SolidCraft,SolidCraft,cad,no,format,URDF
+solidcraft,SolidCraft,SolidCraft,cad,no,format,DXF
+solidcraft,SolidCraft,SolidCraft,cad,no,format,PDF
+solidcraft,SolidCraft,SolidCraft,cad,no,format,SVG
+solidfunc,solidfunc,solidfunc,code-cad,no,technology,Python
+solidfunc,solidfunc,solidfunc,code-cad,no,technology,Rust
+solidfunc,solidfunc,solidfunc,code-cad,no,technology,OCCT
+solidfunc,solidfunc,solidfunc,code-cad,no,format,STEP
+solidworks,SOLIDWORKS AI (R2026x),SOLIDWORKS AI (R2026x),cad,no,technology,Parasolid kernel
+solidworks,SOLIDWORKS AI (R2026x),SOLIDWORKS AI (R2026x),cad,no,format,STEP
+solidworks,SOLIDWORKS AI (R2026x),SOLIDWORKS AI (R2026x),cad,no,format,IGES
+solidworks,SOLIDWORKS AI (R2026x),SOLIDWORKS AI (R2026x),cad,no,format,Parasolid files
+solidworks,SOLIDWORKS AI (R2026x),SOLIDWORKS AI (R2026x),cad,no,format,STL
+soma-cadquery-agent-harness,SOMA (CadQuery agent harness),SOMA (CadQuery-Agent-Harness),ai-agent,no,technology,Python
+soma-cadquery-agent-harness,SOMA (CadQuery agent harness),SOMA (CadQuery-Agent-Harness),ai-agent,no,technology,CadQuery
+soma-cadquery-agent-harness,SOMA (CadQuery agent harness),SOMA (CadQuery-Agent-Harness),ai-agent,no,technology,OCCT
+soma-cadquery-agent-harness,SOMA (CadQuery agent harness),SOMA (CadQuery-Agent-Harness),ai-agent,no,format,STEP
+soma-cadquery-agent-harness,SOMA (CadQuery agent harness),SOMA (CadQuery-Agent-Harness),ai-agent,no,format,FCStd
+soma-cadquery-agent-harness,SOMA (CadQuery agent harness),SOMA (CadQuery-Agent-Harness),ai-agent,no,format,STL
+soma-cadquery-agent-harness,SOMA (CadQuery agent harness),SOMA (CadQuery-Agent-Harness),ai-agent,no,format,3MF
+soma-cadquery-agent-harness,SOMA (CadQuery agent harness),SOMA (CadQuery-Agent-Harness),ai-agent,no,format,DXF
+soma-cadquery-agent-harness,SOMA (CadQuery agent harness),SOMA (CadQuery-Agent-Harness),ai-agent,no,format,PDF
+spacetope,spacetope,spacetope,analysis,no,technology,Python
+spacetope,spacetope,spacetope,analysis,no,technology,TopologicPy
+ha-spatial,Spatial (ha-spatial),Spatial (ha-spatial),other,no,technology,Python
+springrep,springrep,springrep,kernel,no,technology,Rust
+springrep,springrep,springrep,kernel,no,technology,WASM
+springrep,springrep,springrep,kernel,no,format,STEP
+springrep,springrep,springrep,kernel,no,format,Mesh
+stepcad,StepCAD,StepCAD,converter,no,technology,Python
+stepcad,StepCAD,StepCAD,converter,no,technology,CadQuery
+stepcad,StepCAD,StepCAD,converter,no,format,STL
+stepcad,StepCAD,StepCAD,converter,no,format,OBJ
+stepcad,StepCAD,StepCAD,converter,no,format,PLY
+stepcad,StepCAD,StepCAD,converter,no,format,OFF
+stepcad,StepCAD,StepCAD,converter,no,format,glTF
+stepcad,StepCAD,StepCAD,converter,no,format,CadQuery-Python
+stepcad,StepCAD,StepCAD,converter,no,format,JSON
+tellus-fem,Tellus 2D / Tellus3D,Tellus 2D / Tellus3D,analysis,no,technology,Rust
+tellus-fem,Tellus 2D / Tellus3D,Tellus 2D / Tellus3D,analysis,no,technology,MCP
+tellus-fem,Tellus 2D / Tellus3D,Tellus 2D / Tellus3D,analysis,no,format,PDF
+tellus-fem,Tellus 2D / Tellus3D,Tellus 2D / Tellus3D,analysis,no,format,PNG
+text-to-cad,text-to-cad (earthtojake),text-to-cad (earthtojake),ai-agent,no,technology,Python
+text-to-cad,text-to-cad (earthtojake),text-to-cad (earthtojake),ai-agent,no,technology,build123d
+text-to-cad,text-to-cad (earthtojake),text-to-cad (earthtojake),ai-agent,no,technology,OCCT
+text-to-cad,text-to-cad (earthtojake),text-to-cad (earthtojake),ai-agent,no,format,STEP
+text-to-cad,text-to-cad (earthtojake),text-to-cad (earthtojake),ai-agent,no,format,STL
+text-to-cad,text-to-cad (earthtojake),text-to-cad (earthtojake),ai-agent,no,format,3MF
+text-to-cad,text-to-cad (earthtojake),text-to-cad (earthtojake),ai-agent,no,format,glTF
+text-to-cad,text-to-cad (earthtojake),text-to-cad (earthtojake),ai-agent,no,format,DXF
+text-to-cad,text-to-cad (earthtojake),text-to-cad (earthtojake),ai-agent,no,format,PDF
+text-to-cad,text-to-cad (earthtojake),text-to-cad (earthtojake),ai-agent,no,format,URDF
+text-to-cad,text-to-cad (earthtojake),text-to-cad (earthtojake),ai-agent,no,format,MJCF
+that-open-engine,That Open Engine (components/fragments/web-ifc),That Open Engine (components/fragments/web-ifc),data-engine,no,technology,TypeScript
+that-open-engine,That Open Engine (components/fragments/web-ifc),That Open Engine (components/fragments/web-ifc),data-engine,no,technology,C++
+that-open-engine,That Open Engine (components/fragments/web-ifc),That Open Engine (components/fragments/web-ifc),data-engine,no,technology,WASM
+that-open-engine,That Open Engine (components/fragments/web-ifc),That Open Engine (components/fragments/web-ifc),data-engine,no,technology,three.js
+that-open-engine,That Open Engine (components/fragments/web-ifc),That Open Engine (components/fragments/web-ifc),data-engine,no,vendor,That Open Company
+that-open-engine,That Open Engine (components/fragments/web-ifc),That Open Engine (components/fragments/web-ifc),data-engine,no,format,IFC
+that-open-engine,That Open Engine (components/fragments/web-ifc),That Open Engine (components/fragments/web-ifc),data-engine,no,format,Fragments
+that-open-platform,That Open Platform,That Open Platform,cde,no,technology,TypeScript
+that-open-platform,That Open Platform,That Open Platform,cde,no,technology,web-ifc
+that-open-platform,That Open Platform,That Open Platform,cde,no,technology,three.js
+that-open-platform,That Open Platform,That Open Platform,cde,no,technology,WebGPU
+that-open-platform,That Open Platform,That Open Platform,cde,no,vendor,That Open Company
+that-open-platform,That Open Platform,That Open Platform,cde,no,format,IFC
+that-open-platform,That Open Platform,That Open Platform,cde,no,format,Revit/RVT
+that-open-platform,That Open Platform,That Open Platform,cde,no,format,3DM
+that-open-revit-plugin,That Open Revit plugin,That Open Revit-Plugin,cde,no,vendor,That Open Company
+that-open-revit-plugin,That Open Revit plugin,That Open Revit-Plugin,cde,no,format,IFC
+that-open-revit-plugin,That Open Revit plugin,That Open Revit-Plugin,cde,no,format,Fragments
+that-open-revit-plugin,That Open Revit plugin,That Open Revit-Plugin,cde,no,format,3DM
+that-open-revit-plugin,That Open Revit plugin,That Open Revit-Plugin,cde,no,format,Revit/RVT
+topologicpy,TopologicPy,TopologicPy,analysis,no,technology,Python
+topologicpy,TopologicPy,TopologicPy,analysis,no,technology,OCCT
+topologicpy,TopologicPy,TopologicPy,analysis,no,format,IFC
+topologicpy,TopologicPy,TopologicPy,analysis,no,format,OBJ
+topologicpy,TopologicPy,TopologicPy,analysis,no,format,BREP
+topologicpy,TopologicPy,TopologicPy,analysis,no,format,JSON
+topologicpy,TopologicPy,TopologicPy,analysis,no,format,DXF
+topologicpy,TopologicPy,TopologicPy,analysis,no,format,CSV
+topologicpy,TopologicPy,TopologicPy,analysis,no,format,RDF
+topologicpy,TopologicPy,TopologicPy,analysis,no,format,glTF
+torchcad,TorchCAD,TorchCAD,kernel,no,technology,Python
+torchcad,TorchCAD,TorchCAD,kernel,no,format,STEP
+torchcad,TorchCAD,TorchCAD,kernel,no,format,IGES
+torchcad,TorchCAD,TorchCAD,kernel,no,format,BREP
+torchcad,TorchCAD,TorchCAD,kernel,no,format,STL
+torchcad,TorchCAD,TorchCAD,kernel,no,format,OBJ
+torchcad,TorchCAD,TorchCAD,kernel,no,format,PLY
+torchcad,TorchCAD,TorchCAD,kernel,no,format,glTF
+torchcad,TorchCAD,TorchCAD,kernel,no,format,3MF
+torchcad,TorchCAD,TorchCAD,kernel,no,format,OFF
+torchcad,TorchCAD,TorchCAD,kernel,no,format,DAE
+trimble-assist,Trimble Assist (+ Agent Studio),Trimble Assist (+ Agent Studio),ai-agent,no,vendor,Trimble
+tripo-ai,"Tripo AI (Tripo Studio, H models, Polipop)","Tripo AI (Tripo Studio, H-Modelle, Polipop)",ai-agent,no,technology,MCP
+tripo-ai,"Tripo AI (Tripo Studio, H models, Polipop)","Tripo AI (Tripo Studio, H-Modelle, Polipop)",ai-agent,no,format,text
+tripo-ai,"Tripo AI (Tripo Studio, H models, Polipop)","Tripo AI (Tripo Studio, H-Modelle, Polipop)",ai-agent,no,format,image
+tripo-ai,"Tripo AI (Tripo Studio, H models, Polipop)","Tripo AI (Tripo Studio, H-Modelle, Polipop)",ai-agent,no,format,FBX
+tripo-ai,"Tripo AI (Tripo Studio, H models, Polipop)","Tripo AI (Tripo Studio, H-Modelle, Polipop)",ai-agent,no,format,OBJ
+tripo-ai,"Tripo AI (Tripo Studio, H models, Polipop)","Tripo AI (Tripo Studio, H-Modelle, Polipop)",ai-agent,no,format,glTF
+tripo-ai,"Tripo AI (Tripo Studio, H models, Polipop)","Tripo AI (Tripo Studio, H-Modelle, Polipop)",ai-agent,no,format,USD
+tripo-ai,"Tripo AI (Tripo Studio, H models, Polipop)","Tripo AI (Tripo Studio, H-Modelle, Polipop)",ai-agent,no,format,STL
+tripo-ai,"Tripo AI (Tripo Studio, H models, Polipop)","Tripo AI (Tripo Studio, H-Modelle, Polipop)",ai-agent,no,format,3MF
+truck,Truck,Truck,kernel,no,technology,Rust
+truck,Truck,Truck,kernel,no,technology,WebGPU
+truck,Truck,Truck,kernel,no,technology,WASM
+truck,Truck,Truck,kernel,no,format,STEP
+truck,Truck,Truck,kernel,no,format,OBJ
+truck,Truck,Truck,kernel,no,format,STL
+vectorworks,Vectorworks 2027,Vectorworks 2027,bim-authoring,no,technology,C++
+vectorworks,Vectorworks 2027,Vectorworks 2027,bim-authoring,no,technology,Python
+vectorworks,Vectorworks 2027,Vectorworks 2027,bim-authoring,no,format,IFC
+vectorworks,Vectorworks 2027,Vectorworks 2027,bim-authoring,no,format,DWG
+vectorworks,Vectorworks 2027,Vectorworks 2027,bim-authoring,no,format,Revit/RVT
+vectorworks,Vectorworks 2027,Vectorworks 2027,bim-authoring,no,format,SKP
+vectorworks,Vectorworks 2027,Vectorworks 2027,bim-authoring,no,format,3DM
+vectorworks,Vectorworks 2027,Vectorworks 2027,bim-authoring,no,format,PDF
+xbim,xBIM Toolkit (Xbim.Essentials),xBIM Toolkit (Xbim.Essentials),data-engine,no,technology,C#/.NET
+xbim,xBIM Toolkit (Xbim.Essentials),xBIM Toolkit (Xbim.Essentials),data-engine,no,technology,OCCT
+xbim,xBIM Toolkit (Xbim.Essentials),xBIM Toolkit (Xbim.Essentials),data-engine,no,format,IFC
+zoo-design-studio,Zoo Design Studio / KCL,Zoo Design Studio / KCL,code-cad,no,technology,Rust
+zoo-design-studio,Zoo Design Studio / KCL,Zoo Design Studio / KCL,code-cad,no,technology,TypeScript
+zoo-design-studio,Zoo Design Studio / KCL,Zoo Design Studio / KCL,code-cad,no,technology,WASM
+zoo-design-studio,Zoo Design Studio / KCL,Zoo Design Studio / KCL,code-cad,no,format,STEP
+zoo-design-studio,Zoo Design Studio / KCL,Zoo Design Studio / KCL,code-cad,no,format,OBJ
+zoo-design-studio,Zoo Design Studio / KCL,Zoo Design Studio / KCL,code-cad,no,format,STL
+zoo-design-studio,Zoo Design Studio / KCL,Zoo Design Studio / KCL,code-cad,no,format,glTF
+zoo-design-studio,Zoo Design Studio / KCL,Zoo Design Studio / KCL,code-cad,no,format,FBX
+zoo-design-studio,Zoo Design Studio / KCL,Zoo Design Studio / KCL,code-cad,no,format,PLY

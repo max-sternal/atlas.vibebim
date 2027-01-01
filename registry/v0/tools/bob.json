@@ -1,0 +1,94 @@
+{
+ "id": "bob",
+ "aliases": [
+  "bob-bndrwe"
+ ],
+ "name": "Bob (bndrwe)",
+ "kind": "code-cad",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "repo": "https://github.com/bndrwe/bob"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2027-01-01"
+ },
+ "bench": null,
+ "summary": {
+  "en": "3D engine without a window for AI agents, in one file of about 1.3 MB. Models and renders with a script language based on Sculta Pipe and returns a short check report for every part.",
+  "de": "3D-Engine ohne Oberfläche für KI-Agenten, in einer Datei von rund 1,3 MB. Modelliert und rendert mit einer Skriptsprache auf Basis von Sculta Pipe und liefert zu jedem Bauteil einen kurzen Prüfbericht."
+ },
+ "licence": {
+  "en": "MIT",
+  "de": "MIT"
+ },
+ "open_source": true,
+ "vendor": null,
+ "price": {
+  "en": "free",
+  "de": "kostenlos"
+ },
+ "version": {
+  "en": "1.4",
+  "de": "1.4"
+ },
+ "version_date": "2026-12-29",
+ "platforms": [
+  "linux",
+  "windows",
+  "macos",
+  "cloud"
+ ],
+ "interfaces": [
+  "cli",
+  "script-api",
+  "mcp"
+ ],
+ "reads": [
+  "GLB",
+  "glTF",
+  "STL",
+  "OBJ",
+  "3MF",
+  "PLY",
+  "OFF"
+ ],
+ "writes": [
+  "GLB",
+  "STL",
+  "OBJ",
+  "3MF",
+  "STEP",
+  "USDZ",
+  "USDA",
+  "PLY",
+  "OFF",
+  "AMF",
+  "DAE",
+  "X3D",
+  "WRL",
+  "SVG",
+  "PNG",
+  "GIF",
+  "Y4M"
+ ],
+ "topics": [
+  "cad",
+  "ai",
+  "visualization"
+ ],
+ "agent": {
+  "level": "create",
+  "route": null,
+  "evidence": "declared",
+  "note": null
+ },
+ "mcp": [],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "id": "dreambim",
+ "aliases": [
+  "dream-bim-in-the-browser-ifc5-alpha-web-app"
+ ],
+ "name": "Dream BIM (DreamBIM)",
+ "kind": "bim-authoring",
+ "core": true,
+ "core_group": 4,
+ "links": {
+  "web": "https://dreambim.maudigitalconstructor.com/",
+  "repo": "https://github.com/MauryMoreno/DreamBIM"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2026-12-22"
+ },
+ "bench": null,
+ "summary": {
+  "en": "Open-source BIM desktop app for IFCx (IFC5 alpha) with a built-in AI assistant. Adds materials, costs and construction sequence as separate layers without changing the source model.",
+  "de": "Quelloffene BIM-Desktop-App für IFCx (IFC5 alpha) mit eingebautem KI-Assistenten. Ergänzt Materialien, Kosten und Bauablauf als eigene Layer, ohne das Ausgangsmodell zu ändern."
+ },
+ "licence": {
+  "en": "MIT",
+  "de": "MIT"
+ },
+ "open_source": true,
+ "vendor": "Mau Digital Constructor",
+ "price": {
+  "en": "free",
+  "de": "kostenlos"
+ },
+ "version": {
+  "en": "0.1.0",
+  "de": "0.1.0"
+ },
+ "version_date": null,
+ "platforms": [
+  "windows",
+  "browser"
+ ],
+ "interfaces": [
+  "gui",
+  "built-in-assistant"
+ ],
+ "reads": [
+  "IFCX",
+  "IFC2X3",
+  "IFC4",
+  "IFC4X3"
+ ],
+ "writes": [
+  "IFCX",
+  "CSV",
+  "XLSX"
+ ],
+ "topics": [
+  "bim",
+  "ai",
+  "construction-management",
+  "cost"
+ ],
+ "agent": {
+  "level": "none",
+  "route": null,
+  "evidence": null,
+  "note": {
+   "en": "Has a built-in assistant, but no access for an outside agent.",
+   "de": "Hat einen eingebauten Assistenten, aber keinen Zugang für einen fremden Agenten."
+  }
+ },
+ "mcp": [],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

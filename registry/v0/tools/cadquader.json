@@ -1,0 +1,66 @@
+{
+ "id": "cadquader",
+ "aliases": [],
+ "name": "CADQuader",
+ "kind": "converter",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://cadquader.com/"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2026-12-22"
+ },
+ "bench": null,
+ "summary": {
+  "en": "Beta tool by Pilgway (3DCoat) that converts CAD models (STEP, IGES) into quad meshes. It keeps sharp edges and places edge loops around round features; with a Blender bridge.",
+  "de": "Beta-Werkzeug von Pilgway (3DCoat), das CAD-Modelle (STEP, IGES) in Quad-Meshes umwandelt. Es erhält scharfe Kanten und setzt Edge-Loops um runde Features; mit Blender-Bridge."
+ },
+ "licence": {
+  "en": "proprietary",
+  "de": "proprietär"
+ },
+ "open_source": false,
+ "vendor": "Pilgway",
+ "price": {
+  "en": "30-day trial, then an unlimited learning mode; saving and export need a licence, no price published",
+  "de": "30 Tage Testphase, danach unbegrenzter Lernmodus; Speichern und Export nur mit Lizenz, kein Preis veröffentlicht"
+ },
+ "version": {
+  "en": "Beta 2026.19 (27 November 2026)",
+  "de": "Beta 2026.19 (27.11.2026)"
+ },
+ "version_date": null,
+ "platforms": [
+  "windows"
+ ],
+ "interfaces": [
+  "gui"
+ ],
+ "reads": [
+  "STEP",
+  "IGES",
+  "FBX"
+ ],
+ "writes": [
+  "OBJ",
+  ".quader"
+ ],
+ "topics": [
+  "cad"
+ ],
+ "agent": {
+  "level": "none",
+  "route": null,
+  "evidence": null,
+  "note": null
+ },
+ "mcp": [],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

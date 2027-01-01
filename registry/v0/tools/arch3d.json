@@ -1,0 +1,71 @@
+{
+ "id": "arch3d",
+ "aliases": [],
+ "name": "Arch3D",
+ "kind": "bim-authoring",
+ "core": true,
+ "core_group": 4,
+ "links": {
+  "web": "https://dsalesarchitect.github.io/arch3d/",
+  "repo": "https://github.com/dsalesarchitect/arch3d"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2026-12-27"
+ },
+ "bench": "https://bench.vibebim.org/#tool-arch3d",
+ "summary": {
+  "en": "BIM authoring tool with its own engine in Rust, IFC4 and a web preview. Active alpha, not ready for construction drawings (stated by the vendor).",
+  "de": "BIM-Autorenwerkzeug mit eigener Engine in Rust, IFC4 und Web-Vorschau. Aktive Alpha, noch nicht für Ausführungspläne geeignet (laut Anbieter)."
+ },
+ "licence": {
+  "en": "GPL-3.0-or-later with Commercial Plugin Exception; desktop installers are freeware",
+  "de": "GPL-3.0-or-later mit Commercial Plugin Exception; Desktop-Installer sind Freeware"
+ },
+ "open_source": true,
+ "vendor": null,
+ "price": {
+  "en": "free",
+  "de": "kostenlos"
+ },
+ "version": {
+  "en": "0.2.2",
+  "de": "0.2.2"
+ },
+ "version_date": "2026-12-24",
+ "platforms": [
+  "browser",
+  "windows",
+  "macos",
+  "linux"
+ ],
+ "interfaces": [
+  "gui"
+ ],
+ "reads": [
+  "IFC4",
+  "DWG",
+  "DXF",
+  "SKP"
+ ],
+ "writes": [
+  "IFC4",
+  "GLB"
+ ],
+ "topics": [
+  "bim"
+ ],
+ "agent": {
+  "level": "none",
+  "route": null,
+  "evidence": null,
+  "note": null
+ },
+ "mcp": [],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "id": "solidfunc",
+ "aliases": [],
+ "name": "solidfunc",
+ "kind": "code-cad",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://pypi.org/project/solidfunc/",
+  "repo": "https://github.com/DavidMStraub/solidfunc",
+  "docs": "https://github.com/DavidMStraub/solidfunc/blob/main/API.md"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2027-01-01"
+ },
+ "bench": null,
+ "summary": {
+  "en": "Typed, functional Python library for code CAD on the Rust kernel solidcore, with STEP export. The experimental backends springrep and OCCT allow a comparison of kernels.",
+  "de": "Typisierte, funktionale Python-Bibliothek für Code-CAD auf dem Rust-Kern solidcore, mit STEP-Export. Die experimentellen Backends springrep und OCCT erlauben einen Kernvergleich."
+ },
+ "licence": {
+  "en": "MIT",
+  "de": "MIT"
+ },
+ "open_source": true,
+ "vendor": null,
+ "price": {
+  "en": "free",
+  "de": "kostenlos"
+ },
+ "version": {
+  "en": "0.4.0",
+  "de": "0.4.0"
+ },
+ "version_date": "2026-12-29",
+ "platforms": [
+  "windows",
+  "macos",
+  "linux"
+ ],
+ "interfaces": [
+  "script-api"
+ ],
+ "reads": [],
+ "writes": [
+  "STEP"
+ ],
+ "topics": [
+  "cad",
+  "digital-twin"
+ ],
+ "agent": {
+  "level": "none",
+  "route": null,
+  "evidence": null,
+  "note": null
+ },
+ "mcp": [],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

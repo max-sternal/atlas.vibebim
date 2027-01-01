@@ -1,0 +1,84 @@
+{
+ "id": "physcad",
+ "aliases": [],
+ "name": "PhysCAD",
+ "kind": "cad",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://physcad.io",
+  "repo": "https://physcad.io",
+  "docs": "https://physcad.io/features/list"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2026-12-22"
+ },
+ "bench": null,
+ "summary": {
+  "en": "Native CAD and CAM program with sketches, drawings, gears, sheet metal and CAM for Tormach and Haas machines. Built-in MCP server.",
+  "de": "Natives CAD- und CAM-Programm mit Skizzen, Zeichnungen, Zahnrädern, Blech und CAM für Maschinen von Tormach und Haas. Eingebauter MCP-Server."
+ },
+ "licence": {
+  "en": "proprietary",
+  "de": "proprietär"
+ },
+ "open_source": false,
+ "vendor": "Physics Anonymous LLC",
+ "price": {
+  "en": "USD 49.99 once (12 months of updates, 3 computers)",
+  "de": "49,99 USD einmalig (12 Monate Updates, 3 Rechner)"
+ },
+ "version": {
+  "en": "0.9.43",
+  "de": "0.9.43"
+ },
+ "version_date": "2026-12-21",
+ "platforms": [
+  "windows",
+  "macos",
+  "linux"
+ ],
+ "interfaces": [
+  "gui",
+  "mcp",
+  "plugin-sdk"
+ ],
+ "reads": [
+  "STEP",
+  "SVG",
+  "DXF",
+  "DWG",
+  "F3D",
+  "F3Z"
+ ],
+ "writes": [
+  "STEP",
+  "STL",
+  "3MF",
+  "OBJ",
+  "DAE",
+  "FBX",
+  "GLB",
+  "DXF",
+  "SVG",
+  "PDF",
+  "G-Code"
+ ],
+ "topics": [
+  "cad"
+ ],
+ "agent": {
+  "level": "edit",
+  "route": null,
+  "evidence": "declared",
+  "note": null
+ },
+ "mcp": [],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

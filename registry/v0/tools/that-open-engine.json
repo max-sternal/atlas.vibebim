@@ -1,0 +1,68 @@
+{
+ "id": "that-open-engine",
+ "aliases": [
+  "that-open-engine-components-fragments-web-ifc"
+ ],
+ "name": "That Open Engine (components/fragments/web-ifc)",
+ "kind": "data-engine",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://thatopen.com",
+  "repo": "https://github.com/ThatOpen",
+  "docs": "https://docs.thatopen.com/"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2026-12-22"
+ },
+ "bench": null,
+ "summary": {
+  "en": "Open-source web stack for BIM: web-ifc (C++/WASM, reads and writes IFC), the Fragments format with geometry and edit API, Components (viewer, drawings, IDS, BCF) and UI.",
+  "de": "Open-Source-Web-Stack für BIM: web-ifc (C++/WASM, liest und schreibt IFC), das Format Fragments mit Geometrie- und Edit-API, Components (Viewer, Pläne, IDS, BCF) und UI."
+ },
+ "licence": {
+  "en": "MIT (components/fragments), MPL-2.0 (web-ifc)",
+  "de": "MIT (components/fragments), MPL-2.0 (web-ifc)"
+ },
+ "open_source": true,
+ "vendor": "That Open Company",
+ "price": {
+  "en": "free",
+  "de": "kostenlos"
+ },
+ "version": {
+  "en": "components 3.6.1 / components-front 3.6.2 / fragments 3.6.2 / web-ifc 0.0.81 / ui 3.4.36",
+  "de": "components 3.6.1 / components-front 3.6.2 / fragments 3.6.2 / web-ifc 0.0.81 / ui 3.4.36"
+ },
+ "version_date": "2026-12-08",
+ "platforms": [
+  "browser"
+ ],
+ "interfaces": [
+  "script-api"
+ ],
+ "reads": [
+  "IFC"
+ ],
+ "writes": [
+  "Fragments",
+  "IFC"
+ ],
+ "topics": [
+  "bim"
+ ],
+ "agent": {
+  "level": "none",
+  "route": null,
+  "evidence": null,
+  "note": null
+ },
+ "mcp": [],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

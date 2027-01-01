@@ -1,0 +1,67 @@
+{
+ "id": "cadam",
+ "aliases": [
+  "adam-cadam"
+ ],
+ "name": "Adam / CADAM",
+ "kind": "ai-agent",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://adam.new/copilot",
+  "repo": "https://github.com/Adam-CAD/CADAM"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2026-12-22"
+ },
+ "bench": null,
+ "summary": {
+  "en": "Open-source app that turns text or images into 3D models in the browser (OpenSCAD WASM). The company Adam also offers an AI CAD copilot (adam.new) for Onshape and others.",
+  "de": "Quelloffene App, die im Browser aus Text oder Bildern 3D-Modelle erzeugt (OpenSCAD-WASM). Die Firma Adam bietet außerdem einen KI-CAD-Copiloten (adam.new) für Onshape und andere."
+ },
+ "licence": {
+  "en": "GPL-3.0",
+  "de": "GPL-3.0"
+ },
+ "open_source": true,
+ "vendor": "Adam",
+ "price": {
+  "en": "free",
+  "de": "kostenlos"
+ },
+ "version": {
+  "en": "0.3.0",
+  "de": "0.3.0"
+ },
+ "version_date": "2026-06-17",
+ "platforms": [
+  "browser"
+ ],
+ "interfaces": [
+  "gui"
+ ],
+ "reads": [],
+ "writes": [
+  "STL",
+  "SCAD",
+  "DXF"
+ ],
+ "topics": [
+  "cad",
+  "ai"
+ ],
+ "agent": {
+  "level": "create",
+  "route": null,
+  "evidence": "declared",
+  "note": null
+ },
+ "mcp": [],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

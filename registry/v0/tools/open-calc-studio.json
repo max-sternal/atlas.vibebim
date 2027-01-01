@@ -1,0 +1,93 @@
+{
+ "id": "open-calc-studio",
+ "aliases": [],
+ "name": "Open Calc Studio",
+ "kind": "other",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://open-aec.com/open-calc-studio/",
+  "repo": "https://github.com/OpenAEC-Foundation/open-calc-studio"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2027-01-01"
+ },
+ "bench": null,
+ "summary": {
+  "en": "Cost estimation and budgets for construction projects.",
+  "de": "Kostenschätzung und Budgets für Bauprojekte."
+ },
+ "licence": {
+  "en": "LGPL-3.0-only",
+  "de": "LGPL-3.0-only"
+ },
+ "open_source": true,
+ "vendor": "OpenAEC Foundation",
+ "price": {
+  "en": "free",
+  "de": "kostenlos"
+ },
+ "version": {
+  "en": "2026.53.0",
+  "de": "2026.53.0"
+ },
+ "version_date": "2026-12-29",
+ "platforms": [
+  "windows",
+  "macos",
+  "linux",
+  "browser"
+ ],
+ "interfaces": [
+  "gui",
+  "mcp",
+  "rest",
+  "sdk"
+ ],
+ "reads": [
+  "IFC",
+  "XLSX",
+  "CSV",
+  "PDF"
+ ],
+ "writes": [
+  "IFC",
+  "BC3",
+  "ÖNORM A 2063",
+  "CUF/RSX",
+  "GAEB X84"
+ ],
+ "topics": [
+  "cost"
+ ],
+ "agent": {
+  "level": "edit",
+  "route": "vendor",
+  "evidence": "declared",
+  "note": null
+ },
+ "mcp": [
+  {
+   "name": "Open Calc Studio MCP",
+   "url": "https://github.com/OpenAEC-Foundation/open-calc-studio",
+   "by": "vendor",
+   "transport": [
+    "stdio",
+    "streamable-http"
+   ],
+   "registry_id": null,
+   "checked": true,
+   "note": {
+    "en": "Over stdio, or over HTTP for containers and the calculation service.",
+    "de": "Über stdio oder über HTTP für Container und Rechendienst."
+   }
+  }
+ ],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

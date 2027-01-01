@@ -1,0 +1,84 @@
+{
+ "id": "ingetrazo",
+ "aliases": [],
+ "name": "IngeTrazo",
+ "kind": "bim-authoring",
+ "core": true,
+ "core_group": 1,
+ "links": {
+  "web": "https://github.com/ingelibre/ingetrazo",
+  "repo": "https://github.com/ingelibre/ingetrazo"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2026-12-22"
+ },
+ "bench": null,
+ "summary": {
+  "en": "Free 3D modeller for architecture, structural engineering and 3D design on Linux, Windows and macOS; its own MCP server, also without a window.",
+  "de": "Freier 3D-Modellierer für Architektur, Ingenieurbau und 3D-Design unter Linux, Windows und macOS; eigener MCP-Server, auch ohne Fenster."
+ },
+ "licence": {
+  "en": "GPL-3.0-or-later",
+  "de": "GPL-3.0-or-later"
+ },
+ "open_source": true,
+ "vendor": null,
+ "price": {
+  "en": "free",
+  "de": "kostenlos"
+ },
+ "version": {
+  "en": "0.6.6",
+  "de": "0.6.6"
+ },
+ "version_date": "2026-12-18",
+ "platforms": [
+  "linux",
+  "windows",
+  "macos"
+ ],
+ "interfaces": [
+  "gui",
+  "plugin-sdk",
+  "cli",
+  "mcp"
+ ],
+ "reads": [],
+ "writes": [
+  "IFC4",
+  "IFC4X3"
+ ],
+ "topics": [
+  "bim",
+  "ai"
+ ],
+ "agent": {
+  "level": "create",
+  "route": "vendor",
+  "evidence": "declared",
+  "note": null
+ },
+ "mcp": [
+  {
+   "name": "IngeTrazo MCP",
+   "url": "https://github.com/ingelibre/ingetrazo",
+   "by": "vendor",
+   "transport": [
+    "stdio"
+   ],
+   "registry_id": null,
+   "checked": true,
+   "note": {
+    "en": "53 tools.",
+    "de": "53 Werkzeuge."
+   }
+  }
+ ],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "id": "nomic",
+ "aliases": [
+  "nomic-drafts-nomic-platform"
+ ],
+ "name": "Nomic Drafts (Nomic Platform)",
+ "kind": "ai-agent",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://www.nomic.ai/news/nomic-now-drafts",
+  "docs": "https://docs.nomic.ai/"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2026-12-22"
+ },
+ "bench": null,
+ "summary": {
+  "en": "AI agent that creates CAD drawings (DWG, DXF, DGN) to the office standard from a description, review letter, photos or scans. Add-ins for Revit and AutoCAD are being rolled out.",
+  "de": "KI-Agent, der CAD-Zeichnungen (DWG, DXF, DGN) im Büro-Standard aus Beschreibung, Prüfbrief, Fotos oder Scans erzeugt. Add-ins für Revit und AutoCAD werden ausgerollt."
+ },
+ "licence": {
+  "en": "proprietary",
+  "de": "proprietär"
+ },
+ "open_source": false,
+ "vendor": "Nomic",
+ "price": {
+  "en": "from 20 USD/month for individuals (stated by the vendor)",
+  "de": "ab 20 USD/Monat für Einzelpersonen (laut Anbieter)"
+ },
+ "version": null,
+ "version_date": "2026-11-18",
+ "platforms": [
+  "cloud",
+  "windows"
+ ],
+ "interfaces": [
+  "gui",
+  "plugin-sdk",
+  "mcp"
+ ],
+ "reads": [
+  "DWG",
+  "DXF",
+  "DGN",
+  "PDF",
+  "Scan"
+ ],
+ "writes": [
+  "DWG",
+  "DXF",
+  "DGN",
+  "PDF"
+ ],
+ "topics": [
+  "bim",
+  "cad",
+  "ai",
+  "scan"
+ ],
+ "agent": {
+  "level": "create",
+  "route": null,
+  "evidence": "declared",
+  "note": null
+ },
+ "mcp": [],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

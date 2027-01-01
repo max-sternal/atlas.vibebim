@@ -1,0 +1,91 @@
+{
+ "id": "solidcraft",
+ "aliases": [],
+ "name": "SolidCraft",
+ "kind": "cad",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://solidcraft.io",
+  "repo": "https://github.com/tangency-labs/solidcraft"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2027-01-01"
+ },
+ "bench": null,
+ "summary": {
+  "en": "Open-source parametric 3D CAD in pure Rust (desktop, browser, CLI without a window, MCP server) with a feature timeline similar to Fusion. The kernel solidcore is a Rust port of NVIDIA's SMLib with further developments.",
+  "de": "Parametrisches Open-Source-3D-CAD, vollständig in Rust (Desktop, Browser, CLI ohne Oberfläche, MCP-Server), mit einer Feature-Timeline ähnlich wie in Fusion. Der Kernel solidcore ist eine Rust-Portierung von NVIDIAs SMLib mit Weiterentwicklungen."
+ },
+ "licence": {
+  "en": "MIT OR Apache-2.0",
+  "de": "MIT OR Apache-2.0"
+ },
+ "open_source": true,
+ "vendor": "Tangency Labs",
+ "price": {
+  "en": "free",
+  "de": "kostenlos"
+ },
+ "version": {
+  "en": "0.79.0",
+  "de": "0.79.0"
+ },
+ "version_date": "2026-12-31",
+ "platforms": [
+  "windows",
+  "macos",
+  "linux",
+  "browser"
+ ],
+ "interfaces": [
+  "gui",
+  "cli",
+  "mcp",
+  "plugin-sdk"
+ ],
+ "reads": [
+  "STEP",
+  "IGES",
+  "3MF",
+  "STL",
+  "OBJ",
+  "glTF",
+  "OpenUSD",
+  "FCStd",
+  "3DM",
+  "SprutCAM OSD"
+ ],
+ "writes": [
+  "STEP",
+  "IGES",
+  "3MF",
+  "STL",
+  "OBJ",
+  "glTF",
+  "URDF",
+  "OpenUSD",
+  "DXF",
+  "PDF",
+  "SVG",
+  "SprutCAM OSD"
+ ],
+ "topics": [
+  "cad",
+  "ai"
+ ],
+ "agent": {
+  "level": "edit",
+  "route": null,
+  "evidence": "declared",
+  "note": null
+ },
+ "mcp": [],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

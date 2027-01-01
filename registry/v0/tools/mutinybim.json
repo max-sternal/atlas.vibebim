@@ -1,0 +1,89 @@
+{
+ "id": "mutinybim",
+ "aliases": [],
+ "name": "MutinyBIM",
+ "kind": "bim-authoring",
+ "core": true,
+ "core_group": 1,
+ "links": {
+  "web": "https://app.mutinybim.com",
+  "repo": "https://github.com/permitzip/mutinybim"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2027-01-01"
+ },
+ "bench": "https://bench.vibebim.org/#tool-mutinybim",
+ "summary": {
+  "en": "BIM engine in the browser for many people and AI agents at the same time; kernel with add-ons for building trades, a script kit and an MCP server.",
+  "de": "BIM-Engine im Browser für viele Menschen und KI-Agenten gleichzeitig; Kernel mit Erweiterungen für einzelne Gewerke, Skript-Kit und MCP-Server."
+ },
+ "licence": {
+  "en": "Apache-2.0",
+  "de": "Apache-2.0"
+ },
+ "open_source": true,
+ "vendor": "PermitZIP",
+ "price": {
+  "en": "free",
+  "de": "kostenlos"
+ },
+ "version": {
+  "en": "0.2.648",
+  "de": "0.2.648"
+ },
+ "version_date": "2026-12-30",
+ "platforms": [
+  "browser",
+  "cloud"
+ ],
+ "interfaces": [
+  "gui",
+  "script-api",
+  "cli",
+  "mcp"
+ ],
+ "reads": [
+  "IFC",
+  "DXF"
+ ],
+ "writes": [
+  "IFC4",
+  "IFC4X3",
+  "PDF"
+ ],
+ "topics": [
+  "bim",
+  "cad",
+  "ai"
+ ],
+ "agent": {
+  "level": "create",
+  "route": "vendor",
+  "evidence": "declared",
+  "note": null
+ },
+ "mcp": [
+  {
+   "name": "MutinyBIM MCP",
+   "url": "https://github.com/permitzip/mutinybim/tree/main/packages/bim-mcp",
+   "by": "vendor",
+   "transport": [
+    "stdio",
+    "streamable-http"
+   ],
+   "registry_id": null,
+   "checked": true,
+   "note": {
+    "en": "10 tools.",
+    "de": "10 Werkzeuge."
+   }
+  }
+ ],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

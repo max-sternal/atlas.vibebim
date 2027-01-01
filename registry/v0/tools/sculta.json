@@ -1,0 +1,110 @@
+{
+ "id": "sculta",
+ "aliases": [],
+ "name": "Sculta (formerly Forma)",
+ "name_de": "Sculta (früher Forma)",
+ "kind": "code-cad",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://www.npmjs.com/package/sculta-3d",
+  "repo": "https://github.com/wrong-nebula/sculta"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2027-01-01"
+ },
+ "bench": null,
+ "summary": {
+  "en": "3D modelling kernel without a window for AI agents, in Rust: a declarative script language with watertight mesh booleans, renderer and dimensioned SVG drawings. CLI, npm and an MCP server with 4 tools.",
+  "de": "3D-Modellierkern ohne Oberfläche für KI-Agenten, in Rust: eine deklarative Skriptsprache mit wasserdichten Mesh-Booleans, Renderer und bemaßten SVG-Zeichnungen. CLI, npm und MCP-Server mit 4 Werkzeugen."
+ },
+ "licence": {
+  "en": "GPL-3.0-or-later",
+  "de": "GPL-3.0-or-later"
+ },
+ "open_source": true,
+ "vendor": "wrong-nebula",
+ "price": {
+  "en": "free",
+  "de": "kostenlos"
+ },
+ "version": {
+  "en": "0.6.0",
+  "de": "0.6.0"
+ },
+ "version_date": "2026-12-29",
+ "platforms": [
+  "windows",
+  "macos",
+  "linux",
+  "browser",
+  "cloud"
+ ],
+ "interfaces": [
+  "cli",
+  "script-api",
+  "mcp"
+ ],
+ "reads": [
+  "GLB",
+  "glTF",
+  "OBJ",
+  "STL",
+  "3MF",
+  "PLY",
+  "OFF",
+  "USDA",
+  "USDZ",
+  "DAE",
+  "AMF",
+  "X3D",
+  "WRL",
+  "FBX",
+  "VOX",
+  "DXF",
+  "SVG",
+  "STEP (through sculta-cad)"
+ ],
+ "writes": [
+  "GLB",
+  "STEP AP214",
+  "3MF",
+  "STL",
+  "OBJ",
+  "SVG",
+  "PNG",
+  "glTF",
+  "PLY",
+  "OFF",
+  "USDA",
+  "USDZ",
+  "DAE",
+  "AMF",
+  "X3D",
+  "WRL",
+  "VOX",
+  "DXF",
+  "BLEND (through Blender)",
+  "FBX (through Blender)"
+ ],
+ "topics": [
+  "cad",
+  "ai",
+  "mep",
+  "visualization"
+ ],
+ "agent": {
+  "level": "create",
+  "route": null,
+  "evidence": "declared",
+  "note": null
+ },
+ "mcp": [],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

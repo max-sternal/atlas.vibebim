@@ -1,0 +1,87 @@
+{
+ "id": "partmode",
+ "aliases": [],
+ "name": "PartMode",
+ "kind": "cad",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://partmode.com/",
+  "repo": "https://github.com/BOMWiki/partmode"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2026-12-22"
+ },
+ "bench": null,
+ "summary": {
+  "en": "Open-source parametric CAD in the browser that works locally (OCCT as WASM, replicad, three.js), for people and for AI agents with set permissions; official hosted MCP server.",
+  "de": "Quelloffenes parametrisches CAD im Browser, das lokal arbeitet (OCCT als WASM, replicad, three.js), für Menschen und für KI-Agenten mit festgelegten Rechten; offizieller gehosteter MCP-Server."
+ },
+ "licence": {
+  "en": "AGPL-3.0-only",
+  "de": "AGPL-3.0-only"
+ },
+ "open_source": true,
+ "vendor": null,
+ "price": {
+  "en": "free",
+  "de": "kostenlos"
+ },
+ "version": {
+  "en": "8.0.0",
+  "de": "8.0.0"
+ },
+ "version_date": null,
+ "platforms": [
+  "browser"
+ ],
+ "interfaces": [
+  "gui",
+  "mcp"
+ ],
+ "reads": [
+  "STEP"
+ ],
+ "writes": [
+  "STEP",
+  "STL",
+  "AMF",
+  "3MF",
+  "SVG",
+  "PDF",
+  "DXF"
+ ],
+ "topics": [
+  "cad",
+  "ai"
+ ],
+ "agent": {
+  "level": "edit",
+  "route": "vendor",
+  "evidence": "declared",
+  "note": null
+ },
+ "mcp": [
+  {
+   "name": "PartMode MCP",
+   "url": "https://partmode.com/mcp",
+   "by": "vendor",
+   "transport": [
+    "streamable-http"
+   ],
+   "registry_id": null,
+   "checked": true,
+   "note": {
+    "en": "Needs an account and an agent key that can be revoked.",
+    "de": "Braucht ein Konto und einen widerrufbaren Agent-Schlüssel."
+   }
+  }
+ ],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "id": "parasolid",
+ "aliases": [],
+ "name": "Parasolid",
+ "kind": "kernel",
+ "core": false,
+ "core_group": null,
+ "links": {},
+ "check": {
+  "status": "checked",
+  "date": "2026-12-22"
+ },
+ "bench": null,
+ "summary": {
+  "en": "Commercial B-rep kernel from Siemens, used in NX, Solid Edge, SolidWorks, Onshape and Shapr3D. Convergent Modeling combines B-rep, mesh and implicit geometry.",
+  "de": "Kommerzieller B-Rep-Kernel von Siemens, genutzt in NX, Solid Edge, SolidWorks, Onshape und Shapr3D. Convergent Modeling verbindet B-Rep, Netze und implizite Geometrie."
+ },
+ "licence": {
+  "en": "proprietary",
+  "de": "proprietär"
+ },
+ "open_source": false,
+ "vendor": "Siemens Digital Industries Software",
+ "price": {
+  "en": "Licence (OEM)",
+  "de": "Lizenz (OEM)"
+ },
+ "version": {
+  "en": "V39.0",
+  "de": "V39.0"
+ },
+ "version_date": "2026-08-25",
+ "platforms": [
+  "windows",
+  "macos",
+  "linux"
+ ],
+ "interfaces": [
+  "plugin-sdk"
+ ],
+ "reads": [
+  "X_T",
+  "X_B"
+ ],
+ "writes": [
+  "X_T",
+  "X_B"
+ ],
+ "topics": [
+  "cad"
+ ],
+ "agent": {
+  "level": "none",
+  "route": null,
+  "evidence": null,
+  "note": null
+ },
+ "mcp": [],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

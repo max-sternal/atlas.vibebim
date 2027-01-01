@@ -1,0 +1,71 @@
+{
+ "id": "popkern",
+ "aliases": [],
+ "name": "popkern",
+ "kind": "kernel",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://popkern.dev",
+  "repo": "https://github.com/popkern-dev/popkern"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2026-12-22"
+ },
+ "bench": null,
+ "summary": {
+  "en": "Parametric B-rep kernel in Rust with Rhai scripts, a live editor in the browser, CLI and MCP server. Covers sketches, assemblies, simulation and generative design.",
+  "de": "Parametrischer B-Rep-Kern in Rust mit Rhai-Skripten, Live-Editor im Browser, CLI und MCP-Server. Deckt Skizzen, Baugruppen, Simulation und generatives Design ab."
+ },
+ "licence": {
+  "en": "AGPL-3.0-only (+ exception for scripts/generated geometry)",
+  "de": "AGPL-3.0-only (+ Ausnahme für Skripte/erzeugte Geometrie)"
+ },
+ "open_source": true,
+ "vendor": "popkern-dev",
+ "price": {
+  "en": "free",
+  "de": "kostenlos"
+ },
+ "version": null,
+ "version_date": null,
+ "platforms": [
+  "browser",
+  "linux",
+  "macos",
+  "windows"
+ ],
+ "interfaces": [
+  "script-api",
+  "cli",
+  "mcp",
+  "gui"
+ ],
+ "reads": [
+  "STEP",
+  "Rhai"
+ ],
+ "writes": [
+  "STEP",
+  "STL",
+  "PNG"
+ ],
+ "topics": [
+  "cad",
+  "ai"
+ ],
+ "agent": {
+  "level": "create",
+  "route": null,
+  "evidence": "declared",
+  "note": null
+ },
+ "mcp": [],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

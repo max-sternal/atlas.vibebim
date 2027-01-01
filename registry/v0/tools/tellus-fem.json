@@ -1,0 +1,76 @@
+{
+ "id": "tellus-fem",
+ "aliases": [],
+ "name": "Tellus 2D / Tellus3D",
+ "kind": "analysis",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://tellusfem.github.io/",
+  "repo": "https://github.com/Sompote/tellus2D",
+  "docs": "https://tellusfem.github.io/manual.html"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2026-12-22"
+ },
+ "bench": null,
+ "summary": {
+  "en": "Two FEM programs in Rust for geotechnical engineering, made for AI agents: Tellus 2D and Tellus3D. An agent creates soil layers, mesh and phases through MCP, calculates and reads results.",
+  "de": "Zwei FEM-Programme in Rust für die Geotechnik, für KI-Agenten gebaut: Tellus 2D und Tellus3D. Ein Agent legt über MCP Bodenschichten, Netz und Phasen an, rechnet und liest Ergebnisse."
+ },
+ "licence": {
+  "en": "proprietary (free academic edition, non-commercial)",
+  "de": "proprietär (kostenlose Academic-Edition, nicht kommerziell)"
+ },
+ "open_source": false,
+ "vendor": "Tellus",
+ "price": {
+  "en": "Academic edition free (limited model size), research keys free on request; full version by subscription, price not stated",
+  "de": "Academic-Edition kostenlos (begrenzte Modellgröße), Forschungsschlüssel kostenlos auf Anfrage; Vollversion im Abo, Preis nicht genannt"
+ },
+ "version": {
+  "en": "2D 0.1.4; 3D 0.2.2 (Academic 0.2.1a)",
+  "de": "2D 0.1.4; 3D 0.2.2 (Academic 0.2.1a)"
+ },
+ "version_date": "2026-12-21",
+ "platforms": [
+  "windows",
+  "macos",
+  "linux"
+ ],
+ "interfaces": [
+  "gui",
+  "cli",
+  "mcp",
+  "built-in-assistant"
+ ],
+ "reads": [
+  "Tellus project (JSON)",
+  "PEER AT2"
+ ],
+ "writes": [
+  "PDF",
+  "PNG",
+  "MP4",
+  "PLAXIS commands"
+ ],
+ "topics": [
+  "ai",
+  "structural",
+  "infrastructure"
+ ],
+ "agent": {
+  "level": "create",
+  "route": null,
+  "evidence": "declared",
+  "note": null
+ },
+ "mcp": [],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "id": "cadquery",
+ "aliases": [],
+ "name": "CadQuery",
+ "kind": "code-cad",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "repo": "https://github.com/CadQuery/cadquery",
+  "docs": "https://cadquery.readthedocs.io"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2026-12-22"
+ },
+ "bench": null,
+ "summary": {
+  "en": "Code CAD in Python on OCCT (via OCP). Common target language in text-to-CAD research.",
+  "de": "Code-CAD in Python auf OCCT (über OCP). Häufige Zielsprache in der Text-to-CAD-Forschung."
+ },
+ "licence": {
+  "en": "Apache-2.0",
+  "de": "Apache-2.0"
+ },
+ "open_source": true,
+ "vendor": null,
+ "price": {
+  "en": "free",
+  "de": "kostenlos"
+ },
+ "version": {
+  "en": "2.8.0",
+  "de": "2.8.0"
+ },
+ "version_date": "2026-06-21",
+ "platforms": [
+  "windows",
+  "macos",
+  "linux"
+ ],
+ "interfaces": [
+  "script-api",
+  "mcp"
+ ],
+ "reads": [
+  "STEP",
+  "DXF",
+  "STL"
+ ],
+ "writes": [
+  "STEP",
+  "STL",
+  "DXF",
+  "SVG",
+  "glTF",
+  "VRML",
+  "3MF"
+ ],
+ "topics": [
+  "cad",
+  "ai"
+ ],
+ "agent": {
+  "level": "create",
+  "route": null,
+  "evidence": "declared",
+  "note": null
+ },
+ "mcp": [],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

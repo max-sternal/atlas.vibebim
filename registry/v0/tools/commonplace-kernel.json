@@ -1,0 +1,82 @@
+{
+ "id": "commonplace-kernel",
+ "aliases": [],
+ "name": "Commonplace kernel",
+ "kind": "kernel",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://commonplace-technologies.github.io/kernel/",
+  "repo": "https://github.com/commonplace-technologies/kernel",
+  "docs": "https://commonplace-technologies.github.io/kernel/documents/How_the_kernel_works,_in_plain_language.html"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2027-01-01"
+ },
+ "bench": null,
+ "summary": {
+  "en": "Geometry kernel in TypeScript for architecture: flat, ruled and developable surfaces that can be cut from sheet material. Exports STEP, STL and cutting patterns; imports IFC; MCP server included.",
+  "de": "Geometriekern in TypeScript für Architektur: ebene, Regel- und abwickelbare Flächen, die sich aus Plattenmaterial schneiden lassen. Exportiert STEP, STL und Schnittmuster, importiert IFC; mit MCP-Server."
+ },
+ "licence": {
+  "en": "Apache-2.0",
+  "de": "Apache-2.0"
+ },
+ "open_source": true,
+ "vendor": "Commonplace Technologies",
+ "price": {
+  "en": "free",
+  "de": "kostenlos"
+ },
+ "version": {
+  "en": "0.2.0",
+  "de": "0.2.0"
+ },
+ "version_date": "2026-12-27",
+ "platforms": [
+  "browser",
+  "windows",
+  "macos",
+  "linux"
+ ],
+ "interfaces": [
+  "script-api",
+  "mcp"
+ ],
+ "reads": [
+  "STEP",
+  "IFC",
+  "STL",
+  "DXF",
+  "FOLD",
+  "JSON"
+ ],
+ "writes": [
+  "STEP",
+  "STL",
+  "OBJ",
+  "PDF",
+  "SVG",
+  "JSON",
+  "DXF",
+  "FOLD"
+ ],
+ "topics": [
+  "cad",
+  "ai"
+ ],
+ "agent": {
+  "level": "create",
+  "route": null,
+  "evidence": "declared",
+  "note": null
+ },
+ "mcp": [],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "id": "ha-spatial",
+ "aliases": [
+  "spatial-ha-spatial"
+ ],
+ "name": "Spatial (ha-spatial)",
+ "kind": "other",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://github.com/BIM-Tools/ha-spatial",
+  "repo": "https://github.com/BIM-Tools/ha-spatial"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2027-01-01"
+ },
+ "bench": null,
+ "summary": {
+  "en": "Extension for Home Assistant: room floor plans on the map, with areas and adjacencies; no walls and no 3D.",
+  "de": "Erweiterung für Home Assistant: Raumgrundrisse auf der Karte, mit Flächen und Nachbarschaften; keine Wände, kein 3D."
+ },
+ "licence": {
+  "en": "MIT",
+  "de": "MIT"
+ },
+ "open_source": true,
+ "vendor": "BIM-Tools",
+ "price": {
+  "en": "free",
+  "de": "kostenlos"
+ },
+ "version": {
+  "en": "0.2.0",
+  "de": "0.2.0"
+ },
+ "version_date": "2026-11-15",
+ "platforms": [
+  "linux"
+ ],
+ "interfaces": [
+  "gui"
+ ],
+ "reads": [],
+ "writes": [],
+ "topics": [
+  "gis"
+ ],
+ "agent": {
+  "level": "unknown",
+  "route": null,
+  "evidence": null,
+  "note": null
+ },
+ "mcp": [],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

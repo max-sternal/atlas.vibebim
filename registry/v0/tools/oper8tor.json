@@ -1,0 +1,22 @@
+{
+ "id": "oper8tor",
+ "aliases": [],
+ "name": "Oper8tor (AUTOM8LABS)",
+ "kind": "ai-agent",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://autom8labs.io/products/oper8tor/"
+ },
+ "check": {
+  "status": "unverified",
+  "date": "2026-12-22"
+ },
+ "bench": null,
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

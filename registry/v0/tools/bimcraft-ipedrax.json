@@ -1,0 +1,95 @@
+{
+ "id": "bimcraft-ipedrax",
+ "aliases": [],
+ "name": "BIMCraft (IPedrax)",
+ "kind": "bim-authoring",
+ "core": true,
+ "core_group": 1,
+ "links": {
+  "repo": "https://github.com/IPedrax/BIMCraft"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2027-01-01"
+ },
+ "bench": "https://bench.vibebim.org/#tool-bimcraft",
+ "summary": {
+  "en": "Rebuild of the Revit workflow in Rust: building elements with dependencies, plans, sections and sheets. Every action is a command; reads and writes IFC2X3, IFC4 and IFC4X3.",
+  "de": "Nachbau des Revit-Workflows in Rust: Bauteile mit Abhängigkeiten, Grundrisse, Schnitte und Sheets. Jede Aktion ist ein Befehl; liest und schreibt IFC2X3, IFC4 und IFC4X3."
+ },
+ "licence": {
+  "en": "MIT OR Apache-2.0",
+  "de": "MIT OR Apache-2.0"
+ },
+ "open_source": true,
+ "vendor": null,
+ "price": {
+  "en": "free",
+  "de": "kostenlos"
+ },
+ "version": {
+  "en": "1.0.0",
+  "de": "1.0.0"
+ },
+ "version_date": "2026-12-31",
+ "platforms": [
+  "windows",
+  "macos",
+  "linux"
+ ],
+ "interfaces": [
+  "gui",
+  "cli",
+  "mcp"
+ ],
+ "reads": [
+  "IFC2X3",
+  "IFC4",
+  "IFC4X3",
+  "RVT",
+  "DWG",
+  "DXF"
+ ],
+ "writes": [
+  "IFC2X3",
+  "IFC4",
+  "IFC4X3",
+  "DWG",
+  "DXF",
+  "PDF",
+  "OBJ",
+  "glTF"
+ ],
+ "topics": [
+  "bim",
+  "ai"
+ ],
+ "agent": {
+  "level": "create",
+  "route": "vendor",
+  "evidence": "declared",
+  "note": null
+ },
+ "mcp": [
+  {
+   "name": "BIMCraft MCP",
+   "url": "https://github.com/IPedrax/BIMCraft",
+   "by": "vendor",
+   "transport": [
+    "stdio"
+   ],
+   "registry_id": null,
+   "checked": true,
+   "note": {
+    "en": "27 tools.",
+    "de": "27 Werkzeuge."
+   }
+  }
+ ],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

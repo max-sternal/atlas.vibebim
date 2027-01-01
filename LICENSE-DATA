@@ -1,0 +1,11 @@
+The data and texts of the VibeBIMAtlas (registry/, data/, llms.txt and the texts of the
+pages) are licensed under the Creative Commons Attribution 4.0 International licence
+(CC BY 4.0).
+
+The entries of registry/v0/all-tools.json and data/all-tools.csv come from other public lists.
+Those lists and their licences are named in NOTICE.
+
+Summary: https://creativecommons.org/licenses/by/4.0/
+Legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Please credit "VibeBIMAtlas, https://atlas.vibebim.org/" and say if you changed something.

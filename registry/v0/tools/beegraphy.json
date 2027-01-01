@@ -1,0 +1,72 @@
+{
+ "id": "beegraphy",
+ "aliases": [],
+ "name": "BeeGraphy",
+ "kind": "cad",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://beegraphy.com/",
+  "docs": "https://beegraphy.com/guide/editor/ai-agent"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2026-12-22"
+ },
+ "bench": null,
+ "summary": {
+  "en": "Parametric node editor in the browser with real-time collaboration, script marketplace and 3D configurators for shops. An AI agent reads the graph and builds nodes.",
+  "de": "Parametrischer Knoten-Editor im Browser mit Zusammenarbeit in Echtzeit, Skript-Marktplatz und 3D-Konfiguratoren für Shops. Ein KI-Agent liest den Graphen und baut Knoten."
+ },
+ "licence": {
+  "en": "proprietary",
+  "de": "proprietär"
+ },
+ "open_source": false,
+ "vendor": "BeeGraphy",
+ "price": {
+  "en": "Editor free, charges only when value is created (stated by the vendor); course free for universities by agreement",
+  "de": "Editor kostenlos, Gebühren erst, wenn Werte entstehen (laut Anbieter); Kurs für Hochschulen kostenlos per Vereinbarung"
+ },
+ "version": null,
+ "version_date": "2026-11-12",
+ "platforms": [
+  "browser"
+ ],
+ "interfaces": [
+  "gui",
+  "built-in-assistant",
+  "plugin-sdk"
+ ],
+ "reads": [],
+ "writes": [
+  "DWG",
+  "DXF",
+  "STEP",
+  "IGES",
+  "OBJ",
+  "STL",
+  "G-Code",
+  "XLSX",
+  "PDF"
+ ],
+ "topics": [
+  "cad",
+  "ai",
+  "cost",
+  "collaboration"
+ ],
+ "agent": {
+  "level": "create",
+  "route": null,
+  "evidence": "declared",
+  "note": null
+ },
+ "mcp": [],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

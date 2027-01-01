@@ -1,0 +1,70 @@
+{
+ "id": "arris",
+ "aliases": [],
+ "name": "arris",
+ "kind": "kernel",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://pypi.org/project/arris/",
+  "repo": "https://github.com/arris-labs/arris"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2026-12-22"
+ },
+ "bench": null,
+ "summary": {
+  "en": "B-rep kernel in Rust for code CAD, AI agents and CAE. Boolean operations record which faces were generated, modified or deleted; reads and writes STEP, also runs as WASM and from Python.",
+  "de": "B-Rep-Kern in Rust für Code-CAD, KI-Agenten und CAE. Boolesche Operationen protokollieren, welche Flächen erzeugt, geändert oder gelöscht wurden; liest und schreibt STEP, läuft auch als WASM und in Python."
+ },
+ "licence": {
+  "en": "MIT OR Apache-2.0",
+  "de": "MIT OR Apache-2.0"
+ },
+ "open_source": true,
+ "vendor": "arris-labs",
+ "price": {
+  "en": "free",
+  "de": "kostenlos"
+ },
+ "version": {
+  "en": "0.15.0",
+  "de": "0.15.0"
+ },
+ "version_date": "2026-12-22",
+ "platforms": [
+  "linux",
+  "macos",
+  "windows",
+  "browser"
+ ],
+ "interfaces": [
+  "script-api"
+ ],
+ "reads": [
+  "STEP"
+ ],
+ "writes": [
+  "STEP",
+  "STL",
+  "OBJ"
+ ],
+ "topics": [
+  "cad",
+  "ai"
+ ],
+ "agent": {
+  "level": "none",
+  "route": null,
+  "evidence": null,
+  "note": null
+ },
+ "mcp": [],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

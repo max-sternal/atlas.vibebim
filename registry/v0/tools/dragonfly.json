@@ -1,0 +1,78 @@
+{
+ "id": "dragonfly",
+ "aliases": [
+  "dragonfly-ladybug-tools"
+ ],
+ "name": "Dragonfly / Ladybug Tools",
+ "kind": "bim-authoring",
+ "core": true,
+ "core_group": 5,
+ "links": {
+  "web": "https://www.ladybug.tools",
+  "repo": "https://github.com/ladybug-tools/dragonfly-core"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2027-01-01"
+ },
+ "bench": null,
+ "summary": {
+  "en": "Energy modelling for districts and cities (BEM) from the Ladybug Tools family.",
+  "de": "Energiemodellierung für Quartiere und Städte (BEM) aus der Ladybug-Tools-Familie."
+ },
+ "licence": {
+  "en": "AGPL-3.0 (dragonfly-core, ladybug)",
+  "de": "AGPL-3.0 (dragonfly-core, ladybug)"
+ },
+ "open_source": true,
+ "vendor": null,
+ "price": null,
+ "version": {
+  "en": "dragonfly-core 1.77.53",
+  "de": "dragonfly-core 1.77.53"
+ },
+ "version_date": "2026-12-30",
+ "platforms": [],
+ "interfaces": [
+  "script-api",
+  "cli",
+  "mcp"
+ ],
+ "reads": [],
+ "writes": [],
+ "topics": [
+  "bim",
+  "energy"
+ ],
+ "agent": {
+  "level": "create",
+  "route": "community",
+  "evidence": "declared",
+  "note": {
+   "en": "Creates energy models for districts, not BIM elements.",
+   "de": "Erzeugt Energiemodelle für Quartiere, keine BIM-Bauteile."
+  }
+ },
+ "mcp": [
+  {
+   "name": "Ladybug Tools MCP (LoftyTao)",
+   "url": "https://github.com/LoftyTao/ladybug-tools-mcp",
+   "by": "community",
+   "transport": [
+    "stdio"
+   ],
+   "registry_id": null,
+   "checked": true,
+   "note": {
+    "en": "112 tools.",
+    "de": "112 Werkzeuge."
+   }
+  }
+ ],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

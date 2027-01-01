@@ -1,0 +1,86 @@
+{
+ "id": "moddl",
+ "aliases": [],
+ "name": "moddl",
+ "kind": "bim-authoring",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://moddl.site/",
+  "docs": "https://moddl.site/setup/claude"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2026-12-27"
+ },
+ "bench": null,
+ "summary": {
+  "en": "Web service with an MCP server through which your own AI assistant analyses and changes IFC models. Every change becomes a new version of the model; beta since November 2026.",
+  "de": "Web-Dienst mit MCP-Server, über den der eigene KI-Assistent IFC-Modelle auswertet und ändert. Jede Änderung wird eine neue Version des Modells; Beta seit November 2026."
+ },
+ "licence": {
+  "en": "proprietary",
+  "de": "proprietär"
+ },
+ "open_source": false,
+ "vendor": "schema bau GbR, Stuttgart",
+ "price": {
+  "en": "free (beta, expected until 30 June 2027)",
+  "de": "kostenlos (Beta, voraussichtlich bis 30.06.2027)"
+ },
+ "version": {
+  "en": "Beta",
+  "de": "Beta"
+ },
+ "version_date": null,
+ "platforms": [
+  "browser"
+ ],
+ "interfaces": [
+  "gui",
+  "mcp"
+ ],
+ "reads": [
+  "IFC2X3",
+  "IFC4",
+  "IFC4X3",
+  "DWG"
+ ],
+ "writes": [
+  "IFC"
+ ],
+ "topics": [
+  "bim",
+  "ai",
+  "sustainability",
+  "cost"
+ ],
+ "agent": {
+  "level": "edit",
+  "route": "vendor",
+  "evidence": "declared",
+  "note": null
+ },
+ "mcp": [
+  {
+   "name": "moddl MCP",
+   "url": "https://moddl.site/mcp",
+   "by": "vendor",
+   "transport": [
+    "streamable-http"
+   ],
+   "registry_id": null,
+   "checked": true,
+   "note": {
+    "en": "19 tools over Streamable HTTP with OAuth. Creates walls and windows.",
+    "de": "19 Werkzeuge über Streamable HTTP mit OAuth. Erzeugt Wände und Fenster."
+   }
+  }
+ ],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

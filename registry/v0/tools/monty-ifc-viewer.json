@@ -1,0 +1,65 @@
+{
+ "id": "monty-ifc-viewer",
+ "aliases": [],
+ "name": "Monty IFC Viewer",
+ "kind": "viewer",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://open-aec.com/monty-ifc-viewer/",
+  "repo": "https://github.com/OpenAEC-Foundation/monty-ifc-viewer"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2026-12-27"
+ },
+ "bench": null,
+ "summary": {
+  "en": "IFC viewer that shows the construction sequence. Web version for tablets and smartphones based on the Speckle viewer, desktop app for Windows, macOS and Linux.",
+  "de": "IFC-Viewer, der den Bauablauf zeigt. Web-Version für Tablet und Smartphone auf Basis des Speckle-Viewers, Desktop-App für Windows, macOS und Linux."
+ },
+ "licence": {
+  "en": "LGPL-3.0 (licence file only in the release tags)",
+  "de": "LGPL-3.0 (Lizenzdatei nur in den Release-Tags)"
+ },
+ "open_source": true,
+ "vendor": "OpenAEC Foundation",
+ "price": {
+  "en": "free",
+  "de": "kostenlos"
+ },
+ "version": {
+  "en": "1.0.3",
+  "de": "1.0.3"
+ },
+ "version_date": "2026-12-26",
+ "platforms": [
+  "browser",
+  "ipad",
+  "windows",
+  "macos",
+  "linux"
+ ],
+ "interfaces": [],
+ "reads": [
+  "IFC"
+ ],
+ "writes": [],
+ "topics": [
+  "bim",
+  "visualization"
+ ],
+ "agent": {
+  "level": "unknown",
+  "route": null,
+  "evidence": null,
+  "note": null
+ },
+ "mcp": [],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

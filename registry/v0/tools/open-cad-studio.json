@@ -1,0 +1,96 @@
+{
+ "id": "open-cad-studio",
+ "aliases": [],
+ "name": "Open CAD Studio",
+ "kind": "cad",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://open-aec.com/open-cad-studio/",
+  "repo": "https://github.com/HakanSeven12/OpenCADStudio"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2027-01-01"
+ },
+ "bench": null,
+ "summary": {
+  "en": "2D drafting and 3D solid modelling in Rust for desktop and web. Reads and writes DWG, DXF and STEP; shows IFC as floor plan or external reference.",
+  "de": "2D-Zeichnen und 3D-Volumenmodellierung in Rust für Desktop und Web. Liest und schreibt DWG, DXF und STEP; zeigt IFC als Grundriss oder externe Referenz."
+ },
+ "licence": {
+  "en": "GPL-3.0-or-later",
+  "de": "GPL-3.0-or-later"
+ },
+ "open_source": true,
+ "vendor": null,
+ "price": {
+  "en": "free",
+  "de": "kostenlos"
+ },
+ "version": {
+  "en": "2026.53",
+  "de": "2026.53"
+ },
+ "version_date": "2026-12-28",
+ "platforms": [
+  "browser",
+  "windows",
+  "linux",
+  "macos",
+  "android"
+ ],
+ "interfaces": [
+  "gui",
+  "cli",
+  "mcp",
+  "rest"
+ ],
+ "reads": [
+  "DWG",
+  "DXF",
+  "STEP",
+  "IFC",
+  "OBJ",
+  "SVG"
+ ],
+ "writes": [
+  "DWG",
+  "DXF",
+  "STEP",
+  "STL"
+ ],
+ "topics": [
+  "cad",
+  "visualization"
+ ],
+ "agent": {
+  "level": "edit",
+  "route": "vendor",
+  "evidence": "declared",
+  "note": null
+ },
+ "mcp": [
+  {
+   "name": "Open CAD Studio MCP",
+   "url": "https://github.com/HakanSeven12/OpenCADStudio/blob/main/docs/automation/README.md",
+   "by": "vendor",
+   "transport": [
+    "stdio",
+    "streamable-http"
+   ],
+   "registry_id": null,
+   "checked": true,
+   "note": {
+    "en": "Included in the desktop app (OpenCADStudio --mcp); works on the open drawing.",
+    "de": "In der Desktop-App enthalten (OpenCADStudio --mcp); arbeitet an der offenen Zeichnung."
+   }
+  }
+ ],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

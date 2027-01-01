@@ -1,0 +1,75 @@
+{
+ "id": "soma-cadquery-agent-harness",
+ "aliases": [],
+ "name": "SOMA (CadQuery agent harness)",
+ "name_de": "SOMA (CadQuery-Agent-Harness)",
+ "kind": "ai-agent",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://github.com/Kai-Jungsthoefel/SOMA"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2026-12-22"
+ },
+ "bench": null,
+ "summary": {
+  "en": "Desktop app for designing parametric CadQuery models with its own agent (SOMA AI, with your own subscription or API key) or a coding agent of your choice.",
+  "de": "Desktop-App zum Entwerfen parametrischer CadQuery-Modelle mit eigenem Agenten (SOMA AI, mit eigenem Abo oder API-Schlüssel) oder einem Coding-Agent nach Wahl."
+ },
+ "licence": {
+  "en": "GPL-3.0-or-later with the SOMA Model Exception",
+  "de": "GPL-3.0-or-later mit SOMA Model Exception"
+ },
+ "open_source": true,
+ "vendor": null,
+ "price": {
+  "en": "free",
+  "de": "kostenlos"
+ },
+ "version": {
+  "en": "1.1.0",
+  "de": "1.1.0"
+ },
+ "version_date": "2026-11-29",
+ "platforms": [
+  "windows",
+  "linux",
+  "macos"
+ ],
+ "interfaces": [
+  "gui",
+  "mcp",
+  "cli",
+  "script-api"
+ ],
+ "reads": [
+  "STEP",
+  "FCStd"
+ ],
+ "writes": [
+  "STEP",
+  "STL",
+  "3MF",
+  "DXF",
+  "PDF"
+ ],
+ "topics": [
+  "cad",
+  "ai"
+ ],
+ "agent": {
+  "level": "create",
+  "route": null,
+  "evidence": "declared",
+  "note": null
+ },
+ "mcp": [],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

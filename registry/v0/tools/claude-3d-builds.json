@@ -1,0 +1,81 @@
+{
+ "id": "claude-3d-builds",
+ "aliases": [],
+ "name": "Claude 3D Builds",
+ "kind": "cad",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://claude.com/resources/articles/claude-3d-builds",
+  "docs": "https://support.claude.com/en/articles/19151300-get-started-with-claude-3d-builds"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2026-12-22"
+ },
+ "bench": null,
+ "summary": {
+  "en": "CAD workspace inside Claude: builds 3D models of parts and devices from text, photos, sketches or CAD files, with physics simulation, stress test and print files. No BIM.",
+  "de": "CAD-Arbeitsbereich in Claude: baut aus Text, Fotos, Skizzen oder CAD-Dateien 3D-Modelle von Teilen und Geräten, mit Physik-Simulation, Belastungstest und Druckdateien. Kein BIM."
+ },
+ "licence": {
+  "en": "proprietary",
+  "de": "proprietär"
+ },
+ "open_source": false,
+ "vendor": "Anthropic",
+ "price": {
+  "en": "Included in the Pro, Max and Ultra plans, counts toward their usage limits",
+  "de": "In den Abos Pro, Max und Ultra enthalten, wird auf deren Nutzungslimit angerechnet"
+ },
+ "version": {
+  "en": "Beta",
+  "de": "Beta"
+ },
+ "version_date": "2026-12-21",
+ "platforms": [
+  "browser",
+  "windows",
+  "macos",
+  "ipad",
+  "iphone",
+  "android"
+ ],
+ "interfaces": [
+  "gui",
+  "built-in-assistant"
+ ],
+ "reads": [
+  "STEP",
+  "STL",
+  "3MF",
+  "OBJ",
+  "DXF",
+  "SVG"
+ ],
+ "writes": [
+  "STEP",
+  "STL",
+  "3MF"
+ ],
+ "topics": [
+  "cad",
+  "ai"
+ ],
+ "agent": {
+  "level": "none",
+  "route": null,
+  "evidence": null,
+  "note": {
+   "en": "Claude builds the model in the chat; no API or MCP access is documented.",
+   "de": "Claude baut das Modell im Chat; ein Zugang über API oder MCP ist nicht dokumentiert."
+  }
+ },
+ "mcp": [],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

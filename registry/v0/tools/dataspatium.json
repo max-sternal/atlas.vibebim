@@ -1,0 +1,56 @@
+{
+ "id": "dataspatium",
+ "aliases": [],
+ "name": "Dataspatium",
+ "kind": "other",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://marwiss.github.io/Dataspatium/",
+  "repo": "https://github.com/marwiss/Dataspatium"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2026-12-26"
+ },
+ "bench": null,
+ "summary": {
+  "en": "Browser app by the author of Dataregium. Its licence does not allow analysis with AI without written consent.",
+  "de": "Browser-App vom Autor von Dataregium. Die Lizenz erlaubt eine Auswertung mit KI nur mit schriftlicher Zustimmung."
+ },
+ "licence": {
+  "en": "PolyForm Strict 1.0.0 with the author's AI supplement (not open source)",
+  "de": "PolyForm Strict 1.0.0 mit KI-Zusatz des Autors (nicht Open Source)"
+ },
+ "open_source": false,
+ "vendor": "marwiss",
+ "price": {
+  "en": "free for non-commercial use and public authorities",
+  "de": "kostenlos für nicht-kommerzielle Nutzung und Behörden"
+ },
+ "version": null,
+ "version_date": null,
+ "platforms": [
+  "browser"
+ ],
+ "interfaces": [],
+ "reads": [],
+ "writes": [],
+ "topics": [
+  "bim",
+  "collaboration"
+ ],
+ "agent": {
+  "level": "unknown",
+  "route": null,
+  "evidence": null,
+  "note": null
+ },
+ "mcp": [],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

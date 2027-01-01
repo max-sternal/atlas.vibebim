@@ -1,0 +1,57 @@
+{
+ "id": "sketchup-extension-warehouse",
+ "aliases": [],
+ "name": "SketchUp Extension Warehouse",
+ "kind": "marketplace",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://extensions.sketchup.com/"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2026-12-22"
+ },
+ "bench": null,
+ "summary": {
+  "en": "Official library by Trimble for SketchUp extensions: over 600, each with a code review (stated by the vendor).",
+  "de": "Offizielle Bibliothek von Trimble für SketchUp-Erweiterungen: über 600, jede mit Code-Prüfung (laut Anbieter)."
+ },
+ "licence": {
+  "en": "proprietary (service)",
+  "de": "proprietär (Dienst)"
+ },
+ "open_source": false,
+ "vendor": "Trimble",
+ "price": {
+  "en": "Listing free; Trimble only takes a commission on sales",
+  "de": "Listing kostenlos; Trimble erhält nur bei Verkäufen eine Provision"
+ },
+ "version": null,
+ "version_date": null,
+ "platforms": [
+  "browser"
+ ],
+ "interfaces": [
+  "gui"
+ ],
+ "reads": [],
+ "writes": [],
+ "topics": [
+  "cad",
+  "digital-twin"
+ ],
+ "agent": {
+  "level": "unknown",
+  "route": null,
+  "evidence": null,
+  "note": null
+ },
+ "mcp": [],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

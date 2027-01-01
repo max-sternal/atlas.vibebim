@@ -1,0 +1,81 @@
+{
+ "id": "open-pdf-studio",
+ "aliases": [],
+ "name": "Open PDF Studio",
+ "kind": "viewer",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://open-aec.com/open-pdf-studio/",
+  "repo": "https://github.com/OpenAEC-Foundation/open-pdf-studio",
+  "docs": "https://open-aec.com/open-pdf-studio/handleiding/"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2027-01-01"
+ },
+ "bench": null,
+ "summary": {
+  "en": "Free PDF editor for construction drawings: mark up, measure to scale, compare revisions, export to DXF and IFC. The desktop app has an MCP server with 96 tools (stated by the vendor).",
+  "de": "Freier PDF-Editor für Bauzeichnungen: markieren, maßstäblich messen, Revisionen vergleichen, nach DXF und IFC exportieren. Die Desktop-App hat einen MCP-Server mit 96 Werkzeugen (laut Anbieter)."
+ },
+ "licence": {
+  "en": "LGPL-3.0",
+  "de": "LGPL-3.0"
+ },
+ "open_source": true,
+ "vendor": "OpenAEC Foundation",
+ "price": {
+  "en": "free",
+  "de": "kostenlos"
+ },
+ "version": {
+  "en": "v2026.52.8",
+  "de": "v2026.52.8"
+ },
+ "version_date": "2026-12-28",
+ "platforms": [
+  "windows",
+  "macos",
+  "linux",
+  "browser",
+  "android"
+ ],
+ "interfaces": [
+  "gui",
+  "mcp"
+ ],
+ "reads": [
+  "PDF",
+  "DWG",
+  "DXF",
+  "CSV"
+ ],
+ "writes": [
+  "PDF",
+  "DWG",
+  "DXF",
+  "IFC",
+  "IFCX",
+  "CSV",
+  "XLSX"
+ ],
+ "topics": [
+  "bim",
+  "ai",
+  "visualization"
+ ],
+ "agent": {
+  "level": "edit",
+  "route": null,
+  "evidence": "declared",
+  "note": null
+ },
+ "mcp": [],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

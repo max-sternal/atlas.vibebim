@@ -1,0 +1,76 @@
+{
+ "id": "build123d",
+ "aliases": [],
+ "name": "build123d",
+ "kind": "code-cad",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "repo": "https://github.com/build123d/build123d",
+  "docs": "https://build123d.readthedocs.io"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2026-12-22"
+ },
+ "bench": null,
+ "summary": {
+  "en": "Code CAD in Python (builder and algebra mode) on OCCT; basis of text-to-cad and build123d-mcp.",
+  "de": "Code-CAD in Python (Builder- und Algebra-Modus) auf OCCT; Grundlage von text-to-cad und build123d-mcp."
+ },
+ "licence": {
+  "en": "Apache-2.0",
+  "de": "Apache-2.0"
+ },
+ "open_source": true,
+ "vendor": null,
+ "price": {
+  "en": "free",
+  "de": "kostenlos"
+ },
+ "version": {
+  "en": "0.15.0",
+  "de": "0.15.0"
+ },
+ "version_date": "2026-12-18",
+ "platforms": [
+  "windows",
+  "macos",
+  "linux"
+ ],
+ "interfaces": [
+  "script-api",
+  "mcp"
+ ],
+ "reads": [
+  "STEP",
+  "STL",
+  "DXF",
+  "SVG"
+ ],
+ "writes": [
+  "STEP",
+  "STL",
+  "3MF",
+  "glTF",
+  "DXF",
+  "SVG"
+ ],
+ "topics": [
+  "cad",
+  "ai"
+ ],
+ "agent": {
+  "level": "create",
+  "route": null,
+  "evidence": "declared",
+  "note": null
+ },
+ "mcp": [],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "id": "tripo-ai",
+ "aliases": [],
+ "name": "Tripo AI (Tripo Studio, H models, Polipop)",
+ "name_de": "Tripo AI (Tripo Studio, H-Modelle, Polipop)",
+ "kind": "ai-agent",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://www.tripo3d.ai/",
+  "repo": "https://github.com/VAST-AI-Research/tripo-mcp"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2026-12-22"
+ },
+ "bench": null,
+ "summary": {
+  "en": "AI platform that generates 3D meshes from text or images, with the web app Tripo Studio, an API and its own models. The agent Polipop takes an idea to the 3D print job.",
+  "de": "KI-Plattform, die aus Text oder Bildern 3D-Meshes erzeugt, mit der Web-App Tripo Studio, einer API und eigenen Modellen. Der Agent Polipop bringt eine Idee bis zum 3D-Druckauftrag."
+ },
+ "licence": {
+  "en": "proprietary (service); open models TripoSR and TripoSG under MIT",
+  "de": "proprietär (Dienst); offene Modelle TripoSR und TripoSG unter MIT"
+ },
+ "open_source": null,
+ "vendor": "Tripo AI",
+ "price": {
+  "en": "Studio: Free 0 USD (200 credits/month), Pro 20 USD, Max 90 USD/month; API 0.01 USD per credit (according to a review, November 2026)",
+  "de": "Studio: Free 0 USD (200 Credits/Monat), Pro 20 USD, Max 90 USD/Monat; API 0,01 USD je Credit (laut Testbericht, November 2026)"
+ },
+ "version": {
+  "en": "H3.5",
+  "de": "H3.5"
+ },
+ "version_date": "2026-12-08",
+ "platforms": [
+  "browser"
+ ],
+ "interfaces": [
+  "gui",
+  "rest",
+  "mcp",
+  "built-in-assistant"
+ ],
+ "reads": [
+  "text",
+  "image"
+ ],
+ "writes": [
+  "FBX",
+  "OBJ",
+  "GLB",
+  "USDZ",
+  "STL",
+  "3MF"
+ ],
+ "topics": [
+  "cad",
+  "ai"
+ ],
+ "agent": {
+  "level": "create",
+  "route": null,
+  "evidence": "declared",
+  "note": null
+ },
+ "mcp": [],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

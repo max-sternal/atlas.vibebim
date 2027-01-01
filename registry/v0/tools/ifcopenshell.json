@@ -1,0 +1,99 @@
+{
+ "id": "ifcopenshell",
+ "aliases": [],
+ "name": "IfcOpenShell",
+ "kind": "data-engine",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://ifcopenshell.org",
+  "repo": "https://github.com/IfcOpenShell/IfcOpenShell",
+  "docs": "https://docs.ifcopenshell.org"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2026-12-22"
+ },
+ "bench": "https://bench.vibebim.org/#tool-ifcopenshell",
+ "summary": {
+  "en": "Open-source IFC toolkit (C++/Python) with a geometry engine and an API that writes BIM data. Basis of Bonsai and FreeCAD NativeIFC.",
+  "de": "Open-Source-Toolkit für IFC (C++/Python) mit Geometrie-Engine und einer API, die BIM-Daten schreibt. Grundlage von Bonsai und NativeIFC in FreeCAD."
+ },
+ "licence": {
+  "en": "LGPL-3.0-or-later; Bonsai in the same repo GPL-3.0-or-later",
+  "de": "LGPL-3.0-or-later; Bonsai im selben Repo GPL-3.0-or-later"
+ },
+ "open_source": true,
+ "vendor": "IfcOpenShell community",
+ "price": {
+  "en": "free",
+  "de": "kostenlos"
+ },
+ "version": {
+  "en": "0.9.0.post1",
+  "de": "0.9.0.post1"
+ },
+ "version_date": "2026-10-15",
+ "platforms": [
+  "windows",
+  "macos",
+  "linux",
+  "browser"
+ ],
+ "interfaces": [
+  "script-api",
+  "cli",
+  "mcp"
+ ],
+ "reads": [
+  "IFC2X3",
+  "IFC4",
+  "IFC4X3",
+  "IFC-SPF"
+ ],
+ "writes": [
+  "IFC2X3",
+  "IFC4",
+  "IFC4X3",
+  "glTF",
+  "OBJ",
+  "SVG",
+  "STEP",
+  "DAE"
+ ],
+ "topics": [
+  "bim",
+  "cad",
+  "infrastructure"
+ ],
+ "agent": {
+  "level": "create",
+  "route": "vendor",
+  "evidence": "declared",
+  "note": null
+ },
+ "mcp": [
+  {
+   "name": "ifcmcp (ifcopenshell-mcp)",
+   "url": "https://github.com/IfcOpenShell/IfcOpenShell/tree/HEAD/src/ifcmcp",
+   "by": "vendor",
+   "transport": [
+    "stdio",
+    "sse",
+    "streamable-http"
+   ],
+   "registry_id": null,
+   "checked": true,
+   "note": {
+    "en": "PyPI package 0.9.0. Can run arbitrary Python (ifc_execute), over stdio only.",
+    "de": "PyPI-Paket 0.9.0. Kann beliebiges Python ausführen (ifc_execute), nur über stdio."
+   }
+  }
+ ],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

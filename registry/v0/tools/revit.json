@@ -1,0 +1,188 @@
+{
+ "id": "revit",
+ "aliases": [
+  "autodesk-revit-2027"
+ ],
+ "name": "Autodesk Revit 2027",
+ "kind": "bim-authoring",
+ "core": true,
+ "core_group": 1,
+ "links": {
+  "web": "https://www.autodesk.com/products/revit",
+  "docs": "https://www.autodesk.com/blogs/aec/2026/06/17/revit-public-mcp-server/"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2026-12-22"
+ },
+ "bench": null,
+ "summary": {
+  "en": "BIM authoring tool. Version 2027 includes Autodesk Assistant and an official MCP server that reads and changes models; both are a technical preview.",
+  "de": "BIM-Autorenwerkzeug. Version 2027 enthält Autodesk Assistant und einen offiziellen MCP-Server, der Modelle liest und ändert; beide sind Technical Preview."
+ },
+ "licence": {
+  "en": "proprietary",
+  "de": "proprietär"
+ },
+ "open_source": false,
+ "vendor": "Autodesk",
+ "price": {
+  "en": "Subscription (Autodesk)",
+  "de": "Abo (Autodesk Subscription)"
+ },
+ "version": {
+  "en": "2027.4",
+  "de": "2027.4"
+ },
+ "version_date": null,
+ "platforms": [
+  "windows"
+ ],
+ "interfaces": [
+  "gui",
+  "plugin-sdk",
+  "script-api",
+  "mcp"
+ ],
+ "reads": [
+  "RVT",
+  "IFC2X3",
+  "IFC4",
+  "DWG",
+  "DGN",
+  "SKP",
+  "3DM",
+  "PDF"
+ ],
+ "writes": [
+  "IFC2X3",
+  "IFC4",
+  "IFC4X3",
+  "RVT",
+  "DWG",
+  "PDF",
+  "NWC",
+  "CSV"
+ ],
+ "topics": [
+  "bim",
+  "cad",
+  "ai"
+ ],
+ "agent": {
+  "level": "create",
+  "route": "community",
+  "evidence": "declared",
+  "note": {
+   "en": "Community servers also create elements.",
+   "de": "Server aus der Community erzeugen auch Bauteile."
+  }
+ },
+ "mcp": [
+  {
+   "name": "Revit Public MCP Server",
+   "url": "https://blog.autodesk.io/revit-mcp-server-update/",
+   "by": "vendor",
+   "transport": [
+    "stdio"
+   ],
+   "registry_id": null,
+   "checked": true,
+   "note": {
+    "en": "Three installers: Read, Write and Experimental; from Revit 2027.2.",
+    "de": "Drei Installer: Read, Write und Experimental; ab Revit 2027.2."
+   }
+  },
+  {
+   "name": "Revit MCP (AECO MCPs)",
+   "url": "https://aecomcps.com/revit",
+   "by": "community",
+   "transport": [],
+   "registry_id": "com.aecomcps/revit-mcp",
+   "checked": true,
+   "note": null
+  },
+  {
+   "name": "Horizun Revit MCP",
+   "url": "https://github.com/HorizunGroup/horizun-revit-mcp",
+   "by": "community",
+   "transport": [],
+   "registry_id": "io.github.HorizunGroup/horizun-revit-mcp",
+   "checked": true,
+   "note": {
+    "en": "Licence: Apache-2.0.",
+    "de": "Lizenz: Apache-2.0."
+   }
+  },
+  {
+   "name": "VN Revit MCP",
+   "url": "https://github.com/Innoprovn/vn-revit-mcp",
+   "by": "community",
+   "transport": [],
+   "registry_id": "io.github.Innoprovn/vn-revit-mcp",
+   "checked": true,
+   "note": {
+    "en": "Licence: GPL-3.0 with plugin exception.",
+    "de": "Lizenz: GPL-3.0 mit Plugin-Ausnahme."
+   }
+  },
+  {
+   "name": "AI Connector for Revit (Nonica)",
+   "url": "https://github.com/NonicaTeam/AI-Connector-for-Revit",
+   "by": "community",
+   "transport": [],
+   "registry_id": "io.github.NonicaTeam/ai-connector-for-revit",
+   "checked": true,
+   "note": {
+    "en": "Licence: proprietary.",
+    "de": "Lizenz: proprietär."
+   }
+  },
+  {
+   "name": "Revit MCP (Sam-AEC, Community)",
+   "url": "https://github.com/Sam-AEC/Autodesk-Revit-MCP-Server",
+   "by": "community",
+   "transport": [
+    "stdio"
+   ],
+   "registry_id": "io.github.Sam-AEC/autodesk-revit-mcp-server",
+   "checked": true,
+   "note": {
+    "en": "Licence: GPL-3.0-or-later with Revit exception, or commercial.",
+    "de": "Lizenz: GPL-3.0-or-later mit Revit-Ausnahme oder kommerziell."
+   }
+  },
+  {
+   "name": "Revit Converter Remote MCP",
+   "url": "https://github.com/labsfuture/revit-converter-remote-mcp-release",
+   "by": "community",
+   "transport": [],
+   "registry_id": "io.github.labsfuture/revit-converter-remote-mcp-release",
+   "checked": true,
+   "note": {
+    "en": "Licence of the release repo: MIT.",
+    "de": "Lizenz des Release-Repos: MIT."
+   }
+  },
+  {
+   "name": "Revit Model MCP",
+   "url": "https://github.com/sharafutdinovdi/revit-model-mcp",
+   "by": "community",
+   "transport": [
+    "stdio"
+   ],
+   "registry_id": "io.github.sharafutdinovdi/revit-model-mcp",
+   "checked": true,
+   "note": {
+    "en": "Licence: MIT.",
+    "de": "Lizenz: MIT."
+   }
+  }
+ ],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

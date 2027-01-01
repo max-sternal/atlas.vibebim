@@ -1,0 +1,75 @@
+{
+ "id": "snaptrude",
+ "aliases": [
+  "snaptrude-snaptrude-agent"
+ ],
+ "name": "Snaptrude (+ Snaptrude Agent)",
+ "kind": "ai-agent",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://snaptrude.com"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2026-12-22"
+ },
+ "bench": null,
+ "summary": {
+  "en": "Collaborative BIM authoring tool in the browser. Snaptrude Agent generates massing, LoD 400 BIM and drawing sets from a brief (stated by the vendor).",
+  "de": "BIM-Autorenwerkzeug im Browser für die gemeinsame Arbeit. Snaptrude Agent erzeugt aus einer Aufgabenstellung Baumassen, BIM in LoD 400 und Plansätze (laut Anbieter)."
+ },
+ "licence": {
+  "en": "proprietary",
+  "de": "proprietär"
+ },
+ "open_source": false,
+ "vendor": "Snaptrude",
+ "price": {
+  "en": "Subscription",
+  "de": "Abo"
+ },
+ "version": {
+  "en": "Snaptrude Agent",
+  "de": "Snaptrude Agent"
+ },
+ "version_date": "2026-10-29",
+ "platforms": [
+  "browser",
+  "cloud"
+ ],
+ "interfaces": [
+  "gui"
+ ],
+ "reads": [
+  "RVT",
+  "3DM",
+  "SKP",
+  "DWG",
+  "PDF"
+ ],
+ "writes": [
+  "RVT",
+  "IFC",
+  "DWG",
+  "PDF"
+ ],
+ "topics": [
+  "bim",
+  "cad",
+  "ai"
+ ],
+ "agent": {
+  "level": "create",
+  "route": null,
+  "evidence": "declared",
+  "note": null
+ },
+ "mcp": [],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

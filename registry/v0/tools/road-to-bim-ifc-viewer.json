@@ -1,0 +1,62 @@
+{
+ "id": "road-to-bim-ifc-viewer",
+ "aliases": [],
+ "name": "Road to BIM IFC Viewer",
+ "kind": "viewer",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://viewer.roadtobim.com/bsi-demo-v2"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2026-12-24"
+ },
+ "bench": null,
+ "summary": {
+  "en": "Free IFC viewer in the browser for infrastructure: opens IFC 2x3, 4 and 4.3 without upload. Shows stationing, long section, 4D, IDS checks and quantities (stated by the vendor).",
+  "de": "Kostenloser IFC-Viewer im Browser für Infrastruktur: öffnet IFC 2x3, 4 und 4.3 ohne Upload. Zeigt Stationierung, Längsschnitt, 4D, IDS-Prüfungen und Mengen (laut Anbieter)."
+ },
+ "licence": {
+  "en": "AGPL (stated by the vendor; repository not found)",
+  "de": "AGPL (laut Anbieter; Repository nicht gefunden)"
+ },
+ "open_source": true,
+ "vendor": "Road to BIM",
+ "price": {
+  "en": "free",
+  "de": "kostenlos"
+ },
+ "version": null,
+ "version_date": null,
+ "platforms": [
+  "browser"
+ ],
+ "interfaces": [
+  "gui"
+ ],
+ "reads": [
+  "IFC",
+  "IFCZIP",
+  "IDS"
+ ],
+ "writes": [],
+ "topics": [
+  "bim",
+  "infrastructure",
+  "visualization"
+ ],
+ "agent": {
+  "level": "none",
+  "route": null,
+  "evidence": null,
+  "note": null
+ },
+ "mcp": [],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

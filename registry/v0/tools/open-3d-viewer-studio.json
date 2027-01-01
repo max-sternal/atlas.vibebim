@@ -1,0 +1,108 @@
+{
+ "id": "open-3d-viewer-studio",
+ "aliases": [],
+ "name": "Open 3D Viewer Studio (Open BIM Suite)",
+ "kind": "viewer",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://open-aec.com/open-3d-viewer/",
+  "repo": "https://github.com/OpenAEC-Foundation/open-bim-suite"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2027-01-01"
+ },
+ "bench": null,
+ "summary": {
+  "en": "3D viewer for building models (IFC, Revit, SketchUp, Tekla) on desktop and in the browser. Measures, sections, creates plans and sheets, saves as IFC and has modelling functions.",
+  "de": "3D-Viewer für Gebäudemodelle (IFC, Revit, SketchUp, Tekla) auf dem Desktop und im Browser. Misst, schneidet, erzeugt Pläne und Blätter, speichert als IFC und hat Modellierfunktionen."
+ },
+ "licence": {
+  "en": "LGPL-3.0-or-later; the apps include proprietary OpenAEC libraries",
+  "de": "LGPL-3.0-or-later; die Apps enthalten proprietäre OpenAEC-Bibliotheken"
+ },
+ "open_source": null,
+ "vendor": "OpenAEC Foundation",
+ "price": {
+  "en": "free",
+  "de": "kostenlos"
+ },
+ "version": {
+  "en": "2026.53.4",
+  "de": "2026.53.4"
+ },
+ "version_date": "2026-12-28",
+ "platforms": [
+  "browser",
+  "windows",
+  "macos",
+  "linux",
+  "android"
+ ],
+ "interfaces": [
+  "gui",
+  "mcp",
+  "rest"
+ ],
+ "reads": [
+  "IFC",
+  "RVT",
+  "SKP",
+  "Tekla",
+  "Allplan",
+  "Archicad",
+  "DWG",
+  "DXF",
+  "DGN",
+  "STEP",
+  "IFCX",
+  "LAS",
+  "LAZ",
+  "E57"
+ ],
+ "writes": [
+  "IFC4",
+  "IFC4X3",
+  "IFCX",
+  "DWG",
+  "DXF",
+  "PDF",
+  "PNG",
+  "SVG"
+ ],
+ "topics": [
+  "bim",
+  "cad",
+  "visualization"
+ ],
+ "agent": {
+  "level": "create",
+  "route": "vendor",
+  "evidence": "declared",
+  "note": null
+ },
+ "mcp": [
+  {
+   "name": "open-3d-viewer-mcp",
+   "url": "https://github.com/OpenAEC-Foundation/open-bim-suite#mcp",
+   "by": "vendor",
+   "transport": [
+    "stdio",
+    "streamable-http"
+   ],
+   "registry_id": null,
+   "checked": true,
+   "note": {
+    "en": "Two tools search for and run commands in the desktop app; in the Modeller (beta) they also create elements. Also runs without a window and over HTTP.",
+    "de": "Zwei Werkzeuge suchen Befehle und führen sie in der Desktop-App aus; im Modeller (Beta) legen sie auch Bauteile an. Läuft auch ohne Fenster und über HTTP."
+   }
+  }
+ ],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

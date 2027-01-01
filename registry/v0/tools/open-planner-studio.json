@@ -1,0 +1,95 @@
+{
+ "id": "open-planner-studio",
+ "aliases": [],
+ "name": "Open Planner Studio",
+ "kind": "other",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://open-aec.com/open-planner-studio/",
+  "repo": "https://github.com/OpenAEC-Foundation/open-planner-studio"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2027-01-01"
+ },
+ "bench": null,
+ "summary": {
+  "en": "Construction scheduling for building and civil engineering: Gantt, critical path, resources, progress.",
+  "de": "Bauzeitplanung für Hoch- und Tiefbau: Gantt, kritischer Pfad, Ressourcen, Fortschritt."
+ },
+ "licence": {
+  "en": "LGPL-3.0-or-later",
+  "de": "LGPL-3.0-or-later"
+ },
+ "open_source": true,
+ "vendor": "OpenAEC Foundation",
+ "price": {
+  "en": "free",
+  "de": "kostenlos"
+ },
+ "version": {
+  "en": "2026.53.0",
+  "de": "2026.53.0"
+ },
+ "version_date": "2026-12-28",
+ "platforms": [
+  "browser",
+  "windows",
+  "macos",
+  "linux"
+ ],
+ "interfaces": [
+  "gui",
+  "mcp"
+ ],
+ "reads": [
+  "IFC4",
+  "IFC4X3",
+  "IFCX",
+  "MS Project XML",
+  "MPP",
+  "Primavera P6 XML",
+  "XER",
+  "CSV"
+ ],
+ "writes": [
+  "IFC4",
+  "IFC4X3",
+  "IFCX",
+  "MS Project XML",
+  "Primavera P6 XML",
+  "CSV"
+ ],
+ "topics": [
+  "construction-management"
+ ],
+ "agent": {
+  "level": "edit",
+  "route": "vendor",
+  "evidence": "declared",
+  "note": null
+ },
+ "mcp": [
+  {
+   "name": "Open Planner Studio MCP",
+   "url": "https://github.com/OpenAEC-Foundation/open-planner-studio#mcp",
+   "by": "vendor",
+   "transport": [
+    "streamable-http"
+   ],
+   "registry_id": null,
+   "checked": true,
+   "note": {
+    "en": "41 tools to read and change the schedule (stated by the vendor). Local in the desktop app, off by default.",
+    "de": "41 Werkzeuge zum Lesen und Ändern des Terminplans (laut Anbieter). Lokal in der Desktop-App, standardmäßig aus."
+   }
+  }
+ ],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

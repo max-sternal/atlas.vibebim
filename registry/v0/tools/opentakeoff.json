@@ -1,0 +1,90 @@
+{
+ "id": "opentakeoff",
+ "aliases": [],
+ "name": "OpenTakeoff",
+ "kind": "analysis",
+ "core": true,
+ "core_group": 5,
+ "links": {
+  "web": "https://opentakeoff.io/",
+  "repo": "https://github.com/Kentucky-ai/opentakeoff"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2027-01-01"
+ },
+ "bench": null,
+ "summary": {
+  "en": "Quantity take-off on PDF plans for construction and flooring. Through an MCP server with about 190 tools (stated by the vendor), AI agents measure, estimate and prepare bids.",
+  "de": "Mengenermittlung auf Plan-PDFs für Bau und Bodenbelag. Über einen MCP-Server mit rund 190 Werkzeugen (laut Anbieter) messen und kalkulieren KI-Agenten und bereiten Angebote vor."
+ },
+ "licence": {
+  "en": "AGPL-3.0-only",
+  "de": "AGPL-3.0-only"
+ },
+ "open_source": true,
+ "vendor": "Kentucky AI",
+ "price": {
+  "en": "app free; AI models billed per use",
+  "de": "App kostenlos; KI-Modelle nach Verbrauch"
+ },
+ "version": {
+  "en": "App v1.0.73 / opentakeoff-mcp 1.0.2",
+  "de": "App v1.0.73 / opentakeoff-mcp 1.0.2"
+ },
+ "version_date": "2026-12-30",
+ "platforms": [
+  "windows",
+  "macos",
+  "linux"
+ ],
+ "interfaces": [
+  "gui",
+  "mcp"
+ ],
+ "reads": [
+  "PDF",
+  "PNG",
+  "JPEG"
+ ],
+ "writes": [
+  "CSV",
+  "XLSX",
+  "JSON",
+  "PDF",
+  "DXF"
+ ],
+ "topics": [
+  "cad",
+  "ai",
+  "cost"
+ ],
+ "agent": {
+  "level": "edit",
+  "route": "vendor",
+  "evidence": "declared",
+  "note": {
+   "en": "Measures and marks up plans; it does not change a building model.",
+   "de": "Misst und markiert Pläne; ein Gebäudemodell ändert es nicht."
+  }
+ },
+ "mcp": [
+  {
+   "name": "OpenTakeoff MCP (opentakeoff-mcp)",
+   "url": "https://github.com/Kentucky-ai/opentakeoff",
+   "by": "vendor",
+   "transport": [
+    "stdio"
+   ],
+   "registry_id": "io.github.Kentucky-ai/opentakeoff",
+   "checked": true,
+   "note": null
+  }
+ ],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

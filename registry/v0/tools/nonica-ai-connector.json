@@ -1,0 +1,60 @@
+{
+ "id": "nonica-ai-connector",
+ "aliases": [
+  "nonicatab-ai-connector"
+ ],
+ "name": "NonicaTab A.I. Connector for Revit",
+ "kind": "ai-agent",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://nonica.io/",
+  "repo": "https://github.com/NonicaTeam/AI-Connector-for-Revit"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2026-12-22"
+ },
+ "bench": null,
+ "summary": {
+  "en": "Revit add-in with an MCP server that gives Claude, Cursor or Copilot ready-made tools to read, analyse and edit Revit models.",
+  "de": "Revit-Add-in mit MCP-Server, der Claude, Cursor oder Copilot fertige Werkzeuge zum Lesen, Auswerten und Bearbeiten von Revit-Modellen gibt."
+ },
+ "licence": {
+  "en": "proprietary",
+  "de": "proprietär"
+ },
+ "open_source": false,
+ "vendor": "Nonica Enterprise SL",
+ "price": {
+  "en": "free (NonicaTab FREE)",
+  "de": "kostenlos (NonicaTab FREE)"
+ },
+ "version": null,
+ "version_date": null,
+ "platforms": [
+  "windows"
+ ],
+ "interfaces": [
+  "mcp"
+ ],
+ "reads": [],
+ "writes": [],
+ "topics": [
+  "bim",
+  "ai"
+ ],
+ "agent": {
+  "level": "edit",
+  "route": null,
+  "evidence": "declared",
+  "note": null
+ },
+ "mcp": [],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

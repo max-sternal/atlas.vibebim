@@ -1,0 +1,85 @@
+{
+ "id": "qymcad",
+ "aliases": [],
+ "name": "QymCAD",
+ "kind": "cad",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://cad.qymis.tech",
+  "repo": "https://github.com/QymIs-Tech/QymCAD"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2026-12-27"
+ },
+ "bench": null,
+ "summary": {
+  "en": "Parametric desktop CAD (Rust, OCCT 8.0.1) with sketches, parts and assemblies with joints. Works without the cloud.",
+  "de": "Parametrisches Desktop-CAD (Rust, OCCT 8.0.1) mit Skizzen, Bauteilen und Baugruppen mit Gelenken. Arbeitet ohne Cloud."
+ },
+ "licence": {
+  "en": "AGPL-3.0-or-later",
+  "de": "AGPL-3.0-or-later"
+ },
+ "open_source": true,
+ "vendor": "QymIsTech",
+ "price": {
+  "en": "free",
+  "de": "kostenlos"
+ },
+ "version": {
+  "en": "0.2.1-dev",
+  "de": "0.2.1-dev"
+ },
+ "version_date": "2026-12-26",
+ "platforms": [
+  "windows",
+  "linux",
+  "macos"
+ ],
+ "interfaces": [
+  "gui",
+  "plugin-sdk"
+ ],
+ "reads": [
+  "STEP",
+  "IGES",
+  "STL",
+  "OBJ",
+  "PLY",
+  "glTF",
+  "3MF",
+  "AMF",
+  "DXF",
+  "SVG"
+ ],
+ "writes": [
+  "STEP",
+  "IGES",
+  "STL",
+  "OBJ",
+  "PLY",
+  "glTF",
+  "3MF",
+  "AMF",
+  "DXF",
+  "SVG"
+ ],
+ "topics": [
+  "cad"
+ ],
+ "agent": {
+  "level": "unknown",
+  "route": null,
+  "evidence": null,
+  "note": null
+ },
+ "mcp": [],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

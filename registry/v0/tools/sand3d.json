@@ -1,0 +1,72 @@
+{
+ "id": "sand3d",
+ "aliases": [],
+ "name": "sand3d",
+ "kind": "code-cad",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://github.com/Sandflow-ai/sand3d",
+  "repo": "https://github.com/Sandflow-ai/sand3d",
+  "docs": "https://sand3d.sandflow.ai/"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2026-12-22"
+ },
+ "bench": null,
+ "summary": {
+  "en": "3D modelling in Python for LLMs: short programs on Blender's bpy. Exports GLB, URDF, USD, IFC4, OBJ and STL; datasets on Hugging Face.",
+  "de": "3D-Modellierung in Python für LLMs: kurze Programme auf Blenders bpy. Exportiert GLB, URDF, USD, IFC4, OBJ und STL; Datensätze auf Hugging Face."
+ },
+ "licence": {
+  "en": "Apache-2.0",
+  "de": "Apache-2.0"
+ },
+ "open_source": true,
+ "vendor": "Sandflow",
+ "price": {
+  "en": "free",
+  "de": "kostenlos"
+ },
+ "version": {
+  "en": "1.8.0",
+  "de": "1.8.0"
+ },
+ "version_date": "2026-12-18",
+ "platforms": [
+  "linux",
+  "macos",
+  "windows"
+ ],
+ "interfaces": [
+  "script-api"
+ ],
+ "reads": [],
+ "writes": [
+  "GLB",
+  "URDF",
+  "USD",
+  "IFC4",
+  "OBJ",
+  "STL"
+ ],
+ "topics": [
+  "bim",
+  "cad",
+  "ai"
+ ],
+ "agent": {
+  "level": "create",
+  "route": null,
+  "evidence": "declared",
+  "note": null
+ },
+ "mcp": [],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "id": "prusa-mcp",
+ "aliases": [],
+ "name": "Prusa MCP",
+ "kind": "ai-agent",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://www.prusa3d.com/p/prusa-mcp/",
+  "docs": "https://www.prusa3d.com/p/prusa-mcp/prusa-mcp-terms-and-conditions-2026-11-01/"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2026-12-23"
+ },
+ "bench": null,
+ "summary": {
+  "en": "Official MCP server by Prusa Research for 3D printing: an AI assistant finds models on Printables, slices them, starts prints and monitors them. No CAD, no BIM.",
+  "de": "Offizieller MCP-Server von Prusa Research für den 3D-Druck: Ein KI-Assistent sucht Modelle auf Printables, bereitet sie für den Druck auf, startet und überwacht Drucke. Kein CAD, kein BIM."
+ },
+ "licence": {
+  "en": "proprietary",
+  "de": "proprietär"
+ },
+ "open_source": false,
+ "vendor": "Prusa Research",
+ "price": {
+  "en": "free",
+  "de": "kostenlos"
+ },
+ "version": {
+  "en": "Beta",
+  "de": "Beta"
+ },
+ "version_date": null,
+ "platforms": [
+  "cloud"
+ ],
+ "interfaces": [
+  "mcp"
+ ],
+ "reads": [],
+ "writes": [],
+ "topics": [
+  "ai",
+  "fabrication"
+ ],
+ "agent": {
+  "level": "read",
+  "route": "vendor",
+  "evidence": "declared",
+  "note": null
+ },
+ "mcp": [
+  {
+   "name": "Prusa MCP",
+   "url": "https://www.prusa3d.com/p/prusa-mcp/",
+   "by": "vendor",
+   "transport": [
+    "streamable-http"
+   ],
+   "registry_id": null,
+   "checked": true,
+   "note": {
+    "en": "Hosted at https://mcp.prusa3d.com/mcp, sign-in with a Prusa account. Starts and controls print jobs, does not change models.",
+    "de": "Gehostet unter https://mcp.prusa3d.com/mcp, Anmeldung mit Prusa-Konto. Startet und steuert Druckaufträge, ändert keine Modelle."
+   }
+  }
+ ],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

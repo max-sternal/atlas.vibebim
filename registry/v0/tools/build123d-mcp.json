@@ -1,0 +1,84 @@
+{
+ "id": "build123d-mcp",
+ "aliases": [],
+ "name": "build123d-mcp",
+ "kind": "ai-agent",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://pypi.org/project/build123d-mcp/",
+  "repo": "https://github.com/pzfreo/build123d-mcp"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2027-01-01"
+ },
+ "bench": null,
+ "summary": {
+  "en": "MCP server for build123d: creates models, renders previews, measures, corrects and exports STEP, STL, SVG and DXF.",
+  "de": "MCP-Server für build123d: erstellt Modelle, rendert Vorschauen, misst, korrigiert und exportiert STEP, STL, SVG und DXF."
+ },
+ "licence": {
+  "en": "Apache-2.0",
+  "de": "Apache-2.0"
+ },
+ "open_source": true,
+ "vendor": null,
+ "price": {
+  "en": "free",
+  "de": "kostenlos"
+ },
+ "version": {
+  "en": "0.3.96",
+  "de": "0.3.96"
+ },
+ "version_date": "2026-12-28",
+ "platforms": [
+  "linux",
+  "macos",
+  "windows"
+ ],
+ "interfaces": [
+  "mcp"
+ ],
+ "reads": [],
+ "writes": [
+  "STEP",
+  "STL",
+  "SVG",
+  "DXF"
+ ],
+ "topics": [
+  "cad",
+  "ai",
+  "visualization"
+ ],
+ "agent": {
+  "level": "create",
+  "route": "community",
+  "evidence": "declared",
+  "note": null
+ },
+ "mcp": [
+  {
+   "name": "build123d-mcp",
+   "url": "https://github.com/pzfreo/build123d-mcp",
+   "by": "community",
+   "transport": [
+    "stdio"
+   ],
+   "registry_id": "io.github.pzfreo/build123d-mcp",
+   "checked": true,
+   "note": {
+    "en": "Version 0.3.95.",
+    "de": "Version 0.3.95."
+   }
+  }
+ ],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

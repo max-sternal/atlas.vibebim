@@ -1,0 +1,81 @@
+{
+ "id": "nasscad",
+ "aliases": [],
+ "name": "NASSCAD",
+ "kind": "cad",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://github.com/Nx-Nass/NassCAD"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2026-12-22"
+ },
+ "bench": null,
+ "summary": {
+  "en": "Free CAD as a browser app (several files, local HTTP server) or a desktop app for Windows; exchanges STEP, IFC and mesh formats.",
+  "de": "Freies CAD als Browser-App (mehrere Dateien, lokaler HTTP-Server) oder als Desktop-App für Windows; tauscht STEP, IFC und Netzformate aus."
+ },
+ "licence": {
+  "en": "AGPL-3.0-only since 20 October 2026",
+  "de": "AGPL-3.0-only seit 20.10.2026"
+ },
+ "open_source": true,
+ "vendor": "NassLab",
+ "price": {
+  "en": "free",
+  "de": "kostenlos"
+ },
+ "version": {
+  "en": "4.7.0",
+  "de": "4.7.0"
+ },
+ "version_date": null,
+ "platforms": [
+  "browser",
+  "windows"
+ ],
+ "interfaces": [
+  "gui",
+  "script-api"
+ ],
+ "reads": [
+  "STEP",
+  "IFC2X3",
+  "IFC4",
+  "IFC4X3",
+  "STL",
+  "OBJ",
+  "3MF",
+  "GLB",
+  "PLY"
+ ],
+ "writes": [
+  "STEP",
+  "IFC4",
+  "STL",
+  "OBJ",
+  "3MF",
+  "GLB",
+  "PLY",
+  "SVG",
+  "DXF"
+ ],
+ "topics": [
+  "cad"
+ ],
+ "agent": {
+  "level": "unknown",
+  "route": null,
+  "evidence": null,
+  "note": null
+ },
+ "mcp": [],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

@@ -1,0 +1,82 @@
+{
+ "id": "torchcad",
+ "aliases": [],
+ "name": "TorchCAD",
+ "kind": "kernel",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://torchcad.ideal.ethz.ch/",
+  "repo": "https://github.com/IDEALLab/TorchCAD",
+  "docs": "https://torchcad.ideal.ethz.ch/"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2026-12-23"
+ },
+ "bench": null,
+ "summary": {
+  "en": "Geometry kernel by ETH Zurich in Python and PyTorch; parts are written as YAML code. Runs on the GPU and provides derivatives for optimisers and AI models; no BIM.",
+  "de": "Geometriekern der ETH Zürich in Python und PyTorch; Bauteile entstehen als YAML-Code. Rechnet auf der GPU und liefert Ableitungen für Optimierer und KI-Modelle; kein BIM."
+ },
+ "licence": {
+  "en": "LGPL-3.0-or-later",
+  "de": "LGPL-3.0-or-later"
+ },
+ "open_source": true,
+ "vendor": "ETH Zurich",
+ "price": {
+  "en": "free",
+  "de": "kostenlos"
+ },
+ "version": {
+  "en": "0.1.0",
+  "de": "0.1.0"
+ },
+ "version_date": "2026-12-23",
+ "platforms": [
+  "windows",
+  "macos",
+  "linux"
+ ],
+ "interfaces": [
+  "script-api",
+  "cli",
+  "gui"
+ ],
+ "reads": [
+  "STEP",
+  "IGES",
+  "BREP",
+  "STL",
+  "OBJ",
+  "PLY",
+  "glTF",
+  "3MF",
+  "OFF",
+  "DAE"
+ ],
+ "writes": [
+  "OBJ",
+  "STL",
+  "PLY",
+  "VTU"
+ ],
+ "topics": [
+  "cad",
+  "ai"
+ ],
+ "agent": {
+  "level": "create",
+  "route": null,
+  "evidence": "declared",
+  "note": null
+ },
+ "mcp": [],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

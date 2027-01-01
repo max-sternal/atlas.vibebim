@@ -1,0 +1,91 @@
+{
+ "id": "bimopen",
+ "aliases": [],
+ "name": "BIMopen",
+ "kind": "bim-authoring",
+ "core": true,
+ "core_group": 4,
+ "links": {
+  "web": "https://atsanna.github.io/bimopen-site/?lang=en",
+  "repo": "https://github.com/atsanna/bimopen-site"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2026-12-22"
+ },
+ "bench": null,
+ "summary": {
+  "en": "BIM modeller in Rust for Windows, Linux, Android and the web: walls, doors, windows, facades, roofs, stairs, rooms, plans, sections and schedules.",
+  "de": "BIM-Modellierer in Rust für Windows, Linux, Android und Web: Wände, Türen, Fenster, Fassaden, Dächer, Treppen, Räume, Pläne, Schnitte und Listen."
+ },
+ "licence": {
+  "en": "Program closed source (open source announced); website MIT/Apache-2.0",
+  "de": "Programm Closed Source (Open Source angekündigt); Website MIT/Apache-2.0"
+ },
+ "open_source": null,
+ "vendor": null,
+ "price": {
+  "en": "free",
+  "de": "kostenlos"
+ },
+ "version": {
+  "en": "0.1.0-alpha.8",
+  "de": "0.1.0-alpha.8"
+ },
+ "version_date": "2026-11-09",
+ "platforms": [
+  "windows",
+  "linux",
+  "android",
+  "browser"
+ ],
+ "interfaces": [
+  "gui",
+  "mcp"
+ ],
+ "reads": [
+  "IFC2X3",
+  "IFC4",
+  "RVT"
+ ],
+ "writes": [
+  "IFC4",
+  "PDF",
+  "DXF",
+  "DWG"
+ ],
+ "topics": [
+  "bim",
+  "cad",
+  "ai"
+ ],
+ "agent": {
+  "level": "none",
+  "route": null,
+  "evidence": null,
+  "note": {
+   "en": "The vendor documents an MCP server that is not part of the download.",
+   "de": "Der Hersteller dokumentiert einen MCP-Server, der nicht im Download enthalten ist."
+  }
+ },
+ "mcp": [
+  {
+   "name": "bimopen-cli mcp",
+   "url": "https://bimopen.it/manual/en/command-line-and-mcp/",
+   "by": "vendor",
+   "transport": [],
+   "registry_id": null,
+   "checked": true,
+   "note": {
+    "en": "The source code is not public.",
+    "de": "Der Quellcode ist nicht öffentlich."
+   }
+  }
+ ],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

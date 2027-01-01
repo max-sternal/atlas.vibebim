@@ -1,0 +1,23 @@
+name: Correct an entry
+description: Something in the catalogue is wrong or out of date
+title: "Correction: "
+labels: [correction]
+body:
+  - type: input
+    id: entry
+    attributes: {label: Which entry?, description: "Name or id, e.g. ifc-lite"}
+    validations: {required: true}
+  - type: textarea
+    id: change
+    attributes: {label: What is wrong, and what is right?}
+    validations: {required: true}
+  - type: input
+    id: source
+    attributes: {label: Source, description: Link that shows the right value}
+    validations: {required: true}
+  - type: checkboxes
+    id: involved
+    attributes:
+      label: Involvement
+      options:
+        - label: I work on this tool or for its vendor

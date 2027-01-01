@@ -1,0 +1,68 @@
+{
+ "id": "springrep",
+ "aliases": [],
+ "name": "springrep",
+ "kind": "kernel",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://springcraft-ai.github.io/springrep/",
+  "repo": "https://github.com/springcraft-ai/springrep"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2027-01-01"
+ },
+ "bench": null,
+ "summary": {
+  "en": "Exact B-rep kernel in safe Rust without dependencies: extrude, revolve, sweep, Boolean operations, fillet, chamfer, shell, draft, exact measurements, STEP AP214 and named face history.",
+  "de": "Exakter B-Rep-Kernel in Rust (nur Safe Rust) ohne Abhängigkeiten: Extrusion, Rotation, Sweep, Boolesche Operationen, Verrundung, Fase, Schale, Formschräge, exakte Messungen, STEP AP214 und benannte Flächen-Historie."
+ },
+ "licence": {
+  "en": "MIT OR Apache-2.0",
+  "de": "MIT OR Apache-2.0"
+ },
+ "open_source": true,
+ "vendor": "Springcraft AI",
+ "price": {
+  "en": "free",
+  "de": "kostenlos"
+ },
+ "version": {
+  "en": "2.7.0",
+  "de": "2.7.0"
+ },
+ "version_date": "2026-12-31",
+ "platforms": [
+  "linux",
+  "macos",
+  "windows",
+  "browser"
+ ],
+ "interfaces": [
+  "script-api"
+ ],
+ "reads": [
+  "STEP"
+ ],
+ "writes": [
+  "STEP",
+  "Mesh"
+ ],
+ "topics": [
+  "cad"
+ ],
+ "agent": {
+  "level": "none",
+  "route": null,
+  "evidence": null,
+  "note": null
+ },
+ "mcp": [],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

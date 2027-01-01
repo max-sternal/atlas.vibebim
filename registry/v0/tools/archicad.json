@@ -1,0 +1,109 @@
+{
+ "id": "archicad",
+ "aliases": [
+  "graphisoft-archicad-30"
+ ],
+ "name": "Graphisoft Archicad 30",
+ "kind": "bim-authoring",
+ "core": true,
+ "core_group": 2,
+ "links": {
+  "web": "https://graphisoft.com/solutions/archicad",
+  "docs": "https://help.graphisoft.com/AC/30/INT/Topics/001_GettingHelp/AI_Assistant/ManageElementsMCP.html"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2026-12-22"
+ },
+ "bench": null,
+ "summary": {
+  "en": "BIM authoring tool by Graphisoft (Nemetschek). Archicad 30 has a public MCP server (beta) with write access.",
+  "de": "BIM-Autorenwerkzeug von Graphisoft (Nemetschek). Archicad 30 hat einen öffentlichen MCP-Server (Beta) mit Schreibzugriff."
+ },
+ "licence": {
+  "en": "proprietary",
+  "de": "proprietär"
+ },
+ "open_source": false,
+ "vendor": "Graphisoft",
+ "price": {
+  "en": "Subscription (MCP only in Collaborate/Max)",
+  "de": "Abo (MCP nur in Collaborate/Max)"
+ },
+ "version": {
+  "en": "30",
+  "de": "30"
+ },
+ "version_date": null,
+ "platforms": [
+  "windows",
+  "macos"
+ ],
+ "interfaces": [
+  "gui",
+  "plugin-sdk",
+  "script-api",
+  "mcp"
+ ],
+ "reads": [
+  "IFC2X3",
+  "IFC4",
+  "DWG",
+  "RVT",
+  "SKP",
+  "3DM"
+ ],
+ "writes": [
+  "IFC2X3",
+  "IFC4",
+  "DWG",
+  "PDF",
+  "BCF"
+ ],
+ "topics": [
+  "bim",
+  "cad",
+  "ai",
+  "collaboration"
+ ],
+ "agent": {
+  "level": "edit",
+  "route": "vendor",
+  "evidence": "declared",
+  "note": null
+ },
+ "mcp": [
+  {
+   "name": "Public Archicad MCP (Beta) Server",
+   "url": "https://help.graphisoft.com/AC/30/INT/Topics/001_GettingHelp/AI_Assistant/ManageElementsMCP.html",
+   "by": "vendor",
+   "transport": [],
+   "registry_id": null,
+   "checked": true,
+   "note": {
+    "en": "Local via localhost ports, read and write.",
+    "de": "Lokal über localhost-Ports, lesen und schreiben."
+   }
+  },
+  {
+   "name": "Archicad MCP (alesdev88)",
+   "url": "https://github.com/alesdev88/Archicad-MCP",
+   "by": "community",
+   "transport": [
+    "stdio"
+   ],
+   "registry_id": "io.github.alesdev88/archicad-mcp",
+   "checked": true,
+   "note": {
+    "en": "Registry version 1.7.0; built for Archicad 29, also works with 30 (stated by the vendor).",
+    "de": "Registry-Version 1.7.0; für Archicad 29 gebaut, läuft auch mit 30 (laut Anbieter)."
+   }
+  }
+ ],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

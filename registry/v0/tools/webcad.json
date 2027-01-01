@@ -1,0 +1,88 @@
+{
+ "id": "webcad",
+ "aliases": [
+  "webcad-romblad"
+ ],
+ "name": "WebCAD (Romblad CAD & BIM)",
+ "kind": "bim-authoring",
+ "core": true,
+ "core_group": 3,
+ "links": {
+  "web": "https://webcad-showcase.web.app/"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2026-12-25"
+ },
+ "bench": null,
+ "summary": {
+  "en": "BIM authoring tool in the browser. The assistant 'Caddie' turns natural language into modelling actions; reads and writes IFC 2x3 and 4, with BCF and IDS.",
+  "de": "BIM-Autorenwerkzeug im Browser. Der Assistent 'Caddie' setzt natürliche Sprache in Modellieraktionen um; liest und schreibt IFC 2x3 und 4, mit BCF und IDS."
+ },
+ "licence": {
+  "en": "proprietary",
+  "de": "proprietär"
+ },
+ "open_source": false,
+ "vendor": "Romblad CAD & BIM",
+ "price": {
+  "en": "free, AI by prepaid credits",
+  "de": "kostenlos, KI über Prepaid-Credits"
+ },
+ "version": null,
+ "version_date": null,
+ "platforms": [
+  "browser"
+ ],
+ "interfaces": [
+  "gui",
+  "built-in-assistant",
+  "mcp"
+ ],
+ "reads": [
+  "IFC2X3",
+  "IFC4"
+ ],
+ "writes": [
+  "IFC2X3",
+  "IFC4",
+  "BCF"
+ ],
+ "topics": [
+  "bim",
+  "cad",
+  "ai",
+  "collaboration"
+ ],
+ "agent": {
+  "level": "create",
+  "route": "vendor",
+  "evidence": "declared",
+  "note": {
+   "en": "Exports and destructive actions must be approved in the browser.",
+   "de": "Exporte und zerstörende Aktionen müssen im Browser freigegeben werden."
+  }
+ },
+ "mcp": [
+  {
+   "name": "WebCAD MCP",
+   "url": "https://webcad-showcase.web.app/developers",
+   "by": "vendor",
+   "transport": [
+    "streamable-http"
+   ],
+   "registry_id": null,
+   "checked": true,
+   "note": {
+    "en": "Needs an open WebCAD tab and a token. IFC export through MCP: without a source.",
+    "de": "Braucht einen offenen WebCAD-Tab und ein Token. IFC-Export über MCP: ohne Quelle."
+   }
+  }
+ ],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

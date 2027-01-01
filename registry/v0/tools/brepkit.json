@@ -1,0 +1,79 @@
+{
+ "id": "brepkit",
+ "aliases": [],
+ "name": "brepkit",
+ "kind": "kernel",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://crates.io/crates/brepkit-operations",
+  "repo": "https://github.com/andymai/brepkit"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2027-01-01"
+ },
+ "bench": null,
+ "summary": {
+  "en": "B-rep kernel written from scratch in Rust with WASM bindings (Boolean operations, fillets, extrusions, NURBS). Intended as an alternative kernel for brepjs.",
+  "de": "B-Rep-Kernel, von Grund auf in Rust geschrieben, mit WASM-Bindings (Boolesche Operationen, Verrundungen, Extrusionen, NURBS). Als alternativer Kernel für brepjs gedacht."
+ },
+ "licence": {
+  "en": "AGPL-3.0-only or commercial (MIT OR Apache-2.0 up to 2.129.x)",
+  "de": "AGPL-3.0-only oder kommerziell (bis 2.129.x MIT OR Apache-2.0)"
+ },
+ "open_source": true,
+ "vendor": null,
+ "price": {
+  "en": "free",
+  "de": "kostenlos"
+ },
+ "version": {
+  "en": "4.13.1",
+  "de": "4.13.1"
+ },
+ "version_date": "2026-12-31",
+ "platforms": [
+  "browser",
+  "linux",
+  "macos",
+  "windows"
+ ],
+ "interfaces": [
+  "script-api"
+ ],
+ "reads": [
+  "STEP",
+  "IGES",
+  "STL",
+  "3MF",
+  "OBJ",
+  "PLY",
+  "glTF"
+ ],
+ "writes": [
+  "STEP",
+  "IGES",
+  "STL",
+  "3MF",
+  "OBJ",
+  "PLY",
+  "glTF"
+ ],
+ "topics": [
+  "cad"
+ ],
+ "agent": {
+  "level": "none",
+  "route": null,
+  "evidence": null,
+  "note": null
+ },
+ "mcp": [],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

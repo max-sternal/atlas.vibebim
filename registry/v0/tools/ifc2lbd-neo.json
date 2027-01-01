@@ -1,0 +1,76 @@
+{
+ "id": "ifc2lbd-neo",
+ "aliases": [],
+ "name": "IFC2LBD-Neo",
+ "kind": "converter",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://ifc2lbd-neo.pages.dev",
+  "repo": "https://github.com/ISBE-TUe/IFC2LBD-Neo"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2027-01-01"
+ },
+ "bench": null,
+ "summary": {
+  "en": "Rust converter from IFC STEP to LBD, IfcOWL and RDF with geometry (Fragments, glTF, Parquet) and RML mappings; as web app, desktop app and CLI.",
+  "de": "Konverter in Rust von IFC STEP nach LBD, IfcOWL und RDF mit Geometrie (Fragments, glTF, Parquet) und RML-Mappings; als Web-App, Desktop-App und CLI."
+ },
+ "licence": {
+  "en": "AGPL-3.0-only or commercial licence; vendored geometry engine MPL-2.0",
+  "de": "AGPL-3.0-only oder kommerzielle Lizenz; eingebundene Geometrie-Engine MPL-2.0"
+ },
+ "open_source": true,
+ "vendor": "TU Eindhoven",
+ "price": {
+  "en": "free",
+  "de": "kostenlos"
+ },
+ "version": {
+  "en": "0.7.4",
+  "de": "0.7.4"
+ },
+ "version_date": "2026-09-06",
+ "platforms": [
+  "browser",
+  "macos",
+  "windows",
+  "linux"
+ ],
+ "interfaces": [
+  "gui",
+  "cli"
+ ],
+ "reads": [
+  "IFC",
+  "JSON",
+  "CSV",
+  "XML"
+ ],
+ "writes": [
+  "RDF/LBD",
+  "IfcOWL",
+  "Fragments",
+  "glTF",
+  "Parquet"
+ ],
+ "topics": [
+  "bim",
+  "gis"
+ ],
+ "agent": {
+  "level": "none",
+  "route": null,
+  "evidence": null,
+  "note": null
+ },
+ "mcp": [],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

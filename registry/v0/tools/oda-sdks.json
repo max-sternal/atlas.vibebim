@@ -1,0 +1,77 @@
+{
+ "id": "oda-sdks",
+ "aliases": [
+  "open-design-alliance-oda-sdks-mcp-servers"
+ ],
+ "name": "Open Design Alliance (ODA) SDKs + MCP Servers",
+ "kind": "converter",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://opendesign.com/products/mcp-servers"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2026-12-22"
+ },
+ "bench": null,
+ "summary": {
+  "en": "SDKs for DWG, RVT, IFC and DGN. Through the ODA MCP Servers, new in 2026, AI agents read and edit model contents.",
+  "de": "SDKs für DWG, RVT, IFC und DGN. Über die ODA MCP Servers, neu seit 2026, lesen und bearbeiten KI-Agenten Modellinhalte."
+ },
+ "licence": {
+  "en": "proprietary (membership)",
+  "de": "proprietär (Mitgliedschaft)"
+ },
+ "open_source": false,
+ "vendor": "Open Design Alliance",
+ "price": {
+  "en": "Membership: included in Core Package+ from 'Sustaining'; AI directories additionally require a GAIP licence",
+  "de": "Mitgliedschaft: in Core Package+ ab 'Sustaining' enthalten; für KI-Verzeichnisse zusätzlich GAIP-Lizenz"
+ },
+ "version": {
+  "en": "ODA MCP Servers (available)",
+  "de": "ODA MCP Servers (verfügbar)"
+ },
+ "version_date": null,
+ "platforms": [
+  "windows",
+  "linux",
+  "macos",
+  "cloud"
+ ],
+ "interfaces": [
+  "plugin-sdk",
+  "mcp"
+ ],
+ "reads": [
+  "DWG",
+  "DXF",
+  "STEP",
+  "IFC"
+ ],
+ "writes": [
+  "DWG",
+  "DXF",
+  "STEP",
+  "IFC"
+ ],
+ "topics": [
+  "bim",
+  "cad",
+  "ai"
+ ],
+ "agent": {
+  "level": "edit",
+  "route": null,
+  "evidence": "declared",
+  "note": null
+ },
+ "mcp": [],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

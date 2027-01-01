@@ -1,0 +1,56 @@
+{
+ "id": "lapin-extensions-store",
+ "aliases": [],
+ "name": "Lapin Extensions Store",
+ "kind": "marketplace",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://store.lapinbim.com/"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2026-12-22"
+ },
+ "bench": null,
+ "summary": {
+  "en": "Free extensions for Lapin Desktop: furniture, templates, types, hatches, price lists and Python scripts. 11 extensions as of 22 December 2026.",
+  "de": "Kostenlose Erweiterungen für Lapin Desktop: Möbel, Vorlagen, Typen, Schraffuren, Preislisten und Python-Skripte. 11 Erweiterungen, Stand 22.12.2026."
+ },
+ "licence": {
+  "en": "own licence per extension",
+  "de": "je Erweiterung eigene Lizenz"
+ },
+ "open_source": null,
+ "vendor": "Ciuntuc BIM Studio",
+ "price": {
+  "en": "free",
+  "de": "gratis"
+ },
+ "version": null,
+ "version_date": null,
+ "platforms": [
+  "browser"
+ ],
+ "interfaces": [
+  "script-api"
+ ],
+ "reads": [],
+ "writes": [],
+ "topics": [
+  "cost"
+ ],
+ "agent": {
+  "level": "unknown",
+  "route": null,
+  "evidence": null,
+  "note": null
+ },
+ "mcp": [],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "id": "ifc-georeferencer",
+ "aliases": [],
+ "name": "IFC Georeferencer",
+ "kind": "converter",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://github.com/bedrock-engineer/ifc-georeferencer",
+  "repo": "https://github.com/bedrock-engineer/ifc-georeferencer"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2026-12-22"
+ },
+ "bench": null,
+ "summary": {
+  "en": "Georeferences IFC in the browser (IfcMapConversion/IfcProjectedCRS) and repairs origins that are baked into the geometry; the file stays local.",
+  "de": "Georeferenziert IFC im Browser (IfcMapConversion/IfcProjectedCRS) und repariert Ursprünge, die fest in die Geometrie eingerechnet sind; die Datei bleibt lokal."
+ },
+ "licence": {
+  "en": "Apache-2.0",
+  "de": "Apache-2.0"
+ },
+ "open_source": true,
+ "vendor": "Bedrock Engineer",
+ "price": {
+  "en": "free",
+  "de": "kostenlos"
+ },
+ "version": {
+  "en": "1.0.2 (package.json)",
+  "de": "1.0.2 (package.json)"
+ },
+ "version_date": null,
+ "platforms": [
+  "browser"
+ ],
+ "interfaces": [
+  "gui"
+ ],
+ "reads": [
+  "IFC"
+ ],
+ "writes": [
+  "IFC"
+ ],
+ "topics": [
+  "bim",
+  "gis"
+ ],
+ "agent": {
+  "level": "none",
+  "route": null,
+  "evidence": null,
+  "note": null
+ },
+ "mcp": [],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

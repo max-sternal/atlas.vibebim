@@ -1,0 +1,73 @@
+{
+ "id": "occt-wasm",
+ "aliases": [],
+ "name": "occt-wasm",
+ "kind": "kernel",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://www.npmjs.com/package/occt-wasm",
+  "repo": "https://github.com/andymai/occt-wasm"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2027-01-01"
+ },
+ "bench": null,
+ "summary": {
+  "en": "OCCT compiled to WebAssembly, with a slim TypeScript API (170+ methods); default kernel of brepjs.",
+  "de": "OCCT, nach WebAssembly kompiliert, mit schlanker TypeScript-API (170+ Methoden); Standard-Kernel von brepjs."
+ },
+ "licence": {
+  "en": "(MIT OR Apache-2.0) AND LGPL-2.1-only WITH OCCT-exception-1.0",
+  "de": "(MIT OR Apache-2.0) AND LGPL-2.1-only WITH OCCT-exception-1.0"
+ },
+ "open_source": true,
+ "vendor": null,
+ "price": {
+  "en": "free",
+  "de": "kostenlos"
+ },
+ "version": {
+  "en": "5.32.0",
+  "de": "5.32.0"
+ },
+ "version_date": "2026-12-31",
+ "platforms": [
+  "browser",
+  "linux",
+  "macos",
+  "windows"
+ ],
+ "interfaces": [
+  "script-api"
+ ],
+ "reads": [
+  "STEP",
+  "STL",
+  "glTF",
+  "BREP"
+ ],
+ "writes": [
+  "STEP",
+  "STL",
+  "glTF",
+  "BREP"
+ ],
+ "topics": [
+  "cad"
+ ],
+ "agent": {
+  "level": "none",
+  "route": null,
+  "evidence": null,
+  "note": null
+ },
+ "mcp": [],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

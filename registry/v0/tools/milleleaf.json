@@ -1,0 +1,88 @@
+{
+ "id": "milleleaf",
+ "aliases": [],
+ "name": "Milleleaf (office tool and craft apps in the browser)",
+ "name_de": "Milleleaf (Office-Werkzeug und Craft-Apps im Browser)",
+ "kind": "other",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://milleleaf.com/office",
+  "repo": "https://github.com/milleleaf/milleleaf",
+  "docs": "https://milleleaf.com/docs"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2026-12-22"
+ },
+ "bench": null,
+ "summary": {
+  "en": "Keeps tables and charts once as a layered source and writes them into Word, Excel, PowerPoint and LibreOffice files. The /office page runs 14 open Craft apps such as CADCraft in the browser.",
+  "de": "Hält Tabellen und Diagramme einmal als geschichtete Quelle und schreibt sie in Word-, Excel-, PowerPoint- und LibreOffice-Dateien. Die Seite /office bietet 14 offene Craft-Apps wie CADCraft im Browser."
+ },
+ "licence": {
+  "en": "MIT OR Apache-2.0",
+  "de": "MIT OR Apache-2.0"
+ },
+ "open_source": true,
+ "vendor": "Milleleaf",
+ "price": {
+  "en": "free",
+  "de": "kostenlos"
+ },
+ "version": {
+  "en": "0.1.0",
+  "de": "0.1.0"
+ },
+ "version_date": "2026-10-24",
+ "platforms": [
+  "browser",
+  "windows",
+  "macos",
+  "linux"
+ ],
+ "interfaces": [
+  "gui",
+  "cli"
+ ],
+ "reads": [
+  "DOCX",
+  "XLSX",
+  "PPTX",
+  "ODT",
+  "ODS",
+  "ODP",
+  "HTML",
+  "DWG",
+  "DXF"
+ ],
+ "writes": [
+  "DOCX",
+  "XLSX",
+  "PPTX",
+  "ODT",
+  "ODS",
+  "ODP",
+  "PDF",
+  "HTML",
+  "DocLang"
+ ],
+ "topics": [
+  "cad",
+  "mep",
+  "construction-management"
+ ],
+ "agent": {
+  "level": "none",
+  "route": null,
+  "evidence": null,
+  "note": null
+ },
+ "mcp": [],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

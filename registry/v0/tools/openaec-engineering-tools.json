@@ -1,0 +1,59 @@
+{
+ "id": "openaec-engineering-tools",
+ "aliases": [
+  "openaec-fach-tools-energy-heatloss-geotechniek-pile-plan-fie"
+ ],
+ "name": "OpenAEC engineering tools (Energy, Heatloss, Geotechniek, Pile Plan, Field, Speech, Paint, Office, Books, Y-app)",
+ "name_de": "OpenAEC Fach-Tools (Energy, Heatloss, Geotechniek, Pile Plan, Field, Speech, Paint, Office, Books, Y-app)",
+ "kind": "analysis",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://open-aec.com/"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2026-12-22"
+ },
+ "bench": null,
+ "summary": {
+  "en": "Ten further apps of the OpenAEC ecosystem for energy, heat loss, geotechnics, piles, field inspection and office work. Energy, Heatloss, Geotechniek and Paint have an MCP server.",
+  "de": "Zehn weitere Apps des OpenAEC-Ökosystems für Energie, Heizlast, Geotechnik, Pfähle, Mängelaufnahme und Büro. Energy, Heatloss, Geotechniek und Paint haben einen MCP-Server."
+ },
+ "licence": {
+  "en": "differs by app: LGPL-3.0, MIT, Apache-2.0 or CC BY-SA 4.0; Books: licence not verified",
+  "de": "je App verschieden: LGPL-3.0, MIT, Apache-2.0 oder CC BY-SA 4.0; Books: Lizenz nicht belegt"
+ },
+ "open_source": null,
+ "vendor": "OpenAEC Foundation",
+ "price": {
+  "en": "free",
+  "de": "kostenlos"
+ },
+ "version": null,
+ "version_date": null,
+ "platforms": [],
+ "interfaces": [],
+ "reads": [],
+ "writes": [],
+ "topics": [
+  "ai",
+  "structural",
+  "energy",
+  "infrastructure",
+  "construction-management"
+ ],
+ "agent": {
+  "level": "unknown",
+  "route": null,
+  "evidence": null,
+  "note": null
+ },
+ "mcp": [],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

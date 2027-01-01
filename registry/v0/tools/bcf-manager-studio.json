@@ -1,0 +1,60 @@
+{
+ "id": "bcf-manager-studio",
+ "aliases": [
+  "bcf-manager-studio-open-bim-platform"
+ ],
+ "name": "BCF Manager Studio / Open BIM Platform",
+ "kind": "cde",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://open-aec.com/bcf-manager-studio/",
+  "repo": "https://github.com/OpenAEC-Foundation/openaec-bcf-platform"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2026-12-22"
+ },
+ "bench": null,
+ "summary": {
+  "en": "Platform for managing issues in BCF 2.1, with import and export of .bcfzip. The app BCF Manager Studio is announced.",
+  "de": "Plattform zum Verwalten von Issues in BCF 2.1, mit Import und Export von .bcfzip. Die App BCF Manager Studio ist angekündigt."
+ },
+ "licence": {
+  "en": "MIT (no licence file found, 22 December 2026)",
+  "de": "MIT (keine Lizenzdatei gefunden, 22.12.2026)"
+ },
+ "open_source": null,
+ "vendor": "OpenAEC Foundation",
+ "price": {
+  "en": "free",
+  "de": "kostenlos"
+ },
+ "version": null,
+ "version_date": null,
+ "platforms": [],
+ "interfaces": [],
+ "reads": [
+  "IFC",
+  "BCF"
+ ],
+ "writes": [],
+ "topics": [
+  "bim",
+  "visualization",
+  "collaboration"
+ ],
+ "agent": {
+  "level": "unknown",
+  "route": null,
+  "evidence": null,
+  "note": null
+ },
+ "mcp": [],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

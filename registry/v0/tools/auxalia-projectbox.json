@@ -1,0 +1,72 @@
+{
+ "id": "auxalia-projectbox",
+ "aliases": [
+  "auxalia-revit-projectbox"
+ ],
+ "name": "auxalia Revit ProjectBox",
+ "kind": "bim-authoring",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://auxalia.com/auxalia-revit-projectbox",
+  "docs": "https://docs.auxalia.com/projectBox/updates/update-231026"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2026-12-22"
+ },
+ "bench": null,
+ "summary": {
+  "en": "Revit plugin for MEP design with component families to DIN and NEN and automated modelling tools. Its MCP server lets AI assistants carry out tasks in the model from a chat.",
+  "de": "Revit-Plugin für die TGA-Planung mit Bauteilfamilien nach DIN und NEN und automatisierten Modellierwerkzeugen. Über den MCP-Server führen KI-Assistenten Aufgaben aus dem Chat im Modell aus."
+ },
+ "licence": {
+  "en": "proprietary",
+  "de": "proprietär"
+ },
+ "open_source": false,
+ "vendor": "auxalia",
+ "price": {
+  "en": "ProjectBox on request; MCP 19 EUR per user per month, with \"Revit KI Monthly Update\" 29 EUR, plus VAT",
+  "de": "ProjectBox auf Anfrage; MCP 19 EUR je Nutzer und Monat, mit „Revit KI Monthly Update“ 29 EUR, zzgl. MwSt."
+ },
+ "version": {
+  "en": "1.1.0 (Revit 2027)",
+  "de": "1.1.0 (Revit 2027)"
+ },
+ "version_date": "2026-10-23",
+ "platforms": [
+  "windows"
+ ],
+ "interfaces": [
+  "gui",
+  "mcp",
+  "built-in-assistant"
+ ],
+ "reads": [
+  "RVT",
+  "DWG"
+ ],
+ "writes": [
+  "RVT"
+ ],
+ "topics": [
+  "bim",
+  "cad",
+  "ai",
+  "mep"
+ ],
+ "agent": {
+  "level": "edit",
+  "route": null,
+  "evidence": "declared",
+  "note": null
+ },
+ "mcp": [],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

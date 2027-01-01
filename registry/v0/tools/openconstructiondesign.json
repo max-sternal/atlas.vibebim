@@ -1,0 +1,112 @@
+{
+ "id": "openconstructiondesign",
+ "aliases": [
+  "openconstructiondesign-ddc"
+ ],
+ "name": "OpenConstructionDesign (DDC)",
+ "kind": "bim-authoring",
+ "core": true,
+ "core_group": 1,
+ "links": {
+  "web": "https://github.com/datadrivenconstruction/OpenConstructionDesign",
+  "repo": "https://github.com/datadrivenconstruction/OpenConstructionDesign"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2027-01-01"
+ },
+ "bench": "https://bench.vibebim.org/#tool-openconstructiondesign",
+ "summary": {
+  "en": "CAD and BIM editor in Rust with its own geometry kernel, controlled by AI through chat, MCP or a JSON brief. The browser version has no MCP and no Lua scripting.",
+  "de": "CAD- und BIM-Editor in Rust mit eigenem Geometriekern, den eine KI über Chat, MCP oder JSON-Auftrag steuert. Die Browser-Version hat weder MCP noch Lua-Skripting."
+ },
+ "licence": {
+  "en": "AGPL-3.0",
+  "de": "AGPL-3.0"
+ },
+ "open_source": true,
+ "vendor": "DataDrivenConstruction",
+ "price": {
+  "en": "free",
+  "de": "kostenlos"
+ },
+ "version": {
+  "en": "2.1.4",
+  "de": "2.1.4"
+ },
+ "version_date": "2026-12-28",
+ "platforms": [
+  "linux",
+  "windows",
+  "macos",
+  "browser"
+ ],
+ "interfaces": [
+  "gui",
+  "cli",
+  "mcp",
+  "script-api"
+ ],
+ "reads": [
+  "IFC2X3",
+  "IFC4",
+  "IFC4X3",
+  "DWG/DXF",
+  "IDS"
+ ],
+ "writes": [
+  "IFC2X3",
+  "IFC4",
+  "IFC4X3",
+  ".ddc",
+  "PDF",
+  "SVG",
+  "XLSX",
+  "CSV",
+  "glTF",
+  "STEP",
+  "STL",
+  "OBJ",
+  "3MF",
+  "BCF",
+  "IDS",
+  "gbXML",
+  "IDF"
+ ],
+ "topics": [
+  "bim",
+  "cad",
+  "ai",
+  "infrastructure",
+  "construction-management"
+ ],
+ "agent": {
+  "level": "create",
+  "route": "vendor",
+  "evidence": "declared",
+  "note": null
+ },
+ "mcp": [
+  {
+   "name": "OpenConstructionDesign MCP",
+   "url": "https://github.com/datadrivenconstruction/OpenConstructionDesign",
+   "by": "vendor",
+   "transport": [
+    "streamable-http",
+    "stdio"
+   ],
+   "registry_id": null,
+   "checked": true,
+   "note": {
+    "en": "221 tools in version 2.1.1, 89 of them read-only (stated by the vendor). HTTP on your own computer with a token, or stdio.",
+    "de": "221 Werkzeuge in Version 2.1.1, davon 89 nur lesend (laut Anbieter). HTTP auf dem eigenen Rechner mit Token oder stdio."
+   }
+  }
+ ],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

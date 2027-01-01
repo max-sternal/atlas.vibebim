@@ -1,0 +1,79 @@
+{
+ "id": "opencascade",
+ "aliases": [
+  "open-cascade-technology-occt"
+ ],
+ "name": "Open CASCADE Technology (OCCT)",
+ "kind": "kernel",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://dev.opencascade.org",
+  "repo": "https://github.com/Open-Cascade-SAS/OCCT"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2026-12-22"
+ },
+ "bench": null,
+ "summary": {
+  "en": "Open-source B-Rep kernel (C++), basis of FreeCAD, CadQuery, build123d, Chili3D and many more.",
+  "de": "Open-Source-B-Rep-Kernel (C++), Grundlage von FreeCAD, CadQuery, build123d, Chili3D und vielen anderen."
+ },
+ "licence": {
+  "en": "LGPL-2.1 with exception",
+  "de": "LGPL-2.1 mit Ausnahme"
+ },
+ "open_source": true,
+ "vendor": "Open Cascade SAS",
+ "price": {
+  "en": "free",
+  "de": "kostenlos"
+ },
+ "version": {
+  "en": "8.0.2",
+  "de": "8.0.2"
+ },
+ "version_date": "2026-11-21",
+ "platforms": [
+  "windows",
+  "macos",
+  "linux"
+ ],
+ "interfaces": [
+  "script-api",
+  "plugin-sdk"
+ ],
+ "reads": [
+  "STEP",
+  "IGES",
+  "BREP",
+  "STL",
+  "glTF",
+  "OBJ"
+ ],
+ "writes": [
+  "STEP",
+  "IGES",
+  "BREP",
+  "STL",
+  "glTF",
+  "OBJ"
+ ],
+ "topics": [
+  "cad"
+ ],
+ "agent": {
+  "level": "none",
+  "route": null,
+  "evidence": null,
+  "note": null
+ },
+ "mcp": [],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

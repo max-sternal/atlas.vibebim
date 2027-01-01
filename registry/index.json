@@ -1,0 +1,127 @@
+{
+ "version": "0.16.0",
+ "date": "2027-01-01",
+ "licence": "CC-BY-4.0",
+ "source": "https://atlas.vibebim.org/",
+ "counts": {
+  "tools": 199,
+  "tools_checked": 185,
+  "core": 45,
+  "projects": 43,
+  "datasets": 58,
+  "mcp_servers": 89,
+  "all-tools": 4028,
+  "cad": 73,
+  "gis": 51,
+  "functions": 159,
+  "modelling": 71,
+  "formats": 159,
+  "georeferencing": 69,
+  "exchange": 181,
+  "network": 1228,
+  "organisations": 44,
+  "media": 20,
+  "skills": 59,
+  "benchmarks": 98,
+  "timeline": 185
+ },
+ "files": [
+  {
+   "path": "v0/all-tools.json",
+   "bytes": 443148,
+   "sha256": "c0525c552fd2e1d723596c2dfaec64fbf63e21b2f11a40a63e0dd8d52de3eb3b"
+  },
+  {
+   "path": "v0/all.json",
+   "bytes": 327988,
+   "sha256": "f607c45ede086eb4fba4ee6097f384ff5c484ccc56b419c6b8f752e70434ff1f"
+  },
+  {
+   "path": "v0/benchmarks.json",
+   "bytes": 181762,
+   "sha256": "1d3b9abf4356fb8e558f0cb6616d49b61279aa08cb0f6beffec574b2efd51a24"
+  },
+  {
+   "path": "v0/cad.json",
+   "bytes": 70099,
+   "sha256": "17d519380b6bcc2c1b77b9252505a247935f661a054c2e8f1d32732e8ab46933"
+  },
+  {
+   "path": "v0/datasets.json",
+   "bytes": 45203,
+   "sha256": "5aff097638bb2747e0a7b930e37f4794eea41ccff754d804ad3c63ecdd171148"
+  },
+  {
+   "path": "v0/exchange.json",
+   "bytes": 334560,
+   "sha256": "39afc643a5a2122a6c09a1ba3777f976dba011b62c463a66076702670972dc8a"
+  },
+  {
+   "path": "v0/formats.json",
+   "bytes": 44516,
+   "sha256": "6dd2b0cd40902ea148c5d05691d852cd5a0705093eb31faedd2ae57debe8a24e"
+  },
+  {
+   "path": "v0/functions.json",
+   "bytes": 28406,
+   "sha256": "5ce7ad94f665ef79a1def8ca1b55bcf8bb4af8959c67a43b97c0dcf311a6a93f"
+  },
+  {
+   "path": "v0/georeferencing.json",
+   "bytes": 293958,
+   "sha256": "a878e1978ad0f760975399da4227d1c2a566c9ae814ea6e7e91412a5f213387f"
+  },
+  {
+   "path": "v0/gis.json",
+   "bytes": 44141,
+   "sha256": "2a22b6e5f353f1ffeecf06bcabdb8bc3e18e5dd87abf97e2c8ac72e198ea8811"
+  },
+  {
+   "path": "v0/mcp-servers.json",
+   "bytes": 30732,
+   "sha256": "674c02d2df6c0d8d0fadff77e16f7135ffc7ee7969e5263a7fb85f87a84e3aab"
+  },
+  {
+   "path": "v0/media.json",
+   "bytes": 12790,
+   "sha256": "2e9743aa8a2ba7b807d2cbbb9311c843ee2334a370548ae4bbe1cbe2242dce80"
+  },
+  {
+   "path": "v0/modelling.json",
+   "bytes": 649158,
+   "sha256": "65e77aeb91bb4de58b0f667919e7495a9aec4ac5e8b6f7c579d7097eab9137b4"
+  },
+  {
+   "path": "v0/network.json",
+   "bytes": 61266,
+   "sha256": "0646fbcb703b20fc242e4157a07678e7a6ec0e8cd3e0e8b172e7494313a35933"
+  },
+  {
+   "path": "v0/organisations.json",
+   "bytes": 50237,
+   "sha256": "5f460fa5b8c04c47dca982a684ce6fed1457bc2e043afa32b7bed55bc5ba945b"
+  },
+  {
+   "path": "v0/projects.json",
+   "bytes": 36911,
+   "sha256": "5b4ce273908aefebb0fb9aff7bbe23e97d0e72c8e7749aec6cf16594ff3aada0"
+  },
+  {
+   "path": "v0/skills.json",
+   "bytes": 91930,
+   "sha256": "19f9074cc082162a7ec70b267e91eb840aecbcc3c32279dd46ab04e4dc0f2dc3"
+  },
+  {
+   "path": "v0/timeline.json",
+   "bytes": 31654,
+   "sha256": "c6677b50316526b553a1b0361ba1874a1718b203a554af0d42d7dab1d98bc303"
+  },
+  {
+   "path": "v0/tools.json",
+   "bytes": 246076,
+   "sha256": "ae8afd37105a0f1851a6721c08be800b73a54bcc39df323006f5c1ee56337a9b"
+  }
+ ],
+ "per_tool": "v0/tools/{id}.json",
+ "schema": "v0/schema/tool.schema.json"
+}

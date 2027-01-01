@@ -1,0 +1,90 @@
+{
+ "id": "rvt-rs",
+ "aliases": [],
+ "name": "rvt-rs",
+ "kind": "converter",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://github.com/DrunkOnJava/rvt-rs",
+  "repo": "https://github.com/DrunkOnJava/rvt-rs"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2026-12-27"
+ },
+ "bench": null,
+ "summary": {
+  "en": "Reads Revit files without Revit, in Rust: export to IFC4, glTF and plan SVG, Python bindings, MCP server. Elements are recovered only experimentally or partially, depending on the Revit release.",
+  "de": "Liest Revit-Dateien ohne Revit, in Rust: Export nach IFC4, glTF und Plan-SVG, Python-Bindings, MCP-Server. Elemente werden je nach Revit-Version nur experimentell oder teilweise wiederhergestellt."
+ },
+ "licence": {
+  "en": "Apache-2.0",
+  "de": "Apache-2.0"
+ },
+ "open_source": true,
+ "vendor": null,
+ "price": {
+  "en": "free",
+  "de": "kostenlos"
+ },
+ "version": {
+  "en": "0.31.0",
+  "de": "0.31.0"
+ },
+ "version_date": "2026-12-23",
+ "platforms": [
+  "linux",
+  "windows",
+  "macos"
+ ],
+ "interfaces": [
+  "cli",
+  "script-api",
+  "mcp"
+ ],
+ "reads": [
+  "RVT",
+  "RFA",
+  "RTE",
+  "RFT"
+ ],
+ "writes": [
+  "IFC4",
+  "glTF",
+  "SVG",
+  "CSV"
+ ],
+ "topics": [
+  "bim",
+  "construction-management"
+ ],
+ "agent": {
+  "level": "read",
+  "route": "vendor",
+  "evidence": "declared",
+  "note": null
+ },
+ "mcp": [
+  {
+   "name": "rvt-rs-mcp",
+   "url": "https://github.com/DrunkOnJava/rvt-rs/blob/main/docs/mcp.md",
+   "by": "vendor",
+   "transport": [
+    "stdio"
+   ],
+   "registry_id": null,
+   "checked": true,
+   "note": {
+    "en": "Local and read-only; writes only the requested exports (IFC, glTF).",
+    "de": "Lokal und nur lesend; schreibt nur die angeforderten Exporte (IFC, glTF)."
+   }
+  }
+ ],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

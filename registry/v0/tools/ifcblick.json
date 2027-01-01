@@ -1,0 +1,64 @@
+{
+ "id": "ifcblick",
+ "aliases": [],
+ "name": "ifcblick",
+ "kind": "analysis",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://ifcblick.de/"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2026-12-23"
+ },
+ "bench": null,
+ "summary": {
+  "en": "Web app in German that evaluates an IFC model: quantities for facade, roof, windows and doors, a list of defects and a 3D view. Exports to Excel; no sign-in.",
+  "de": "Web-App auf Deutsch, die ein IFC-Modell auswertet: Mengen für Fassade, Dach, Fenster und Türen, eine Mängelliste und eine 3D-Ansicht. Export nach Excel; ohne Anmeldung."
+ },
+ "licence": {
+  "en": "unknown (free, source code not stated)",
+  "de": "unbekannt (kostenlos, Quellcode nicht genannt)"
+ },
+ "open_source": false,
+ "vendor": "Kathrin Wozniak",
+ "price": {
+  "en": "free",
+  "de": "kostenlos"
+ },
+ "version": null,
+ "version_date": null,
+ "platforms": [
+  "browser"
+ ],
+ "interfaces": [
+  "gui"
+ ],
+ "reads": [
+  "IFC2X3",
+  "IFC4"
+ ],
+ "writes": [
+  "XLSX",
+  "CSV"
+ ],
+ "topics": [
+  "bim",
+  "cost",
+  "visualization"
+ ],
+ "agent": {
+  "level": "none",
+  "route": null,
+  "evidence": null,
+  "note": null
+ },
+ "mcp": [],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "id": "twb",
+ "aliases": [
+  "grafitt-twb"
+ ],
+ "name": "TWB – Thin-walled Blueprints (TWB Architect, SDK)",
+ "kind": "bim-authoring",
+ "core": true,
+ "core_group": 4,
+ "links": {
+  "web": "https://twb.dk/",
+  "docs": "https://twb.dk/docs/"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2026-12-22"
+ },
+ "bench": null,
+ "summary": {
+  "en": "Design-to-build SDK and browser modeller. A building consists of surfaces with a build-up and edges with a joint detail; studs, sheets, quantities, cutting plans and IFC 4 come from them.",
+  "de": "Design-to-Build-SDK und Browser-Modellierer. Ein Gebäude besteht aus Flächen mit Aufbau und Kanten mit Fügedetail; daraus entstehen Ständerwerk, Platten, Mengen, Zuschnitt und IFC 4."
+ },
+ "licence": {
+  "en": "Data model CC BY 4.0; engine and SDK proprietary",
+  "de": "Datenmodell CC BY 4.0; Engine und SDK proprietär"
+ },
+ "open_source": false,
+ "vendor": "TWB ApS",
+ "price": {
+  "en": "Community: first 500 seats free for 12 months, then 19 EUR/month excl. VAT, one house up to 300 m²; SDK on request",
+  "de": "Community: erste 500 Plätze 12 Monate kostenlos, dann 19 EUR/Monat zzgl. MwSt., ein Haus bis 300 m²; SDK auf Anfrage"
+ },
+ "version": {
+  "en": "Ontology 0.3.0 (working draft)",
+  "de": "Ontologie 0.3.0 (Arbeitsentwurf)"
+ },
+ "version_date": null,
+ "platforms": [
+  "browser",
+  "server"
+ ],
+ "interfaces": [
+  "gui",
+  "sdk",
+  "mcp"
+ ],
+ "reads": [
+  "sketch or drawing",
+  "IFC (according to the ontology)"
+ ],
+ "writes": [
+  "IFC4",
+  "BTLx",
+  "XLSX",
+  "PDF",
+  ".twbz (JSON-LD)"
+ ],
+ "topics": [
+  "bim",
+  "ai",
+  "cost"
+ ],
+ "agent": {
+  "level": "unknown",
+  "route": null,
+  "evidence": null,
+  "note": null
+ },
+ "mcp": [
+  {
+   "name": "TWB MCP tools (SDK)",
+   "name_de": "TWB MCP-Tools (SDK)",
+   "url": "https://twb.dk/docs/",
+   "by": "vendor",
+   "transport": [],
+   "registry_id": null,
+   "checked": false,
+   "note": {
+    "en": "Only in the SDK for licensees; no public endpoint found.",
+    "de": "Nur im SDK für Lizenznehmer; kein öffentlicher Endpunkt gefunden."
+   }
+  }
+ ],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

@@ -1,0 +1,186 @@
+﻿id,name,name_de,kind,core,version_en,version_de,last_activity,date
+cadcraft,CADCraft (ArtCraft),,cad,no,0.22.1 (Cargo),0.22.1 (Cargo),2027-01-01,
+bimcraft-ipedrax,BIMCraft (IPedrax),,bim-authoring,yes,1.0.0,1.0.0,,2026-12-31
+brepjs,brepjs,,code-cad,no,20.34.12,20.34.12,,2026-12-31
+brepkit,brepkit,,kernel,no,4.13.1,4.13.1,,2026-12-31
+dataregium,Dataregium (OpenCDE server),Dataregium (OpenCDE-Server),cde,yes,0.5.9,0.5.9,,2026-12-31
+ifc-lite,IFClite (ifc-lite),,data-engine,yes,'@ifc-lite/mcp 0.46.0 / cli 0.60.0 / wasm 20.0.0,'@ifc-lite/mcp 0.46.0 / cli 0.60.0 / wasm 20.0.0,,2026-12-31
+occt-wasm,occt-wasm,,kernel,no,5.32.0,5.32.0,,2026-12-31
+rodeo,Rodeo,,bim-authoring,no,Desktop 0.11.0,Desktop 0.11.0,,2026-12-31
+solidcraft,SolidCraft,,cad,no,0.79.0,0.79.0,,2026-12-31
+springrep,springrep,,kernel,no,2.7.0,2.7.0,,2026-12-31
+text-to-cad,text-to-cad (earthtojake),,ai-agent,no,cad 0.11.32,cad 0.11.32,,2026-12-31
+that-open-platform,That Open Platform,,cde,no,CLI/MCP @thatopen/services 0.37.9,CLI/MCP @thatopen/services 0.37.9,,2026-12-31
+zoo-design-studio,Zoo Design Studio / KCL,,code-cad,no,kcl-lib 0.2.204,kcl-lib 0.2.204,,2026-12-31
+dabblecad,DabbleCAD,,cad,no,2.14.0,2.14.0,,2026-12-30
+dragonfly,Dragonfly / Ladybug Tools,,bim-authoring,yes,dragonfly-core 1.77.53,dragonfly-core 1.77.53,,2026-12-30
+freecad-addon-manager,FreeCAD Addon Manager (Index FreeCAD/Addons),,marketplace,no,,,2026-12-30,
+mesh2cad,mesh2cad,,converter,no,0.44.0,0.44.0,,2026-12-30
+mitcad,MitCad,,cad,no,0.99.0,0.99.0,,2026-12-30
+mutinybim,MutinyBIM,,bim-authoring,yes,0.2.648,0.2.648,,2026-12-30
+open-infra-studio,Open Infra Studio,,bim-authoring,yes,2026.53.3,2026.53.3,,2026-12-30
+openconstructionerp,OpenConstructionERP,,data-engine,no,21.3.0,21.3.0,,2026-12-30
+opentakeoff,OpenTakeoff,,analysis,yes,App v1.0.73 / opentakeoff-mcp 1.0.2,App v1.0.73 / opentakeoff-mcp 1.0.2,,2026-12-30
+partbuddy,PartBuddy,,cad,no,0.3.19,0.3.19,,2026-12-30
+spacetope,spacetope,,analysis,no,0.0.1,0.0.1,2026-12-30,
+bob,Bob (bndrwe),,code-cad,no,1.4,1.4,,2026-12-29
+ifcsheet,IfcSheet,,viewer,yes,no release (as of 21 December 2026),kein Release (Stand 21.12.2026),2026-12-29,
+motif-proto,motif-proto,,data-engine,no,,,2026-12-29,
+open-calc-studio,Open Calc Studio,,other,no,2026.53.0,2026.53.0,,2026-12-29
+popkern,popkern,,kernel,no,,,2026-12-29,
+rustgis,RustGIS,,analysis,no,0.14.0,0.14.0,,2026-12-29
+sculta,Sculta (formerly Forma),Sculta (früher Forma),code-cad,no,0.6.0,0.6.0,,2026-12-29
+sketchpad-3d-mcp,Sketchpad 3D MCP,,code-cad,no,1.2.0,1.2.0,,2026-12-29
+solidfunc,solidfunc,,code-cad,no,0.4.0,0.4.0,,2026-12-29
+syntopy,Syntopy,,analysis,yes,TopologicPy 0.9.98,TopologicPy 0.9.98,,2026-12-29
+topologicpy,TopologicPy,,analysis,no,0.9.98,0.9.98,,2026-12-29
+truck,Truck,,kernel,no,truck-modeling 0.7.0 / truck-shapeops 0.5.0,truck-modeling 0.7.0 / truck-shapeops 0.5.0,,2026-12-29
+3d-new-era,3d-new-era-ai,,bim-authoring,yes,3.14.0,3.14.0,,2026-12-28
+bimcraft,BIMCraft,,bim-authoring,yes,0.17.0,0.17.0,,2026-12-28
+build123d-mcp,build123d-mcp,,ai-agent,no,0.3.96,0.3.96,,2026-12-28
+materializr,Materializr,,cad,no,1.8.1,1.8.1,,2026-12-28
+open-3d-viewer-studio,Open 3D Viewer Studio (Open BIM Suite),,viewer,no,2026.53.4,2026.53.4,,2026-12-28
+open-bim-suite,"Open BIM Suite (incl. Open BIM Modeller, Open BIM Validator)","Open BIM Suite (inkl. Open BIM Modeller, Open BIM Validator)",bim-authoring,yes,2026.53.4,2026.53.4,,2026-12-28
+open-cad-studio,Open CAD Studio,,cad,no,2026.53,2026.53,,2026-12-28
+open-pdf-studio,Open PDF Studio,,viewer,no,v2026.52.8,v2026.52.8,,2026-12-28
+open-planner-studio,Open Planner Studio,,other,no,2026.53.0,2026.53.0,,2026-12-28
+open-pointcloud-studio,Open Pointcloud Studio,,viewer,no,2026.53.0,2026.53.0,,2026-12-28
+openconstructiondesign,OpenConstructionDesign (DDC),,bim-authoring,yes,2.1.4,2.1.4,,2026-12-28
+rvt-mcp,rvt-mcp (bimwright),,ai-agent,no,v2.6.2,v2.6.2,,2026-12-28
+commonplace-kernel,Commonplace kernel,,kernel,no,0.2.0,0.2.0,,2026-12-27
+constructcraft,ConstructCraft,,bim-authoring,yes,0.18.1,0.18.1,,2026-12-27
+fluidcad,FluidCAD,,code-cad,no,0.4.0,0.4.0,,2026-12-26
+ifchopper,IfcHopper,,bim-authoring,no,1.2.0,1.2.0,,2026-12-26
+monty-ifc-viewer,Monty IFC Viewer,,viewer,no,1.0.3,1.0.3,,2026-12-26
+open-calcsheet-studio,Open CalcSheet Studio,,analysis,no,2026.52.1,2026.52.1,,2026-12-26
+qymcad,QymCAD,,cad,no,0.2.1-dev,0.2.1-dev,,2026-12-26
+arch3d,Arch3D,,bim-authoring,yes,0.2.2,0.2.2,,2026-12-24
+lapin,Lapin,,bim-authoring,yes,0.1.4048,0.1.4048,,2026-12-24
+open-frame-studio,Open Frame Studio,,bim-authoring,yes,v2026.52.10,v2026.52.10,,2026-12-24
+aec-model-bridge,AEC Model Bridge,,ai-agent,no,1.6.5,1.6.5,,2026-12-23
+rvt-rs,rvt-rs,,converter,no,0.31.0,0.31.0,,2026-12-23
+torchcad,TorchCAD,,kernel,no,0.1.0,0.1.0,,2026-12-23
+arris,arris,,kernel,no,0.15.0,0.15.0,,2026-12-22
+craft-anything,Craft Anything,,other,no,,,2026-12-22,
+claude-3d-builds,Claude 3D Builds,,cad,no,Beta,Beta,,2026-12-21
+physcad,PhysCAD,,cad,no,0.9.43,0.9.43,,2026-12-21
+tellus-fem,Tellus 2D / Tellus3D,,analysis,no,2D 0.1.4; 3D 0.2.2 (Academic 0.2.1a),2D 0.1.4; 3D 0.2.2 (Academic 0.2.1a),,2026-12-21
+crayon-rhino,Crayon (Rhino Sketching Tool),,ai-agent,no,0.5.0,0.5.0,,2026-12-19
+nvidia-usd-brep,NVIDIA USD BRep (SMLib),,kernel,no,2.0.0,2.0.0,,2026-12-19
+bhom,BHoM (Buildings and Habitats object Model),,converter,no,10.0.0-beta.0 (NuGet),10.0.0-beta.0 (NuGet),,2026-12-18
+build123d,build123d,,code-cad,no,0.15.0,0.15.0,,2026-12-18
+idfkit,idfkit + idfkit-mcp + Shoebox,,analysis,yes,idfkit 1.4.1 / idfkit-mcp 0.12.1,idfkit 1.4.1 / idfkit-mcp 0.12.1,,2026-12-18
+ingetrazo,IngeTrazo,,bim-authoring,yes,0.6.6,0.6.6,,2026-12-18
+open-bim-studio,Open BIM Studio,,bim-authoring,yes,2026.51.0,2026.51.0,,2026-12-18
+openaec-engineering-tools,"OpenAEC engineering tools (Energy, Heatloss, Geotechniek, Pile Plan, Field, Speech, Paint, Office, Books, Y-app)","OpenAEC Fach-Tools (Energy, Heatloss, Geotechniek, Pile Plan, Field, Speech, Paint, Office, Books, Y-app)",analysis,no,,,2026-12-18,
+sand3d,sand3d,,code-cad,no,1.8.0,1.8.0,,2026-12-18
+next-brep,next.BREP (BREP / BREP_kernel),,cad,no,0.43.0 (BREP) / 0.40.0 (BREP_kernel),0.43.0 (BREP) / 0.40.0 (BREP_kernel),,2026-12-17
+classcad-mcp,ClassCAD / smlibpy MCP,,code-cad,no,'@classcad/mcp 0.7.2; smlibpy 0.6.2,'@classcad/mcp 0.7.2; smlibpy 0.6.2,,2026-12-16
+hestia,Hestia,,bim-authoring,yes,0.2.9,0.2.9,,2026-12-16
+union,UNION (unionbim),,bim-authoring,yes,1.0.0-beta.2.33,1.0.0-beta.2.33,,2026-12-16
+openarch,OpenArch BIM,,bim-authoring,yes,0.1.0-alpha.1,0.1.0-alpha.1,,2026-12-15
+that-open-revit-plugin,That Open Revit plugin,That Open Revit-Plugin,cde,no,add-in 1.3.1 or later required,Add-in ab 1.3.1 nötig,2026-12-15,
+ifccad-ifcx,IFCCAD / IFCX,,data-engine,no,2026.51.0 (alpha; profile 0.15),2026.51.0 (Alpha; Profil 0.15),,2026-12-14
+revit-model-mcp,revit-model-mcp,,ai-agent,no,3.2.0,3.2.0,,2026-12-14
+claykit,claykit,,code-cad,no,0.1.3,0.1.3,,2026-12-10
+ifc-checker,IFC Checker (ifcchecker.com),,analysis,no,,,2026-12-09,
+manifold,Manifold / ManifoldCAD,,kernel,no,4.0.0,4.0.0,,2026-12-09
+opengeometry,OpenGeometry,,kernel,no,3.1.0,3.1.0,,2026-12-09
+pliera,Pliera (NeoBIM),,bim-authoring,no,,,2026-12-08,
+qonic,Qonic,,bim-authoring,yes,December 2026 release,Dezember-Release 2026,,2026-12-08
+that-open-engine,That Open Engine (components/fragments/web-ifc),,data-engine,no,components 3.6.1 / components-front 3.6.2 / fragments 3.6.2 / web-ifc 0.0.81 / ui 3.4.36,components 3.6.1 / components-front 3.6.2 / fragments 3.6.2 / web-ifc 0.0.81 / ui 3.4.36,,2026-12-08
+tripo-ai,"Tripo AI (Tripo Studio, H models, Polipop)","Tripo AI (Tripo Studio, H-Modelle, Polipop)",ai-agent,no,H3.5,H3.5,,2026-12-08
+cad-ai-agent,cad-ai-agent (cad-dxf-agent),,ai-agent,no,v1.0.0,v1.0.0,,2026-12-06
+cue,Cue (QAECY),,data-engine,yes,"CLI 1.0.1, SDK 0.1.1","CLI 1.0.1, SDK 0.1.1",,2026-12-06
+archilogic-mcp-server,Archilogic MCP Server,,ai-agent,no,floor-plan-sdk 5.7.1 (npm),floor-plan-sdk 5.7.1 (npm),,2026-12-04
+autodesk-marketplace,Autodesk Design and Make Marketplace (ex App Store),,marketplace,no,,,2026-12-04,
+blender-extensions,Blender Extensions,,marketplace,no,,,2026-12-04,
+ifc2graph,ifc2graph,,converter,no,0.2.0,0.2.0,2026-12-04,
+paramacraft,ParamaCraft (Web + Studio),,cad,no,,,2026-12-04,
+aircad,Aircad,,cad,no,,,2026-12-03,
+freecad,FreeCAD 26.3 (BIM Workbench),,bim-authoring,yes,26.3,26.3,,2026-12-03
+stepcad,StepCAD,,converter,no,,,2026-12-03,
+fundacad,FundaCAD,,cad,no,v1.0.739 (Beta); FundaCAD 2.0.0-rc.1 (release candidate),v1.0.739 (Beta); FundaCAD 2.0.0-rc.1 (Release-Kandidat),,2026-12-02
+tekla-structures,Tekla Structures 2026,,bim-authoring,yes,2026 SP4,2026 SP4,2026-12-02,
+sketchup,Trimble SketchUp 2027,,bim-authoring,yes,2027.0.3 (27.0.300),2027.0.3 (27.0.300),,2026-12-02
+webcad,WebCAD (Romblad CAD & BIM),,bim-authoring,yes,,,2026-12-01,
+moddl,moddl,,bim-authoring,no,Beta,Beta,2026-12,
+road-to-bim-ifc-viewer,Road to BIM IFC Viewer,,viewer,no,,,2026-12,
+sketchup-extension-warehouse,SketchUp Extension Warehouse,,marketplace,no,,,2026-12,
+twb,"TWB – Thin-walled Blueprints (TWB Architect, SDK)",,bim-authoring,yes,Ontology 0.3.0 (working draft),Ontologie 0.3.0 (Arbeitsentwurf),2026-12,
+soma-cadquery-agent-harness,SOMA (CadQuery agent harness),SOMA (CadQuery-Agent-Harness),ai-agent,no,1.1.0,1.1.0,,2026-11-29
+creabim,CreaBIM,,bim-authoring,yes,1.2.1,1.2.1,,2026-11-28
+aibimtool,AIBIMTool,,ai-agent,yes,,,2026-11-26,
+lapin-extensions-store,Lapin Extensions Store,,marketplace,no,,,2026-11-26,
+geogram,Geogram,,kernel,no,1.10.2,1.10.2,,2026-11-25
+cartes,Cartes,,bim-authoring,yes,,,2026-11-24,
+vectorworks,Vectorworks 2027,,bim-authoring,no,2027,2027,2026-11-24,
+bimifc,bimifc,,viewer,no,bimifc-parser 0.3.1,bimifc-parser 0.3.1,,2026-11-23
+horizun-revit-mcp,Horizun Revit MCP,,ai-agent,no,v6.0.0 (Community); Pro 6.0.11,v6.0.0 (Community); Pro 6.0.11,,2026-11-22
+cadquader,CADQuader,,converter,no,Beta 2026.19 (27 November 2026),Beta 2026.19 (27.11.2026),2026-11-21,
+opencascade,Open CASCADE Technology (OCCT),,kernel,no,8.0.2,8.0.2,,2026-11-21
+nonica-ai-connector,NonicaTab A.I. Connector for Revit,,ai-agent,no,,,2026-11-20,
+motif-api,Motif API (Management REST + Data gRPC),,bim-authoring,no,motif.api.v1,motif.api.v1,,2026-11-19
+microstation-openbuildings,Bentley MicroStation 2026 / OpenBuildings,,bim-authoring,yes,MicroStation 2026.2,MicroStation 2026.2,2026-11-18,
+mabna,Mabna,,bim-authoring,no,,,2026-11-18,
+nomic,Nomic Drafts (Nomic Platform),,ai-agent,no,,,,2026-11-18
+acis,ACIS / Spatial 3D Modeling,,kernel,no,Release 2027 1.0,Release 2027 1.0,,2026-11-17
+dreambim,Dream BIM (DreamBIM),,bim-authoring,yes,0.1.0,0.1.0,2026-11-17,
+pascal-editor,Pascal Editor,,bim-authoring,yes,'@pascal-app/cli/core/mcp 1.1.6,'@pascal-app/cli/core/mcp 1.1.6,,2026-11-17
+speckle,Speckle,,cde,yes,specklepy 2026.9.3 (platform v3),specklepy 2026.9.3 (Plattform v3),,2026-11-16
+ha-spatial,Spatial (ha-spatial),,other,no,0.2.0,0.2.0,,2026-11-15
+beegraphy,BeeGraphy,,cad,no,,,,2026-11-12
+revit,Autodesk Revit 2027,,bim-authoring,yes,2027.4,2027.4,2026-11-10,
+bricscad-bim,BricsCAD BIM V27,,bim-authoring,no,V27.1.06,V27.1.06,2026-11-10,
+floorkit,Floorkit (Ploterr),,bim-authoring,yes,'@opengeometry/floorkit 2.0.0,'@opengeometry/floorkit 2.0.0,,2026-11-10
+bimopen,BIMopen,,bim-authoring,yes,0.1.0-alpha.8,0.1.0-alpha.8,,2026-11-09
+trimble-assist,Trimble Assist (+ Agent Studio),,ai-agent,no,,,2026-11-09,
+trimble-connect,Trimble Connect,,cde,yes,,,2026-11-09,
+qonic-api,Qonic API,,bim-authoring,no,,,2026-11-05,
+bim-permit,BIM.permit (VSK Software),,analysis,no,,,2026-11-03,
+onshape,PTC Onshape (+ Onshape Labs MCP server),PTC Onshape (+ Onshape Labs MCP-Server),cad,no,Continuous release (cloud),Laufende Aktualisierung (Cloud),2026-11,
+chili3d,Chili3D,,cad,no,0.8.0,0.8.0,,2026-10-30
+solidcore,solidcore,,kernel,no,1.0.1 (API experimental),1.0.1 (API experimentell),,2026-10-30
+sindricad,SindriCAD,,cad,no,rolling beta (last named version 0.1.274),rollierende Beta (letzter benannter Stand 0.1.274),,2026-10-29
+snaptrude,Snaptrude (+ Snaptrude Agent),,ai-agent,no,Snaptrude Agent,Snaptrude Agent,,2026-10-29
+aibimtool-mcp,AIBIMTool MCP Server (aibimtool-mcp),,ai-agent,no,0.1.2 (npm); skills repo 0.2.0,0.1.2 (npm); Skills-Repo 0.2.0,,2026-10-28
+allplan,Allplan (Allplan Max 2027),,bim-authoring,no,2027 (Allplan Max 2027),2027 (Allplan Max 2027),,2026-10-28
+rhino,McNeel Rhino 9 + Grasshopper 2,,cad,no,9,9,,2026-10-28
+milleleaf,Milleleaf (office tool and craft apps in the browser),Milleleaf (Office-Werkzeug und Craft-Apps im Browser),other,no,0.1.0,0.1.0,,2026-10-24
+auxalia-projectbox,auxalia Revit ProjectBox,,bim-authoring,no,1.1.0 (Revit 2027),1.1.0 (Revit 2027),,2026-10-23
+lapin-browser,Lapin Browser (hldrjnr fork),Lapin Browser (hldrjnr-Fork),bim-authoring,no,21 October 2026 (fork of ifc-lite; frozen),21.10.2026 (Fork von ifc-lite; eingefroren),2026-10-21,
+blender-bonsai,Blender + Bonsai,,bim-authoring,yes,Bonsai 0.9.0post1 (0.9.1 as alpha builds),Bonsai 0.9.0post1 (0.9.1 als Alpha-Builds),,2026-10-15
+ifcopenshell,IfcOpenShell,,data-engine,no,0.9.0.post1,0.9.0.post1,,2026-10-15
+archicad,Graphisoft Archicad 30,,bim-authoring,yes,30,30,2026-10-13,
+keystone,Keystone (Milleleaf),,analysis,no,,,2026-10-13,
+bcf-manager-studio,BCF Manager Studio / Open BIM Platform,,cde,no,,,2026-09-22,
+forma,Autodesk Forma,,bim-authoring,yes,,,2026-09-16,
+libigl,libigl,,kernel,no,2.6.4,2.6.4,,2026-09-15
+endra,Endra,,bim-authoring,no,,,2026-09-14,
+motif-design,Motif Design,,bim-authoring,no,Motif Design v1 (Launch),Motif Design v1 (Launch),,2026-09-08
+ifc2lbd-neo,IFC2LBD-Neo,,converter,no,0.7.4,0.7.4,,2026-09-06
+cgal,CGAL,,kernel,no,6.2.1,6.2.1,,2026-09-04
+massing,Massing,,bim-authoring,yes,0.3.1133,0.3.1133,,2026-09-01
+oda-sdks,Open Design Alliance (ODA) SDKs + MCP Servers,,converter,no,ODA MCP Servers (available),ODA MCP Servers (verfügbar),2026-09,
+parasolid,Parasolid,,kernel,no,V39.0,V39.0,,2026-08-25
+cae-agent-hub,CAE Agent Hub,,ai-agent,no,1.0.2,1.0.2,,2026-08-22
+ifc-georeferencer,IFC Georeferencer,,converter,no,1.0.2 (package.json),1.0.2 (package.json),2026-08-22,
+partmode,PartMode,,cad,no,8.0.0,8.0.0,2026-08-18,
+bhom-motif-toolkit,BHoM Motif_Toolkit,,converter,no,,,2026-08-07,
+arcol,Arcol,,bim-authoring,no,,,2026-08,
+xbim,xBIM Toolkit (Xbim.Essentials),,data-engine,no,6.1.605,6.1.605,,2026-07-15
+forgecad,ForgeCAD,,code-cad,no,0.13.0,0.13.0,,2026-07-05
+solidworks,SOLIDWORKS AI (R2026x),,cad,no,R2026x FD03 (successor: SOLIDWORKS 2027),R2026x FD03 (Nachfolger: SOLIDWORKS 2027),,2026-07
+cadquery,CadQuery,,code-cad,no,2.8.0,2.8.0,,2026-06-21
+bluebeam-revu,Bluebeam Revu (Bluebeam Max),,cde,no,,,2026-06-18,
+cadam,Adam / CADAM,,ai-agent,no,0.3.0,0.3.0,,2026-06-17
+hypar,Hypar,,bim-authoring,no,,,2026-04-28,
+okpy-agent,OkPy Agent (Orkestra),,ai-agent,no,,,2026-04-08,
+autom8labs,AUTOM8LABS MCP Connector for Revit,,ai-agent,no,,,2026-03-19,
+mcp-servers-for-revit,mcp-servers-for-revit,,ai-agent,no,v1.0.0,v1.0.0,,2026-02-26
+fornjot,Fornjot,,kernel,no,0.49.0,0.49.0,,2024-03-21
+opencascade-js,opencascade.js,,kernel,no,1.1.1 (stable) / 2.0.0-beta.b5ff984,1.1.1 (stable) / 2.0.0-beta.b5ff984,,2023-03-23
+dataspatium,Dataspatium,,other,no,,,,
+ifcblick,ifcblick,,analysis,no,,,,
+nasscad,NASSCAD,,cad,no,4.7.0,4.7.0,,
+prusa-mcp,Prusa MCP,,ai-agent,no,Beta,Beta,,

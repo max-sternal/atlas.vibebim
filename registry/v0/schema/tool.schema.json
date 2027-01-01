@@ -1,0 +1,51 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://atlas.vibebim.org/registry/v0/schema/tool.schema.json",
+ "title": "VibeBIMAtlas tool",
+ "type": "object",
+ "required": ["id", "name", "kind", "core", "links", "check"],
+ "properties": {
+  "id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9.-]*$", "description": "Stable public id, never reused"},
+  "aliases": {"type": "array", "items": {"type": "string"}},
+  "name": {"type": "string"},
+  "name_de": {"type": "string", "description": "German name, only where it differs"},
+  "kind": {"enum": ["bim-authoring", "cad", "code-cad", "ai-agent", "data-engine", "viewer", "analysis", "kernel", "cde", "converter", "marketplace", "other"]},
+  "core": {"type": "boolean", "description": "Part of the VibeBIMBench core selection"},
+  "core_group": {"type": ["integer", "null"]},
+  "links": {"type": "object", "additionalProperties": {"type": "string", "format": "uri"}},
+  "check": {"type": "object", "required": ["status", "date"], "properties": {"status": {"enum": ["checked", "unverified"]}, "date": {"type": "string", "format": "date"}}},
+  "bench": {"type": ["string", "null"], "description": "Page with measured results, if any"},
+  "summary": {"$ref": "#/$defs/text"},
+  "licence": {"$ref": "#/$defs/text"},
+  "open_source": {"type": ["boolean", "null"], "description": "null: mixed, contradictory or not stated"},
+  "vendor": {"type": ["string", "null"]},
+  "price": {"$ref": "#/$defs/text"},
+  "version": {"$ref": "#/$defs/text"},
+  "version_date": {"type": ["string", "null"]},
+  "platforms": {"type": "array", "items": {"type": "string"}},
+  "interfaces": {"type": "array", "items": {"enum": ["gui", "mcp", "script-api", "cli", "plugin-sdk", "rest", "built-in-assistant", "sdk", "grpc"]}},
+  "reads": {"type": "array", "items": {"type": "string"}},
+  "writes": {"type": "array", "items": {"type": "string"}},
+  "topics": {"type": "array", "items": {"type": "string"}},
+  "agent": {
+   "type": "object",
+   "required": ["level", "route", "evidence"],
+   "properties": {
+    "level": {"enum": ["none", "read", "propose", "edit", "create", "unknown"], "description": "Highest level an outside AI agent is documented to reach"},
+    "route": {"enum": ["vendor", "community", null], "description": "Who provides the access"},
+    "evidence": {"enum": ["declared", "measured", null]},
+    "note": {"$ref": "#/$defs/text"}
+   }
+  },
+  "mcp": {"type": "array", "items": {
+   "type": "object",
+   "required": ["name", "url", "by", "transport", "checked"],
+   "properties": {
+    "name": {"type": "string"}, "name_de": {"type": "string", "description": "German name, only where it differs"}, "url": {"type": "string"}, "by": {"enum": ["vendor", "community"]},
+    "transport": {"type": "array", "items": {"enum": ["stdio", "streamable-http", "sse", "ws"]}},
+    "registry_id": {"type": ["string", "null"], "description": "Id in the official MCP Registry"},
+    "checked": {"type": "boolean"}, "note": {"$ref": "#/$defs/text"}
+   }}}
+ },
+ "$defs": {"text": {"type": ["object", "null"], "required": ["en", "de"], "properties": {"en": {"type": ["string", "null"]}, "de": {"type": ["string", "null"]}}}}
+}

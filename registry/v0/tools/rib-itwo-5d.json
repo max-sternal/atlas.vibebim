@@ -1,0 +1,25 @@
+{
+ "id": "rib-itwo-5d",
+ "aliases": [
+  "rib-itwo-5d-2026"
+ ],
+ "name": "RIB iTWO 5D 2026",
+ "kind": "analysis",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://www.rib-software.com/de/rib-bim-5d-software",
+  "docs": "https://ribcx.atlassian.net/wiki/spaces/cxKB/pages/23201089/REST"
+ },
+ "check": {
+  "status": "unverified",
+  "date": "2026-12-22"
+ },
+ "bench": null,
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

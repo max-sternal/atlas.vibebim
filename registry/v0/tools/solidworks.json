@@ -1,0 +1,74 @@
+{
+ "id": "solidworks",
+ "aliases": [
+  "solidworks-ai-r2026x"
+ ],
+ "name": "SOLIDWORKS AI (R2026x)",
+ "kind": "cad",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://www.solidworks.com/de/product/solidworks-design/ai-overview"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2026-12-22"
+ },
+ "bench": null,
+ "summary": {
+  "en": "CAD with AI functions in R2026x (FD03): macros from natural language, AI-assisted selection and conversion of imported geometry into editable features.",
+  "de": "CAD mit KI-Funktionen in R2026x (FD03): Makros aus natürlicher Sprache, KI-gestützte Auswahl und Umwandlung importierter Geometrie in editierbare Features."
+ },
+ "licence": {
+  "en": "proprietary",
+  "de": "proprietär"
+ },
+ "open_source": false,
+ "vendor": "Dassault Systèmes SOLIDWORKS",
+ "price": {
+  "en": "Purchase or subscription",
+  "de": "Kauf/Abo"
+ },
+ "version": {
+  "en": "R2026x FD03 (successor: SOLIDWORKS 2027)",
+  "de": "R2026x FD03 (Nachfolger: SOLIDWORKS 2027)"
+ },
+ "version_date": "2026-07",
+ "platforms": [
+  "windows",
+  "cloud"
+ ],
+ "interfaces": [
+  "gui",
+  "script-api",
+  "built-in-assistant"
+ ],
+ "reads": [
+  "STEP",
+  "IGES",
+  "Parasolid"
+ ],
+ "writes": [
+  "STEP",
+  "IGES",
+  "Parasolid",
+  "STL"
+ ],
+ "topics": [
+  "cad",
+  "ai"
+ ],
+ "agent": {
+  "level": "edit",
+  "route": null,
+  "evidence": "declared",
+  "note": null
+ },
+ "mcp": [],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

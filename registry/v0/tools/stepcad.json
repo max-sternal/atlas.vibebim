@@ -1,0 +1,68 @@
+{
+ "id": "stepcad",
+ "aliases": [],
+ "name": "StepCAD",
+ "kind": "converter",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://ghadinehme.com/stepcad.github.io/",
+  "repo": "https://github.com/ghadinehme/StepCAD"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2026-12-22"
+ },
+ "bench": null,
+ "summary": {
+  "en": "Research code from MIT (NeurIPS 2026) that recovers an editable CadQuery program from a 3D mesh. A small language model writes it step by step, a search then improves it.",
+  "de": "Forschungscode vom MIT (NeurIPS 2026), der aus einem 3D-Mesh ein editierbares CadQuery-Programm zurückgewinnt. Ein kleines Sprachmodell schreibt es Schritt für Schritt, danach verbessert es eine Suche."
+ },
+ "licence": {
+  "en": "Code: no licence file found (22 December 2026); weights Apache-2.0; dataset ARCADE CC BY 4.0",
+  "de": "Code: keine Lizenzdatei gefunden (22.12.2026); Gewichte Apache-2.0; Datensatz ARCADE CC BY 4.0"
+ },
+ "open_source": null,
+ "vendor": "MIT DeCoDE Lab",
+ "price": {
+  "en": "free",
+  "de": "kostenlos"
+ },
+ "version": null,
+ "version_date": null,
+ "platforms": [
+  "linux"
+ ],
+ "interfaces": [
+  "cli"
+ ],
+ "reads": [
+  "STL",
+  "OBJ",
+  "PLY",
+  "OFF",
+  "GLB",
+  "glTF"
+ ],
+ "writes": [
+  "CadQuery-Python",
+  "JSON"
+ ],
+ "topics": [
+  "cad",
+  "ai"
+ ],
+ "agent": {
+  "level": "create",
+  "route": null,
+  "evidence": "declared",
+  "note": null
+ },
+ "mcp": [],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

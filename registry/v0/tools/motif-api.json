@@ -1,0 +1,69 @@
+{
+ "id": "motif-api",
+ "aliases": [
+  "motif-api-management-rest-data-grpc"
+ ],
+ "name": "Motif API (Management REST + Data gRPC)",
+ "kind": "bim-authoring",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://motif.io/developers",
+  "repo": "https://github.com/motif-io/motif-proto",
+  "docs": "https://developers.motif.io"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2026-12-22"
+ },
+ "bench": null,
+ "summary": {
+  "en": "API of Motif Design, open since 19 November 2026. REST manages projects, models and users; the gRPC data API reads and writes model data in versioned, atomic changes.",
+  "de": "API von Motif Design, offen seit 19.11.2026. REST verwaltet Projekte, Modelle und Nutzer; die gRPC-Data-API liest und schreibt Modelldaten in versionierten, atomaren Änderungen."
+ },
+ "licence": {
+  "en": "proprietary (schemas MIT)",
+  "de": "proprietär (Schemas MIT)"
+ },
+ "open_source": null,
+ "vendor": "Motif",
+ "price": {
+  "en": "Access on request, cost unknown",
+  "de": "Zugang auf Anfrage, Kosten unbekannt"
+ },
+ "version": {
+  "en": "motif.api.v1",
+  "de": "motif.api.v1"
+ },
+ "version_date": "2026-11-19",
+ "platforms": [
+  "cloud"
+ ],
+ "interfaces": [
+  "rest",
+  "grpc"
+ ],
+ "reads": [
+  "Protobuf-Changesets"
+ ],
+ "writes": [
+  "Protobuf (Query/GetChanges-Streams)"
+ ],
+ "topics": [
+  "bim",
+  "ai"
+ ],
+ "agent": {
+  "level": "create",
+  "route": null,
+  "evidence": "declared",
+  "note": null
+ },
+ "mcp": [],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

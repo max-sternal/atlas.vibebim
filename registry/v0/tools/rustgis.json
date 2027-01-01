@@ -1,0 +1,98 @@
+{
+ "id": "rustgis",
+ "aliases": [],
+ "name": "RustGIS",
+ "kind": "analysis",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://rustgis.app",
+  "repo": "https://github.com/opengeos/RustGIS",
+  "docs": "https://github.com/opengeos/RustGIS/blob/main/docs/mcp.md"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2027-01-01"
+ },
+ "bench": null,
+ "summary": {
+  "en": "Free GIS in Rust for desktop, browser and mobile with an AI assistant and MCP server. Every button is a scriptable command; reads CityGML, CityJSON, LiDAR, DXF and LandXML.",
+  "de": "Freies GIS in Rust für Desktop, Browser und Mobil mit KI-Assistent und MCP-Server. Jeder Knopf ist ein skriptbarer Befehl; liest CityGML, CityJSON, LiDAR, DXF und LandXML."
+ },
+ "licence": {
+  "en": "Apache-2.0",
+  "de": "Apache-2.0"
+ },
+ "open_source": true,
+ "vendor": "opengeos",
+ "price": {
+  "en": "free",
+  "de": "kostenlos"
+ },
+ "version": {
+  "en": "0.14.0",
+  "de": "0.14.0"
+ },
+ "version_date": "2026-12-29",
+ "platforms": [
+  "windows",
+  "macos",
+  "linux",
+  "browser",
+  "android",
+  "ipad",
+  "iphone"
+ ],
+ "interfaces": [
+  "gui",
+  "cli",
+  "script-api",
+  "mcp",
+  "plugin-sdk"
+ ],
+ "reads": [
+  "CityGML",
+  "CityJSON",
+  "GeoJSON",
+  "Shapefile",
+  "GeoPackage",
+  "GeoParquet",
+  "FlatGeobuf",
+  "LAS/LAZ",
+  "COPC",
+  "DXF",
+  "LandXML",
+  "KML",
+  "GML",
+  "GeoTIFF",
+  "PostGIS"
+ ],
+ "writes": [
+  "GeoJSON",
+  "GeoPackage",
+  "GeoParquet",
+  "Shapefile",
+  "FlatGeobuf",
+  "KML",
+  "CSV"
+ ],
+ "topics": [
+  "cad",
+  "gis",
+  "ai",
+  "scan"
+ ],
+ "agent": {
+  "level": "edit",
+  "route": null,
+  "evidence": "declared",
+  "note": null
+ },
+ "mcp": [],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

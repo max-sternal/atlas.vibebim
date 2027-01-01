@@ -1,0 +1,70 @@
+{
+ "id": "ifc-checker",
+ "aliases": [],
+ "name": "IFC Checker (ifcchecker.com)",
+ "kind": "analysis",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://ifcchecker.com/"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2026-12-22"
+ },
+ "bench": null,
+ "summary": {
+  "en": "Web tool that checks IFC models against IDS requirements, shows failing values in a table and 3D view and exports them as BCF. Corrected values can be saved as IFC.",
+  "de": "Web-Werkzeug, das IFC-Modelle gegen IDS-Anforderungen prüft, Fehlwerte in Tabelle und 3D-Ansicht zeigt und als BCF ausgibt. Korrigierte Werte lassen sich als IFC speichern."
+ },
+ "licence": {
+  "en": "proprietary (engine IFClite: MPL-2.0)",
+  "de": "proprietär (Engine IFClite: MPL-2.0)"
+ },
+ "open_source": false,
+ "vendor": "Digitalyse SIA",
+ "price": {
+  "en": "Checking free (up to 6 models); free account with 1 project, 18 GB and AI connection; Pro 18 EUR/month or 180 EUR/year per person plus VAT",
+  "de": "Prüfen kostenlos (bis 6 Modelle); freies Konto mit 1 Projekt, 18 GB und KI-Anbindung; Pro 18 EUR/Monat oder 180 EUR/Jahr je Person zzgl. MwSt."
+ },
+ "version": null,
+ "version_date": null,
+ "platforms": [
+  "browser"
+ ],
+ "interfaces": [
+  "gui",
+  "built-in-assistant"
+ ],
+ "reads": [
+  "IFC",
+  "IDS"
+ ],
+ "writes": [
+  "IFC",
+  "BCF 2.1",
+  "XLSX",
+  "CSV",
+  "PDF",
+  "IDS"
+ ],
+ "topics": [
+  "bim",
+  "gis",
+  "digital-twin",
+  "collaboration"
+ ],
+ "agent": {
+  "level": "read",
+  "route": null,
+  "evidence": "declared",
+  "note": null
+ },
+ "mcp": [],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}

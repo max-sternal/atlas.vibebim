@@ -1,0 +1,83 @@
+{
+ "id": "topologicpy",
+ "aliases": [],
+ "name": "TopologicPy",
+ "kind": "analysis",
+ "core": false,
+ "core_group": null,
+ "links": {
+  "web": "https://pypi.org/project/topologicpy/",
+  "repo": "https://github.com/wassimj/topologicpy"
+ },
+ "check": {
+  "status": "checked",
+  "date": "2027-01-01"
+ },
+ "bench": null,
+ "summary": {
+  "en": "Python library for non-manifold cell complexes in architectural design (topology, spaces, graphs), with links to IFC and graph machine learning.",
+  "de": "Python-Bibliothek für nicht-mannigfaltige Zellkomplexe im Architekturentwurf (Topologie, Räume, Graphen), mit Anbindung an IFC und maschinelles Lernen auf Graphen."
+ },
+ "licence": {
+  "en": "LGPL-3.0-or-later",
+  "de": "LGPL-3.0-or-later"
+ },
+ "open_source": true,
+ "vendor": null,
+ "price": {
+  "en": "free",
+  "de": "kostenlos"
+ },
+ "version": {
+  "en": "0.9.98",
+  "de": "0.9.98"
+ },
+ "version_date": "2026-12-29",
+ "platforms": [
+  "windows",
+  "macos",
+  "linux"
+ ],
+ "interfaces": [
+  "script-api"
+ ],
+ "reads": [
+  "IFC",
+  "OBJ",
+  "BREP",
+  "JSON",
+  "DXF",
+  "CSV",
+  "RDF/TTL",
+  "HBJSON"
+ ],
+ "writes": [
+  "IFC",
+  "OBJ",
+  "BREP",
+  "JSON",
+  "glTF",
+  "DXF",
+  "CSV",
+  "RDF/TTL",
+  "HBJSON"
+ ],
+ "topics": [
+  "bim",
+  "cad",
+  "digital-twin"
+ ],
+ "agent": {
+  "level": "none",
+  "route": null,
+  "evidence": null,
+  "note": null
+ },
+ "mcp": [],
+ "atlas": {
+  "version": "0.16.0",
+  "date": "2027-01-01",
+  "licence": "CC-BY-4.0",
+  "source": "https://atlas.vibebim.org/"
+ }
+}
