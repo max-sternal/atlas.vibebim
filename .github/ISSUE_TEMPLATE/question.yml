@@ -1,0 +1,14 @@
+name: Question
+description: "About the catalogue or an entry / Zum Katalog oder zu einem Eintrag"
+title: "Question: "
+labels: [question]
+body:
+  - type: markdown
+    attributes:
+      value: "Issues are public. Please do not enter personal or confidential data. / Issues sind öffentlich. Bitte keine persönlichen oder vertraulichen Daten eintragen."
+  - type: textarea
+    id: question
+    attributes:
+      label: "Your question / Deine Frage"
+    validations:
+      required: true

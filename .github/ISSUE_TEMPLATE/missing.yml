@@ -1,0 +1,31 @@
+name: Something is missing
+description: "A tool, a project or a source of test models / Ein Tool, ein Projekt oder eine Quelle für Testmodelle fehlt"
+title: "Missing: "
+labels: [new entry]
+body:
+  - type: markdown
+    attributes:
+      value: "Issues are public. Please do not enter personal or confidential data. / Issues sind öffentlich. Bitte keine persönlichen oder vertraulichen Daten eintragen."
+  - type: input
+    id: tool
+    attributes:
+      label: "Name"
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: "Website or repository / Webseite oder Repository"
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: "What should we know? / Was sollten wir wissen?"
+      description: "For example MCP server, API or command line, with a link / Zum Beispiel MCP-Server, API oder Kommandozeile, mit Link"
+  - type: checkboxes
+    id: involved
+    attributes:
+      label: "Involvement / Beteiligung"
+      options:
+        - label: "I work on this tool or for its vendor / Ich arbeite an diesem Tool oder beim Anbieter"

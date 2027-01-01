@@ -27,9 +27,9 @@ Measured results: [VibeBIMBench](https://bench.vibebim.org/)
 | [`data/*.csv`](data/) | the same as tables |
 | [`llms.txt`](llms.txt) | entry point for AI agents |
 
-## Correct something
+## Missing or outdated?
 
-Open an issue with a link to the source, see [CONTRIBUTING.md](CONTRIBUTING.md). The files here are generated, so no pull requests against `registry/`, `data/` or the HTML pages.
+[Report it](https://github.com/max-sternal/atlas.vibebim/issues/new/choose) with a link to the source, see [CONTRIBUTING.md](CONTRIBUTING.md). The files here are generated, so no pull requests against `registry/`, `data/` or the HTML pages.
 
 ## Licence
 
@@ -37,4 +37,4 @@ Data: [CC BY 4.0](LICENSE-DATA). Code: [MIT](LICENSE). Source lists and their li
 
 ---
 
-**Deutsch:** Offener Katalog von 199 Werkzeugen für BIM, CAD und Geometrie, für Menschen und KI-Agenten. Die Seite gibt es auf Deutsch und Englisch: https://atlas.vibebim.org/?lang=de. Fehler bitte als Issue mit Link zur Quelle melden.
+**Deutsch:** Offener Katalog von 199 Werkzeugen für BIM, CAD und Geometrie, für Menschen und KI-Agenten. Die Seite gibt es auf Deutsch und Englisch: https://atlas.vibebim.org/?lang=de. Fehlt ein Werkzeug oder ist eine Angabe veraltet? [Bitte melden](https://github.com/max-sternal/atlas.vibebim/issues/new/choose), mit Link zur Quelle.
